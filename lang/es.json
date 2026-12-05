@@ -1,0 +1,17 @@
+{
+  "MRP": {
+    "Importar": {
+      "Titulo": "Las puertas de nadie",
+      "Aviso": "¿Importar la aventura en este mundo? Se añadirán diarios, fichas, escenas y listas de audio en carpetas propias; no se toca nada de lo que ya tienes. Se usarán las fichas de las reglas de {reglas}.",
+      "Si": "Importar",
+      "No": "Ahora no",
+      "Empieza": "Importando Las puertas de nadie…",
+      "Hecho": "Aventura importada. Abre «00 · Cómo usar este módulo» para empezar.",
+      "SinPack": "No se encuentra el compendio de la aventura."
+    },
+    "Ajustes": {
+      "piel": { "Name": "Piel «Las puertas de nadie» en fichas y tiradas", "Hint": "Da a las fichas, tarjetas de tirada y diálogos de dnd5e el aspecto del módulo (pizarra mojada y luz de vela). Sigue el tema claro u oscuro de Foundry." }
+    },
+    "DescripcionMundo": "Esta noche la Guardia ha forzado la puerta del laberinto, y cada refugio vuelve a casa de quien más busca a quien vive en él. ¿Quién tiene derecho a saber dónde vives? Una aventura de D&D 5.ª para nivel 1-3."
+  }
+}

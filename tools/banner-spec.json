@@ -1,0 +1,198 @@
+[
+ {
+  "src": "art_src/raw/escena-00-portada.png",
+  "focus": 0.5,
+  "accent": [
+   217,
+   161,
+   74
+  ],
+  "kicker": "D&D 5.ª / 5e · 2014 & 2024 · nivel / level 1-3",
+  "title": [
+   "LAS PUERTAS DE NADIE",
+   "NOBODY'S DOORS"
+  ],
+  "subtitle": [
+   "¿Quién tiene derecho a saber dónde vives?",
+   "Who has the right to know where you live?"
+  ],
+  "tagline": [
+   "Aventura de una sesión · One-session adventure · Foundry VTT v13-v14 · MR- Dirección"
+  ],
+  "fonts": {
+   "subtitle": [
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-puertas-de-nadie/assets/fonts/IMFellEnglish-Regular.ttf",
+    0
+   ],
+   "tagline": [
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-puertas-de-nadie/assets/fonts/IMFellEnglish-Regular.ttf",
+    0
+   ]
+  },
+  "colors": {
+   "kicker": [
+    217,
+    161,
+    74
+   ],
+   "subtitle": [
+    217,
+    161,
+    74
+   ]
+  },
+  "title_max": 0.12,
+  "out": "docs/img/banner.webp",
+  "size": [
+   1600,
+   560
+  ]
+ },
+ {
+  "src": "art_src/raw/escena-00-portada.png",
+  "focus": 0.5,
+  "accent": [
+   217,
+   161,
+   74
+  ],
+  "kicker": "D&D 5.ª / 5e · 2014 & 2024 · nivel / level 1-3",
+  "title": [
+   "LAS PUERTAS DE NADIE",
+   "NOBODY'S DOORS"
+  ],
+  "subtitle": [
+   "¿Quién tiene derecho a saber dónde vives?",
+   "Who has the right to know where you live?"
+  ],
+  "tagline": [
+   "Aventura de una sesión · One-session adventure · Foundry VTT v13-v14 · MR- Dirección"
+  ],
+  "fonts": {
+   "subtitle": [
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-puertas-de-nadie/assets/fonts/IMFellEnglish-Regular.ttf",
+    0
+   ],
+   "tagline": [
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-puertas-de-nadie/assets/fonts/IMFellEnglish-Regular.ttf",
+    0
+   ]
+  },
+  "colors": {
+   "kicker": [
+    217,
+    161,
+    74
+   ],
+   "subtitle": [
+    217,
+    161,
+    74
+   ]
+  },
+  "title_max": 0.12,
+  "out": "assets/cover.webp",
+  "size": [
+   1280,
+   720
+  ]
+ },
+ {
+  "src": "art_src/raw/escena-00-portada.png",
+  "focus": 0.5,
+  "accent": [
+   217,
+   161,
+   74
+  ],
+  "kicker": "D&D 5.ª / 5e · 2014 & 2024 · nivel / level 1-3",
+  "title": [
+   "LAS PUERTAS DE NADIE",
+   "NOBODY'S DOORS"
+  ],
+  "subtitle": [
+   "¿Quién tiene derecho a saber dónde vives?",
+   "Who has the right to know where you live?"
+  ],
+  "tagline": [
+   "Aventura de una sesión · One-session adventure · Foundry VTT v13-v14 · MR- Dirección"
+  ],
+  "fonts": {
+   "subtitle": [
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-puertas-de-nadie/assets/fonts/IMFellEnglish-Regular.ttf",
+    0
+   ],
+   "tagline": [
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-puertas-de-nadie/assets/fonts/IMFellEnglish-Regular.ttf",
+    0
+   ]
+  },
+  "colors": {
+   "kicker": [
+    217,
+    161,
+    74
+   ],
+   "subtitle": [
+    217,
+    161,
+    74
+   ]
+  },
+  "title_max": 0.12,
+  "out": "docs/img/social.png",
+  "size": [
+   1280,
+   640
+  ]
+ },
+ {
+  "src": "art_src/raw/escena-00-portada.png",
+  "focus": 0.5,
+  "accent": [
+   217,
+   161,
+   74
+  ],
+  "kicker": "D&D 5.ª / 5e · 2014 & 2024 · nivel / level 1-3",
+  "title": [
+   "LAS PUERTAS DE NADIE",
+   "NOBODY'S DOORS"
+  ],
+  "subtitle": [
+   "¿Quién tiene derecho a saber dónde vives?",
+   "Who has the right to know where you live?"
+  ],
+  "tagline": [
+   "Aventura de una sesión · One-session adventure · Foundry VTT v13-v14 · MR- Dirección"
+  ],
+  "fonts": {
+   "subtitle": [
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-puertas-de-nadie/assets/fonts/IMFellEnglish-Regular.ttf",
+    0
+   ],
+   "tagline": [
+    "/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-puertas-de-nadie/assets/fonts/IMFellEnglish-Regular.ttf",
+    0
+   ]
+  },
+  "colors": {
+   "kicker": [
+    217,
+    161,
+    74
+   ],
+   "subtitle": [
+    217,
+    161,
+    74
+   ]
+  },
+  "title_max": 0.12,
+  "out": "assets/portada-mundo.webp",
+  "size": [
+   1920,
+   1080
+  ]
+ }
+]

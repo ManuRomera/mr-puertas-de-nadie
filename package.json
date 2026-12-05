@@ -1,0 +1,17 @@
+{
+  "name": "mr-puertas-de-nadie",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "srd": "node tools/srd.mjs",
+    "arte": "python3 tools/arte.py gen && python3 tools/arte.py post",
+    "audio": "python3 tools/audio.py",
+    "datos": "python3 tools/ayudas.py && python3 tools/foundry.py",
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "archiver": "7.0.1",
+    "classic-level": "2.0.0"
+  }
+}

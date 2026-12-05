@@ -1,0 +1,192 @@
+{
+ "musica": [
+  {
+   "clave": "seis-puertas",
+   "titulo": "Penumbra",
+   "autor": "Scott Buckley (scottbuckley.com.au)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2025/07/Penumbra.mp3"
+  },
+  {
+   "clave": "hueco",
+   "titulo": "Katabasis II",
+   "autor": "Scott Buckley (scottbuckley.com.au)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/09/Katabasis_II.mp3"
+  },
+  {
+   "clave": "casa-damian",
+   "titulo": "Home Was You",
+   "autor": "Scott Buckley (scottbuckley.com.au)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/07/HomeWasYou.mp3"
+  },
+  {
+   "clave": "cocina",
+   "titulo": "Winter Waltz",
+   "autor": "Scott Buckley (scottbuckley.com.au)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2024/11/WinterWaltz.mp3"
+  },
+  {
+   "clave": "polvo",
+   "titulo": "Unraveling",
+   "autor": "Scott Buckley (scottbuckley.com.au)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/05/Unraveling.mp3"
+  },
+  {
+   "clave": "cuerdas",
+   "titulo": "Teller of the Tales",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Teller%20of%20the%20Tales.mp3"
+  },
+  {
+   "clave": "imprenta",
+   "titulo": "Midnight Tale",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Midnight%20Tale.mp3"
+  },
+  {
+   "clave": "gozne",
+   "titulo": "Katabasis I",
+   "autor": "Scott Buckley (scottbuckley.com.au)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/09/Katabasis_I.mp3"
+  },
+  {
+   "clave": "patio",
+   "titulo": "This House",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/This%20House.mp3"
+  },
+  {
+   "clave": "epilogo",
+   "titulo": "Angevin",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Angevin.mp3"
+  },
+  {
+   "clave": "motivo-tension",
+   "titulo": "Final Count",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Final%20Count.mp3"
+  },
+  {
+   "clave": "motivo-combate",
+   "titulo": "Volatile Reaction",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3"
+  },
+  {
+   "clave": "motivo-melancolia",
+   "titulo": "Sad Trio",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sad%20Trio.mp3"
+  }
+ ],
+ "biblioteca": [
+  {
+   "clave": "lluvia",
+   "titulo": "Lluvia suave",
+   "autor": "NASA",
+   "licencia": "Public domain",
+   "origen": "https://commons.wikimedia.org/wiki/File:Listening_to_Raindrops_(1035382_-_drizzle_loop).mp3"
+  },
+  {
+   "clave": "corriente",
+   "titulo": "Cripta / corriente de aire helada",
+   "autor": "Generado por MR Biblioteca Sonora (síntesis de ruido filtrado)",
+   "licencia": "CC0 1.0",
+   "origen": "Local (ffmpeg)"
+  },
+  {
+   "clave": "viento",
+   "titulo": "Viento",
+   "autor": "NASA/JPL-Caltech/LANL/CNES/CNRS/ISAE-Supaero",
+   "licencia": "Public domain",
+   "origen": "https://commons.wikimedia.org/wiki/File:Perseverance_rover%27s_SuperCam_records_wind_on_Mars.oga"
+  },
+  {
+   "clave": "horno",
+   "titulo": "Hoguera / chimenea",
+   "autor": "Glaneur de sons",
+   "licencia": "CC BY 3.0",
+   "origen": "https://commons.wikimedia.org/wiki/File:Campfire_sound_ambience.ogg"
+  },
+  {
+   "clave": "reloj",
+   "titulo": "Reloj (tic-tac)",
+   "autor": "LA2",
+   "licencia": "Public domain",
+   "origen": "https://commons.wikimedia.org/wiki/File:LA2_kitchen_clock.ogg"
+  },
+  {
+   "clave": "puerta",
+   "titulo": "Puerta chirriando",
+   "autor": "stephan",
+   "licencia": "Public domain",
+   "origen": "https://commons.wikimedia.org/wiki/File:Rusty_metal_door_clasp.ogg"
+  },
+  {
+   "clave": "campana",
+   "titulo": "Campana",
+   "autor": "qubodup",
+   "licencia": "CC0",
+   "origen": "https://commons.wikimedia.org/wiki/File:Bell-ring.flac"
+  },
+  {
+   "clave": "golpe-metal",
+   "titulo": "Espada / choque metálico",
+   "autor": "Gravity Sound",
+   "licencia": "CC BY 4.0",
+   "origen": "https://commons.wikimedia.org/wiki/File:Sword_Clash_(Gravity_Sound).mp3"
+  },
+  {
+   "clave": "latido",
+   "titulo": "Latido de corazón",
+   "autor": "Huckelberry A. Finne",
+   "licencia": "Public domain",
+   "origen": "https://commons.wikimedia.org/wiki/File:Infant_Heartbeat.ogg"
+  }
+ ],
+ "freesound": [
+  {
+   "clave": "piedra",
+   "id": "844329",
+   "autor": "NahuelMartinez",
+   "titulo": "Stone Slab Door Grinding - Heavy Rock Scrape (Mono)"
+  },
+  {
+   "clave": "perro",
+   "id": "440866",
+   "autor": "v23",
+   "titulo": "Angry big dog barking - Close [d15].wav"
+  },
+  {
+   "clave": "martillo",
+   "id": "475416",
+   "autor": "o_ciz",
+   "titulo": "Metal hit_1(sword, hammer, blacksmith).wav"
+  },
+  {
+   "clave": "imprenta",
+   "id": "637769",
+   "autor": "kyles",
+   "titulo": "printing press spinning wheel.flac"
+  },
+  {
+   "clave": "portazo",
+   "id": "389811",
+   "autor": "krnash",
+   "titulo": "Wooden Door Slamming Open.wav"
+  }
+ ]
+}

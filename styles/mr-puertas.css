@@ -1,0 +1,52 @@
+/* MR- Las puertas de nadie
+   1) Diarios: dnd5e ya da los recuadros (narrative, notable); aquí la letra y el color del módulo.
+   2) Piel «pizarra mojada y luz de vela» para fichas, tarjetas de tirada y diálogos de dnd5e (ajuste de cliente «piel»), clara u oscura.
+   Nunca se toca la fuente de los iconos de la cabecera (cerrar, menú). */
+@font-face { font-family: "MRP Fell"; src: url("../assets/fonts/IMFellEnglish-Regular.ttf") format("truetype"); font-display: swap; }
+
+:root {
+  --mrp-papel: #efe7d6;
+  --mrp-papel-2: #e2d6bd;
+  --mrp-tinta: #22262b;
+  --mrp-vela: #b9802c;
+  --mrp-pizarra: #2b3540;
+  --mrp-linea: rgba(43, 53, 64, .25);
+}
+.theme-dark, body.theme-dark {
+  --mrp-papel: #1b2027;
+  --mrp-papel-2: #232a33;
+  --mrp-tinta: #e9e0cc;
+  --mrp-vela: #d9a14a;
+  --mrp-pizarra: #11161b;
+  --mrp-linea: rgba(217, 161, 74, .25);
+}
+
+/* ---------- diarios del módulo ---------- */
+.mrp-diario .journal-entry-page h1, .mrp-diario .journal-entry-page h2,
+.mrp-diario .journal-entry-page h3, .mrp-diario .journal-entry-page h4 { font-family: "MRP Fell", serif; letter-spacing: .01em; }
+.mrp-diario .journal-entry-page h1 { border-bottom: 2px solid var(--mrp-vela); }
+.mrp-diario .journal-entry-page .narrative { border-left-color: var(--mrp-vela); }
+.mrp-diario .journal-entry-page .narrative p { font-family: "MRP Fell", serif; font-size: 1.08em; }
+.mrp-diario .journal-entry-page.image img { box-shadow: 0 6px 24px rgba(0, 0, 0, .45); }
+
+/* ---------- piel de dnd5e ---------- */
+body.mrp-piel-on .mrp-piel { --dnd5e-color-gold: var(--mrp-vela); }
+body.mrp-piel-on .application.mrp-piel > .window-header {
+  background: linear-gradient(90deg, var(--mrp-pizarra), #3a4654);
+  color: #f1e5c8;
+  border-bottom: 2px solid var(--mrp-vela);
+}
+body.mrp-piel-on .application.mrp-piel > .window-header .window-title { font-family: "MRP Fell", serif; letter-spacing: .03em; }
+body.mrp-piel-on .application.mrp-piel.dialog .window-content,
+body.mrp-piel-on .application.mrp-piel.roll-configuration .window-content {
+  background: linear-gradient(180deg, var(--mrp-papel), var(--mrp-papel-2));
+  color: var(--mrp-tinta);
+}
+body.mrp-piel-on .mrp-piel button:not(.header-control):hover { box-shadow: 0 0 6px color-mix(in oklab, var(--mrp-vela), transparent 40%); }
+
+/* tarjetas del chat */
+body.mrp-piel-on .chat-message.mrp-piel {
+  border-left: 4px solid var(--mrp-vela);
+  background-image: linear-gradient(180deg, color-mix(in oklab, var(--mrp-papel), transparent 30%), color-mix(in oklab, var(--mrp-papel-2), transparent 30%));
+}
+body.mrp-piel-on .chat-message.mrp-piel .dice-total { border-color: var(--mrp-vela); }

@@ -1,0 +1,17 @@
+{
+  "MRP": {
+    "Importar": {
+      "Titulo": "Nobody's Doors",
+      "Aviso": "Import the adventure into this world? Journals, actors, scenes and playlists will be added in their own folders; nothing you already have is touched. The {reglas} rules stat blocks will be used.",
+      "Si": "Import",
+      "No": "Not now",
+      "Empieza": "Importing Nobody's Doors…",
+      "Hecho": "Adventure imported. Open \"00 · How to use this module\" to begin.",
+      "SinPack": "The adventure compendium could not be found."
+    },
+    "Ajustes": {
+      "piel": { "Name": "\"Nobody's Doors\" skin on sheets and rolls", "Hint": "Gives dnd5e sheets, roll cards and dialogs the module's look (wet slate and candlelight). Follows Foundry's light or dark theme." }
+    },
+    "DescripcionMundo": "Tonight the Watch has forced the door of the maze, and every refuge is returning to the house of whoever most wants to find the person living in it. Who has the right to know where you live? A D&D 5e adventure for levels 1-3."
+  }
+}

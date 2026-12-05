@@ -1,0 +1,1381 @@
+{
+ "schema": 1,
+ "id": "mr-puertas-de-nadie",
+ "title": "MR- Nobody's Doors",
+ "version": "1.0.0",
+ "author": "Manuel Romera Chinchilla",
+ "license": "CC BY 4.0 (SRD) · MR-",
+ "settings": {
+  "fade": 3.5,
+  "motifs": [
+   {
+    "id": "tension",
+    "label": "Tension",
+    "icon": "eye",
+    "music": {
+     "flag": [
+      "mr-puertas-de-nadie",
+      "slug",
+      "motivo-tension"
+     ]
+    }
+   },
+   {
+    "id": "combate",
+    "label": "Combat",
+    "icon": "hand-fist",
+    "music": {
+     "flag": [
+      "mr-puertas-de-nadie",
+      "slug",
+      "motivo-combate"
+     ]
+    }
+   },
+   {
+    "id": "melancolia",
+    "label": "Melancholy",
+    "icon": "cloud-rain",
+    "music": {
+     "flag": [
+      "mr-puertas-de-nadie",
+      "slug",
+      "motivo-melancolia"
+     ]
+    }
+   }
+  ],
+  "effects": [
+   {
+    "label": "Grinding stone",
+    "icon": "cube",
+    "sound": {
+     "flag": [
+      "mr-puertas-de-nadie",
+      "slug",
+      "sfx-piedra"
+     ]
+    }
+   },
+   {
+    "label": "Creaking door",
+    "icon": "door-open",
+    "sound": {
+     "flag": [
+      "mr-puertas-de-nadie",
+      "slug",
+      "sfx-puerta"
+     ]
+    }
+   },
+   {
+    "label": "Heartbeat",
+    "icon": "heart-pulse",
+    "sound": {
+     "flag": [
+      "mr-puertas-de-nadie",
+      "slug",
+      "sfx-latido"
+     ]
+    }
+   }
+  ],
+  "markers": {
+   "clocks": [
+    {
+     "id": "devolucion",
+     "label": "The Return",
+     "segments": 4,
+     "public": false,
+     "announce": false,
+     "phrases": [
+      "Sabina's kitchen sticks to Damián's house.",
+      "The room of ropes sticks to the house of Marta's old master.",
+      "The print shop sticks to the guardhouse.",
+      "Every refuge is stuck: the captain comes in with all her guards."
+     ]
+    },
+    {
+     "id": "giro",
+     "label": "The Turn",
+     "segments": 3,
+     "public": true,
+     "announce": true,
+     "phrases": [
+      "First round: the maze starts to turn.",
+      "Second round: every door grinds at once.",
+      "Third round: every refuge has a new door."
+     ]
+    }
+   ],
+   "milestones": [
+    {
+     "id": "reglas",
+     "label": "Shut all six and the room turns",
+     "public": true
+    },
+    {
+     "id": "devolucion",
+     "label": "Rooms return to whoever searches hardest",
+     "public": true
+    },
+    {
+     "id": "gozne",
+     "label": "The Hinge: two doors at once",
+     "public": true
+    },
+    {
+     "id": "guardia",
+     "label": "The Watch is after Nuno",
+     "public": true
+    },
+    {
+     "id": "hojas",
+     "label": "The forty sheets",
+     "public": true
+    },
+    {
+     "id": "una-hoja",
+     "label": "One sheet is enough",
+     "public": true
+    }
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "ref": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "e00"
+    ]
+   },
+   "order": 0,
+   "name": "Nobody's Doors",
+   "reading": {
+    "uuid": "JournalEntry.gRIdDDhltK6cV3mt.JournalEntryPage.QmqoBTxbGAWPDCGs"
+   },
+   "music": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "seis-puertas"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Rain",
+     "icon": "cloud-rain",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "amb-lluvia"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.FI8zooLFYMU0z32J"
+     },
+     "label": "5 · Which door were you opening?"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/00-portada.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.5,
+    "k": 1.0,
+    "fine": 1,
+    "anchors": [
+     [
+      0.5,
+      0.95
+     ],
+     [
+      0.35,
+      0.92
+     ],
+     [
+      0.65,
+      0.92
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "e01"
+    ]
+   },
+   "order": 1,
+   "name": "The room of six doors",
+   "reading": {
+    "uuid": "JournalEntry.9U0UK3NZLqHI4k2D.JournalEntryPage.d7XYTHrStpSsjoAF"
+   },
+   "music": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "seis-puertas"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Grinding stone",
+     "icon": "cube",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-piedra"
+      ]
+     }
+    },
+    {
+     "label": "Creaking door",
+     "icon": "door-open",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-puerta"
+      ]
+     }
+    },
+    {
+     "label": "Door slams open",
+     "icon": "door-closed",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-portazo"
+      ]
+     }
+    },
+    {
+     "label": "Hammer on a wedge",
+     "icon": "hammer",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-martillo"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.hUFkHRkTr4h3UklQ"
+     },
+     "label": "Sabina Lauro"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.ffPUi0KBM1uAajT3"
+     },
+     "label": "Damián Ferro"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.FDRO4jYsZJQ5cCus"
+     },
+     "label": "4 · The rules of the doors"
+    },
+    {
+     "ref": {
+      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.FI8zooLFYMU0z32J"
+     },
+     "label": "5 · Which door were you opening?"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/01-seis-puertas.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.42,
+    "k": 1.15,
+    "fine": 1,
+    "anchors": [
+     [
+      0.5,
+      0.85
+     ],
+     [
+      0.35,
+      0.9
+     ],
+     [
+      0.65,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "e02"
+    ]
+   },
+   "order": 2,
+   "name": "The bedroom",
+   "reading": {
+    "uuid": "JournalEntry.9U0UK3NZLqHI4k2D.JournalEntryPage.d7XYTHrStpSsjoAF"
+   },
+   "music": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "casa-damian"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Rain",
+     "icon": "cloud-rain",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "amb-lluvia"
+      ]
+     }
+    },
+    {
+     "label": "Creaking door",
+     "icon": "door-open",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-puerta"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.ffPUi0KBM1uAajT3"
+     },
+     "label": "Damián Ferro"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.hUFkHRkTr4h3UklQ"
+     },
+     "label": "Sabina Lauro"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/03-dormitorio.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.45,
+    "k": 1.2,
+    "fine": 1,
+    "anchors": [
+     [
+      0.6,
+      0.85
+     ],
+     [
+      0.75,
+      0.8
+     ],
+     [
+      0.45,
+      0.92
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "e03"
+    ]
+   },
+   "order": 3,
+   "name": "The gap",
+   "reading": {
+    "uuid": "JournalEntry.27eDqH3GkLaSwuJY.JournalEntryPage.KboXqBQsZsEOprFy"
+   },
+   "music": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "hueco"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Draught from the gap",
+     "icon": "wind",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "amb-corriente"
+      ]
+     }
+    },
+    {
+     "label": "Grinding stone",
+     "icon": "cube",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-piedra"
+      ]
+     }
+    },
+    {
+     "label": "Heartbeat",
+     "icon": "heart-pulse",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-latido"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.OmpS5t6fAnxWgtXM"
+     },
+     "label": "Teo Lauro"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.ffPUi0KBM1uAajT3"
+     },
+     "label": "Damián Ferro"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.hUFkHRkTr4h3UklQ"
+     },
+     "label": "Sabina Lauro"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/02-el-hueco.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.4,
+    "k": 0.8,
+    "fine": 1,
+    "anchors": [
+     [
+      0.3,
+      0.85
+     ],
+     [
+      0.7,
+      0.8
+     ],
+     [
+      0.5,
+      0.95
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "e04"
+    ]
+   },
+   "order": 4,
+   "name": "Sabina's kitchen",
+   "reading": {
+    "uuid": "JournalEntry.dHwIbMiEOR9Smg1G.JournalEntryPage.aIPuFdegCmmw5n1x"
+   },
+   "music": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "cocina"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Oven",
+     "icon": "fire",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "amb-horno"
+      ]
+     }
+    },
+    {
+     "label": "Grinding stone",
+     "icon": "cube",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-piedra"
+      ]
+     }
+    },
+    {
+     "label": "Creaking door",
+     "icon": "door-open",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-puerta"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.hUFkHRkTr4h3UklQ"
+     },
+     "label": "Sabina Lauro"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.OmpS5t6fAnxWgtXM"
+     },
+     "label": "Teo Lauro"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.ffPUi0KBM1uAajT3"
+     },
+     "label": "Damián Ferro"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.FDRO4jYsZJQ5cCus"
+     },
+     "label": "4 · The rules of the doors"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/05-cocina.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.42,
+    "k": 1.1,
+    "fine": 1,
+    "anchors": [
+     [
+      0.3,
+      0.88
+     ],
+     [
+      0.7,
+      0.88
+     ],
+     [
+      0.5,
+      0.95
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "e05"
+    ]
+   },
+   "order": 5,
+   "name": "Amaro's room",
+   "reading": {
+    "uuid": "JournalEntry.t32ftQusseMfl4Lx.JournalEntryPage.SezGYBt5Oo7kWAtK"
+   },
+   "music": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "casa-damian"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Clock",
+     "icon": "clock",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "amb-reloj"
+      ]
+     }
+    },
+    {
+     "label": "Rain",
+     "icon": "cloud-rain",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "amb-lluvia"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.lPATl1uEgFo8Qm7w"
+     },
+     "label": "Amaro Lauro"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.OmpS5t6fAnxWgtXM"
+     },
+     "label": "Teo Lauro"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.ffPUi0KBM1uAajT3"
+     },
+     "label": "Damián Ferro"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.hUFkHRkTr4h3UklQ"
+     },
+     "label": "Sabina Lauro"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/04-cuarto-amaro.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.45,
+    "k": 1.15,
+    "fine": 1,
+    "anchors": [
+     [
+      0.55,
+      0.88
+     ],
+     [
+      0.75,
+      0.85
+     ],
+     [
+      0.85,
+      0.95
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "e06"
+    ]
+   },
+   "order": 6,
+   "name": "The dust rooms",
+   "reading": {
+    "uuid": "JournalEntry.CV75JNU3jSgpdE4D.JournalEntryPage.tSCaDtmOCADHgjgU"
+   },
+   "music": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "polvo"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Wind",
+     "icon": "wind",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "amb-viento"
+      ]
+     }
+    },
+    {
+     "label": "Grinding stone",
+     "icon": "cube",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-piedra"
+      ]
+     }
+    },
+    {
+     "label": "The dog",
+     "icon": "dog",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-perro"
+      ]
+     }
+    },
+    {
+     "label": "Hammer on a wedge",
+     "icon": "hammer",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-martillo"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.1d051qEdjjW2VCrN"
+     },
+     "label": "3 · The note under the door"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/06-salas-polvo.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.4,
+    "k": 1.1,
+    "fine": 1,
+    "anchors": [
+     [
+      0.5,
+      0.75
+     ],
+     [
+      0.35,
+      0.85
+     ],
+     [
+      0.65,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "e07"
+    ]
+   },
+   "order": 7,
+   "name": "The room of ropes",
+   "reading": {
+    "uuid": "JournalEntry.BsTDT4rpcnrBRYe8.JournalEntryPage.ucWXEtPBywlRVBst"
+   },
+   "music": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "cuerdas"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Rain",
+     "icon": "cloud-rain",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "amb-lluvia"
+      ]
+     }
+    },
+    {
+     "label": "Door slams open",
+     "icon": "door-closed",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-portazo"
+      ]
+     }
+    },
+    {
+     "label": "Grinding stone",
+     "icon": "cube",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-piedra"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.808hJGc6kKHC8bZw"
+     },
+     "label": "Marta Rebelo"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.FnhYNdJHkSoqxnvg"
+     },
+     "label": "Marta's children"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/07-sala-cuerdas.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.42,
+    "k": 1.1,
+    "fine": 1,
+    "anchors": [
+     [
+      0.45,
+      0.8
+     ],
+     [
+      0.6,
+      0.85
+     ],
+     [
+      0.75,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "e08"
+    ]
+   },
+   "order": 8,
+   "name": "Nuno's print shop",
+   "reading": {
+    "uuid": "JournalEntry.22V0wzMp5wNs7kwl.JournalEntryPage.7Y0BcjqhDoYdBWc3"
+   },
+   "music": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "imprenta"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "The press",
+     "icon": "scroll",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-imprenta"
+      ]
+     }
+    },
+    {
+     "label": "Grinding stone",
+     "icon": "cube",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-piedra"
+      ]
+     }
+    },
+    {
+     "label": "The dog",
+     "icon": "dog",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-perro"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.rtn5GNdE4duXfeUp"
+     },
+     "label": "Nuno Abrantes"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.hUFkHRkTr4h3UklQ"
+     },
+     "label": "Sabina Lauro"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.Yt0CiYYrxnAt2tXU"
+     },
+     "label": "1 · The transfer order"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/08-imprenta.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.42,
+    "k": 1.15,
+    "fine": 1,
+    "anchors": [
+     [
+      0.6,
+      0.82
+     ],
+     [
+      0.75,
+      0.85
+     ],
+     [
+      0.45,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "e09"
+    ]
+   },
+   "order": 9,
+   "name": "The Hinge",
+   "reading": {
+    "uuid": "JournalEntry.HTFQspss9mIdo5JX.JournalEntryPage.ll48dUK7tHDZO5x3"
+   },
+   "music": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "gozne"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Rain",
+     "icon": "cloud-rain",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "amb-lluvia"
+      ]
+     }
+    },
+    {
+     "label": "Grinding stone",
+     "icon": "cube",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-piedra"
+      ]
+     }
+    },
+    {
+     "label": "Steel strike",
+     "icon": "shield-halved",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-golpe-metal"
+      ]
+     }
+    },
+    {
+     "label": "The dog",
+     "icon": "dog",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-perro"
+      ]
+     }
+    },
+    {
+     "label": "Door slams open",
+     "icon": "door-closed",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-portazo"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.rtn5GNdE4duXfeUp"
+     },
+     "label": "Nuno Abrantes"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.hUFkHRkTr4h3UklQ"
+     },
+     "label": "Sabina Lauro"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.OmpS5t6fAnxWgtXM"
+     },
+     "label": "Teo Lauro"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.ffPUi0KBM1uAajT3"
+     },
+     "label": "Damián Ferro"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.808hJGc6kKHC8bZw"
+     },
+     "label": "Marta Rebelo"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.FnhYNdJHkSoqxnvg"
+     },
+     "label": "Marta's children"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.YZIpubutbmpeKD3q"
+     },
+     "label": "Guard"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.Yt0CiYYrxnAt2tXU"
+     },
+     "label": "1 · The transfer order"
+    },
+    {
+     "ref": {
+      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.fS5ymSui4Alj754m"
+     },
+     "label": "2 · The sergeant's orders"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/09-gozne.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.42,
+    "k": 1.1,
+    "fine": 1,
+    "anchors": [
+     [
+      0.4,
+      0.75
+     ],
+     [
+      0.6,
+      0.75
+     ],
+     [
+      0.5,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "e10"
+    ]
+   },
+   "order": 10,
+   "name": "The chandlery yard",
+   "reading": {
+    "uuid": "JournalEntry.HTFQspss9mIdo5JX.JournalEntryPage.j6sHVYhCwwoji0SS"
+   },
+   "music": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "patio"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Rain",
+     "icon": "cloud-rain",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "amb-lluvia"
+      ]
+     }
+    },
+    {
+     "label": "The dog",
+     "icon": "dog",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-perro"
+      ]
+     }
+    },
+    {
+     "label": "Steel strike",
+     "icon": "shield-halved",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-golpe-metal"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.zXxTANQrqmQVehzO"
+     },
+     "label": "Inês Calvo"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.YZIpubutbmpeKD3q"
+     },
+     "label": "Guard"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.5r1Cx0hRu5gGsb0a"
+     },
+     "label": "Watch mastiff"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/10-patio-cereria.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.45,
+    "k": 1.2,
+    "fine": 1,
+    "anchors": [
+     [
+      0.5,
+      0.75
+     ],
+     [
+      0.4,
+      0.85
+     ],
+     [
+      0.6,
+      0.85
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "e11"
+    ]
+   },
+   "order": 11,
+   "name": "The table of four chairs",
+   "reading": {
+    "uuid": "JournalEntry.HgTxV9QX81J33ZDm.JournalEntryPage.bGDnG71rjqkXL6xS"
+   },
+   "music": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "epilogo"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Oven",
+     "icon": "fire",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "amb-horno"
+      ]
+     }
+    },
+    {
+     "label": "Creaking door",
+     "icon": "door-open",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-puerta"
+      ]
+     }
+    },
+    {
+     "label": "Bell",
+     "icon": "bell",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-campana"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.o6L5qTHcMhkUFJJS"
+     },
+     "label": "Lino Mota"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/11-sala-mesa.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.4,
+    "k": 1.15,
+    "fine": 1,
+    "anchors": [
+     [
+      0.3,
+      0.85
+     ],
+     [
+      0.75,
+      0.85
+     ],
+     [
+      0.55,
+      0.95
+     ]
+    ]
+   }
+  }
+ ]
+}
