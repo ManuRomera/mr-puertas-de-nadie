@@ -1,0 +1,78 @@
+{
+ "e02": [
+  {
+   "src": "modules/mr-puertas-de-nadie/assets/primer-plano/03-dormitorio-1.webp",
+   "x": 0.000390625,
+   "y": 0.5479166666666667,
+   "w": 0.42109375,
+   "h": 0.4513888888888889,
+   "base": 1.0
+  }
+ ],
+ "e05": [
+  {
+   "src": "modules/mr-puertas-de-nadie/assets/primer-plano/04-cuarto-amaro-1.webp",
+   "x": 0.000390625,
+   "y": 0.5479166666666667,
+   "w": 0.42109375,
+   "h": 0.4513888888888889,
+   "base": 1.0
+  }
+ ],
+ "e07": [
+  {
+   "src": "modules/mr-puertas-de-nadie/assets/primer-plano/07-sala-cuerdas-1.webp",
+   "x": 0.000390625,
+   "y": 0.6902777777777778,
+   "w": 0.3546875,
+   "h": 0.3090277777777778,
+   "base": 1.0
+  }
+ ],
+ "e08": [
+  {
+   "src": "modules/mr-puertas-de-nadie/assets/primer-plano/08-imprenta-1.webp",
+   "x": 0.000390625,
+   "y": 0.7173611111111111,
+   "w": 0.301171875,
+   "h": 0.28194444444444444,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-puertas-de-nadie/assets/primer-plano/08-imprenta-2.webp",
+   "x": 0.80546875,
+   "y": 0.7479166666666667,
+   "w": 0.194140625,
+   "h": 0.2513888888888889,
+   "base": 1.0
+  }
+ ],
+ "e10": [
+  {
+   "src": "modules/mr-puertas-de-nadie/assets/primer-plano/10-patio-cereria-1.webp",
+   "x": 0.000390625,
+   "y": 0.5479166666666667,
+   "w": 0.251171875,
+   "h": 0.4513888888888889,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-puertas-de-nadie/assets/primer-plano/10-patio-cereria-2.webp",
+   "x": 0.699609375,
+   "y": 0.8173611111111111,
+   "w": 0.3,
+   "h": 0.18194444444444444,
+   "base": 1.0
+  }
+ ],
+ "e11": [
+  {
+   "src": "modules/mr-puertas-de-nadie/assets/primer-plano/11-sala-mesa-1.webp",
+   "x": 0.198828125,
+   "y": 0.4527777777777778,
+   "w": 0.452734375,
+   "h": 0.5298611111111111,
+   "base": 0.98
+  }
+ ]
+}

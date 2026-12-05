@@ -23,7 +23,7 @@ The non-player character stat blocks are based on Wizards of the Coast LLC's *Sy
 - Corriente / draught: MR Biblioteca Sonora · CC0
 - Agua / water: rubberduck (OpenGameArt, «sfx100v2 loop water 01») · CC0
 - Puerta / creaking door: stephan (dominio público · public domain); campana / bell: qubodup · CC0; golpe de acero / steel strike: Gravity Sound · CC BY 4.0; latido / heartbeat: Huckelberry A. Finne (dominio público · public domain)
-- Freesound.org, CC0: «Stone Slab Door Grinding» (NahuelMartinez, 844329), «Metal hit_1» (o_ciz, 475416), «printing press spinning wheel» (kyles, 637769), «Wooden Door Slamming Open» (krnash, 389811)
+- Freesound.org, CC0: «Stone Slab Door Grinding» (NahuelMartinez, 844329), «Angry big dog barking» (v23, 440866), «Metal hit_1» (o_ciz, 475416), «printing press spinning wheel» (kyles, 637769), «Wooden Door Slamming Open» (krnash, 389811)
 
 ## Tipografías · Typefaces
 

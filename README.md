@@ -60,6 +60,8 @@ https://github.com/ManuRomera/mr-puertas-de-nadie/releases/latest/download/modul
 
 Actívalo en un mundo de **dnd5e 5.x**. En un mundo vacío se importa solo; si ya tiene contenido, pregunta antes. Todo queda en carpetas propias. Recomendado: [MR- Dirección](https://github.com/ManuRomera/mr-direccion).
 
+Si ya habías importado la edición **1.x** (Sabina y Nuno), ese mundo conserva su aventura. Para jugar la edición **2.x** (Almoneda), actívala en otro mundo de dnd5e.
+
 ### Contenido
 
 Una saga que colecciona gente y una niña coleccionada (en una sala opcional que se puede quitar). No hay muertes en escena salvo las de los monstruos.
@@ -102,6 +104,8 @@ https://github.com/ManuRomera/mr-puertas-de-nadie/releases/latest/download/modul
 ```
 
 Enable it in a **dnd5e 5.x** world. In an empty world it imports itself; if the world already has content, it asks first. Everything goes into its own folders. Recommended: [MR- Dirección](https://github.com/ManuRomera/mr-direccion).
+
+If you previously imported the **1.x** edition (Sabina and Nuno), that world keeps its adventure. To play the **2.x** edition (Almoneda), enable the module in a separate dnd5e world.
 
 ### Content
 
