@@ -12,45 +12,42 @@ R = Path(__file__).resolve().parent.parent
 RAW = R / "art_src" / "raw"
 sys.path.insert(0, "/Volumes/Datos_Dock/FoundryVTT/Trabajo LOGO/marca")
 
-ESTILO = ("Art direction for the whole series: painterly storybook fantasy illustration for adults, textured gouache and oil, "
-          "a rain-soaked old Atlantic port city of granite, slate roofs and wax-candle light, late-medieval clothing and furniture. "
-          "Muted palette of wet slate blue, granite grey and warm candle amber, soft volumetric light, intimate and melancholic, quiet. "
-          "Magical but grounded: everything inside the hidden refuges is tied, strapped or bolted down because the rooms turn. "
+ESTILO = ("Art direction for the whole series: painterly storybook fantasy illustration for adults, textured gouache and oil. "
+          "A witch's labyrinth made of stone cubes, each holding a homely room stolen from an old granite port town: kitchens, workshops, bedrooms. "
+          "Every room has a door on each of its six faces; the doors are of reddish cedar wood with a small carved mark of a letter I crossed by a compass above the lintel. "
+          "Muted palette of granite grey, cedar red and warm candle amber, soft volumetric light, homely and quietly uncanny. "
           "One coherent style across the series. Do not draw any readable text, letters, numbers, logos or watermarks.")
 
+# Escenas reaprovechadas del 1.0.1 (ya en art_src/raw): 01-seis-puertas, 02-el-hueco, 05-cocina, 06-salas-polvo, 08-imprenta, 11-sala-mesa.
+ESCENAS_HECHAS = ["01-seis-puertas", "02-el-hueco", "05-cocina", "06-salas-polvo", "08-imprenta", "11-sala-mesa"]
 ESCENAS = {
-    "00-portada": "Inside a small cube-shaped room of grey granite with a wooden door on every face: four walls, one in the ceiling and one in the floor. The ceiling door hangs open and a long dark wet braid of hair dangles down through it into the candlelit room; rain light from above. Dramatic, mysterious, beautiful key art, low angle looking up.",
-    "01-seis-puertas": "Inside a small cube-shaped room of grey granite, four paces wide, with a plain wooden door set in every face: one in each of the four walls, one in the ceiling and one in the floor (seen in perspective). A small hand-carved mark above each lintel. A single candle in an iron cage bolted to the wall. Seen from eye level. Empty.",
-    "02-el-hueco": "A vast dark shaft between floating stone rooms: granite cubes drift and grind against each other like millstones in the darkness, some with open doorways glowing warm candle light, one doorway of a kitchen with an oven glow drifting below, cold wind, dust falling, a sense of vertigo. No people.",
-    "03-dormitorio": "A modest bedroom in a granite town house at night: rain streaming down a small leaded window, an unmade double bed with wool blankets, a chest, a crucifix-free plain wall with a nail, a single worn woman's left boot standing on the threshold of the door. Candle light. Empty.",
-    "04-cuarto-amaro": "A small sickroom at night: a narrow bed with a wooden rail for an old man, blankets, a chair beside the bed with two clay cups on it, bottles of medicine and camphor on a shelf, a basin, a door ajar to a dark corridor. Warm dim light. Empty.",
-    "05-cocina": "A hidden cosy kitchen refuge with stone walls and a wooden door on every wall and one in the ceiling and floor: a bread oven glowing, a table bolted to the floor set for two with bowls tied by cords, cups hanging on strings, pots strapped to the wall, a narrow bed with leather straps in a corner, a basket with half a loaf by one door. Empty.",
-    "06-salas-polvo": "A long-abandoned hidden stone room with wooden doors on every face: furniture covered by grey dust sheets, a hat on a coat stand nailed to the floor, a thick layer of dust on the floor showing old barefoot footprints overlaid by fresh hobnailed boot prints and big dog paw prints crossing to another door. Cold grey light. Empty.",
-    "07-sala-cuerdas": "A hidden stone room used as a home for a mother and children: laundry hung on ropes from wall to wall, three straw mattresses tied to the floor, a small wooden rocking horse tied with a cord, a washtub strapped down, doors on every face. Soft candle light. Empty.",
-    "08-imprenta": "A hidden printer's workshop inside a stone room: an old wooden hand press bolted to the floor, printed sheets hung to dry on lines across the room, type cases with lids and little iron bolts, ink pots on cords, ink drips on the floor, doors on every face. Warm lamp light. Empty.",
-    "09-gozne": "The only round room of a magical labyrinth: a circular granite chamber, the floor worn smooth in a circle by generations of feet, two tall doors facing each other: one of dark oak held ajar by an iron crowbar wedged in the gap with rainy lantern light beyond, the other door smooth with no handle and no keyhole, faintly glowing at its edges. Empty.",
-    "10-patio-cereria": "The back yard of a wax chandlery in a granite port city at night in heavy rain: stacked crates of candles and wax, lanterns hanging, puddles, a back door forced open with an iron crowbar, wet cobblestones. Empty, no people.",
-    "11-sala-mesa": "An empty hidden stone room with doors on every face, swept clean: a simple wooden table with four mismatched chairs around it in the middle, a candle on the table, dust on the floor with fresh footprints of several people. Warm and hopeful. Empty.",
+    "00-portada-coleccionista": "Key art: inside a huge cube-shaped stone chamber turned on its side, a long dining table set for four with candles and steaming plates hangs on what is now a wall, chairs bolted to the floor, and cedar doors open on every face showing glimpses of other stolen rooms (a kitchen, a workshop, a child's bedroom) drifting in darkness. Dramatic low angle, beautiful and uncanny.",
+    "03-dormitorio-lia": "A small child's bedroom of a modest town house, stolen and set inside a stone cube with a cedar door on every face: a narrow bed with a patchwork quilt, a rag doll, children's charcoal drawings of a house pinned to the wall, a saucer of milk on the floor, a wardrobe pushed against one door. Soft candle light. Empty.",
+    "04-taller": "A carpenter's workshop inside a stone cube with a cedar door on every face: a workbench bolted to the floor, cedar wood shavings everywhere, half-carved cedar doors leaning against the walls, four carved chair backs lined up on the bench, chisels and mallets hanging on cords, a box of wooden wedges. Warm lamp light. Empty.",
+    "09-gozne": "The central chamber of the labyrinth: the biggest stone cube of all, its six faces each with a tall cedar door, two of them larger and banded with iron, opposite each other. Iron rings and handholds on every wall and on the ceiling for climbing when the room turns. A faint glow along the seams of the stone. Empty.",
+    "12-armeria": "A rotating armoury inside a stone cube with a cedar door on every face: suits of plate armour wedged to the door frames with wooden wedges, round shields hanging point-down on one wall like teeth, swords on racks, wedges and a mallet on the floor. Cold steel light with candle glow. Empty.",
+    "13-acertijo": "A bare stone cube room with a cedar door on every face and a different large carved symbol in the centre of each face: a plate, a spoon, a cup, a candle, a chair and a small hand bell. A bronze dinner bell hangs from a chain in the very centre of the room. Mysterious, quiet. Empty.",
+    "14-lavanderia": "A laundry room inside a stone cube with a cedar door on every face: drying lines strung wall to wall with sheets, washtubs strapped to the floor, a slick wet floor with soap suds, and in one corner a huge faintly shimmering transparent cube of jelly with keys, a chamber pot and a silver spoon suspended inside it. Steamy, eerie. Empty of people.",
+    "15-posada": "A large guest room of an old seaside inn at dawn: four simple beds with rumpled blankets, travellers' packs, a window with wooden shutters and morning light, an ordinary pine-wood door. Calm, ordinary, relieved. Empty.",
 }
 
 FIGURAS = {
-    "sabina": "Sabina Lauro, woman of about 35, pale tired face, a long thick dark braid wet with rain, plain grey wool dress and dark shawl, one boot on her right foot and a stockinged left foot, holding her other boot in her hand, wary eyes.",
-    "teo": "Teo Lauro, lanky young man of about 28, curly brown hair, shirtsleeves and a worn waistcoat soaked with rain, scraped hands, anxious gentle face.",
-    "damian": "Damián Ferro, big broad-shouldered man of about 45, cropped greying beard, tired heavy face, linen nightshirt and work trousers, barefoot, holding a small worn woman's leather boot in his large hands.",
-    "amaro": "Amaro Lauro, frail old man of about 75, white stubble, linen nightshirt, a wool blanket over his shoulders, leaning on a walking stick.",
-    "nuno": "Nuno Abrantes, small bald printer of about 55, round spectacles, ink-blackened fingers, leather apron under a long dark coat with a lumpy lining, holding a composing stick.",
-    "ines": "Captain Inês Calvo of the City Guard, woman of about 40, short cropped dark hair, stern composed face, slate-blue tabard over a steel breastplate, oilskin rain cape, sword at the hip, holding a lantern.",
-    "baltasar": "Sergeant Baltasar Pires of the City Guard, stocky man of about 50, grey moustache, chewing a liquorice root, slate-blue tabard and leather jerkin, a satchel of iron wedges and a coil of rope over his shoulder, a short spear.",
-    "guardia": "A City Guard soldier, slate-blue tabard over mail, oilskin rain cape, spear and round shield, wet from the rain.",
-    "mastin": "A huge grey mastiff guard dog with a studded leather collar, standing, alert.",
-    "marta": "Marta Rebelo, laundress of about 30, sleeves rolled up, strong reddened hands, headscarf, holding a cloth bundle, protective and tense.",
-    "hijos": "Two small children of about five and seven, a girl and a boy, holding hands, in patched wool clothes, the boy holding a wooden toy horse on a cord.",
-    "lino": "Lino Mota, gaunt young man of about 27 recently out of prison, shaved head, threadbare clothes, carrying a rush-seat wooden chair on his back.",
+    "almoneda": "Almoneda, an ancient green hag disguised as a kindly grandmother: stooped old woman in a black dress, lace shawl and spotless white apron, grey hair in a bun, warm smile, but her skin is faintly mossy green and her fingers end in long dirty claws; she holds a wooden spoon.",
+    "nives": "Nives, a tiny very old woman of the town, flour on her hands and apron, sleeves rolled up, headscarf, wrinkled kind face, holding a loaf of bread.",
+    "ilario": "Ilario, a carpenter of about 60, lean and quiet, leather apron full of cedar shavings, a pencil behind his ear, a mallet in one hand and a wooden wedge in the other, looks down at his hands.",
+    "lia": "Lía, a girl of nine in a nightgown and woollen socks, tousled dark hair, brave frank face, holding a black cat in her arms.",
+    "espada": "An animated flying sword: an old household longsword with a worn leather grip and a little ribbon tied to the hilt, floating upright on its own, point down, faint glow along the blade.",
+    "armadura": "An animated suit of old plate armour, empty inside, slightly dented, with a lace doily still hooked on one pauldron and wooden wedge marks on its feet, standing ready, gauntlets raised.",
+    "capa": "A darkmantle: a squid-like creature with a dark rubbery cloak-like mantle spread wide and many short tentacles, hanging from the ceiling, seen from below.",
+    "cieno": "A gray ooze: a puddle-like blob of glistening grey slime rising like a wave, with small bubbles and a dissolved copper pot handle inside.",
+    "jalea": "An ochre jelly: a large amorphous blob of translucent yellow-orange jelly oozing forward, a half-dissolved wooden spoon inside.",
+    "cubo": "A gelatinous cube: a perfectly cube-shaped transparent wobbling block of jelly as tall as a man, with keys, a chamber pot and a silver spoon suspended inside it.",
 }
 
 AYUDAS = {
-    "orden": "A single old official paper document of the city prison: an aged vellum sheet with a red wax seal at the bottom, ornate printed border, empty space for text, ink stains, slightly crumpled, lying flat seen from above, filling the frame. Absolutely no text or letters at all.",
-    "nota": "A small torn scrap of cheap grey paper, slightly wet from rain, folded twice and unfolded, lying flat seen from above, filling the frame. Absolutely no text or letters.",
+    "libro": "An old leather-bound ledger lying open, seen from above, filling the frame: on its pages small paper labels are pasted in neat rows, each label blank, some yellowed, a few stained with dust. Absolutely no text, letters or numbers anywhere.",
+    "respaldos": "Four carved cedar chair backs side by side, seen from the front, filling the frame, each half-finished with a different carved flower (rose, daisy, thistle, lily) and a blank smooth oval cartouche in the middle. Wood shavings around them. Absolutely no text or letters.",
+    "caras": "Six square granite tiles arranged as the unfolded net of a cube (a cross shape), seen from above, filling the frame, each tile with one large simple carved symbol: a plate, a spoon, a cup, a candle, a chair and a small hand bell. Absolutely no text, letters or numbers.",
     "tarjeta": "A wide card of thick cream paper with a simple engraved border of six small doors at the corners and edges, slight wear, lying flat seen from above, filling the frame. Absolutely no text or letters.",
 }
 

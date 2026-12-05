@@ -74,5 +74,79 @@
    "h": 0.5298611111111111,
    "base": 0.98
   }
+ ],
+ "03-dormitorio-lia": [
+  {
+   "src": "modules/mr-puertas-de-nadie/assets/primer-plano/03-dormitorio-lia-1.webp",
+   "x": 0.000390625,
+   "y": 0.5479166666666667,
+   "w": 0.287890625,
+   "h": 0.4513888888888889,
+   "base": 1.0
+  }
+ ],
+ "15-posada": [
+  {
+   "src": "modules/mr-puertas-de-nadie/assets/primer-plano/15-posada-1.webp",
+   "x": 0.000390625,
+   "y": 0.6291666666666667,
+   "w": 0.3609375,
+   "h": 0.3701388888888889,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-puertas-de-nadie/assets/primer-plano/15-posada-2.webp",
+   "x": 0.778515625,
+   "y": 0.6576388888888889,
+   "w": 0.22109375,
+   "h": 0.3416666666666667,
+   "base": 1.0
+  }
+ ],
+ "04-taller": [
+  {
+   "src": "modules/mr-puertas-de-nadie/assets/primer-plano/04-taller-1.webp",
+   "x": 0.278515625,
+   "y": 0.4979166666666667,
+   "w": 0.502734375,
+   "h": 0.38472222222222224,
+   "base": 0.88
+  }
+ ],
+ "12-armeria": [
+  {
+   "src": "modules/mr-puertas-de-nadie/assets/primer-plano/12-armeria-1.webp",
+   "x": 0.000390625,
+   "y": 0.29791666666666666,
+   "w": 0.141015625,
+   "h": 0.7013888888888888,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-puertas-de-nadie/assets/primer-plano/12-armeria-2.webp",
+   "x": 0.81875,
+   "y": 0.29791666666666666,
+   "w": 0.180859375,
+   "h": 0.7013888888888888,
+   "base": 1.0
+  }
+ ],
+ "14-lavanderia": [
+  {
+   "src": "modules/mr-puertas-de-nadie/assets/primer-plano/14-lavanderia-1.webp",
+   "x": 0.000390625,
+   "y": 0.6576388888888889,
+   "w": 0.22109375,
+   "h": 0.31319444444444444,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-puertas-de-nadie/assets/primer-plano/14-lavanderia-2.webp",
+   "x": 0.859765625,
+   "y": 0.5979166666666667,
+   "w": 0.13984375,
+   "h": 0.3958333333333333,
+   "base": 1.0
+  }
  ]
 }

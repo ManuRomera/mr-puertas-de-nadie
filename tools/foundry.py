@@ -30,7 +30,7 @@ def fid(clave):
 
 
 # ---------------------------------------------------------------- carpetas
-CARPETAS = [("Actor", "pnj", L("Los escondidos", "The hidden"), "#7a5c1e"), ("Actor", "guardia", L("La Guardia", "The Watch"), "#2c4257"),
+CARPETAS = [("Actor", "coleccion", L("La colección", "The collection"), "#7a5c1e"), ("Actor", "ajuar", L("El ajuar", "The household"), "#2c4257"),
             ("Scene", "escenas", TITULO, "#4b3a26"), ("JournalEntry", "diarios", TITULO, "#7a5c1e"), ("Playlist", "listas", TITULO, "#7a5c1e")]
 FOLD = {k: fid(f"carpeta:{k}") for _, k, _, _ in CARPETAS}
 
@@ -43,19 +43,16 @@ def carpetas(lang):
 # ---------------------------------------------------------------- actores (fichas SRD con nombre, retrato y figura propios)
 # slug: (base SRD, carpeta, figura, nombre es, nombre en, generico)
 ACTORES = [
-    ("sabina", "plebeyo", "pnj", "sabina", "Sabina Lauro", "Sabina Lauro", False),
-    ("teo", "plebeyo", "pnj", "teo", "Teo Lauro", "Teo Lauro", False),
-    ("damian", "plebeyo", "pnj", "damian", "Damián Ferro", "Damián Ferro", False),
-    ("amaro", "plebeyo", "pnj", "amaro", "Amaro Lauro", "Amaro Lauro", False),
-    ("nuno", "plebeyo", "pnj", "nuno", "Nuno Abrantes", "Nuno Abrantes", False),
-    ("marta", "plebeyo", "pnj", "marta", "Marta Rebelo", "Marta Rebelo", False),
-    ("hijos", "plebeyo", "pnj", "hijos", "Los hijos de Marta", "Marta's children", False),
-    ("lino", "plebeyo", "pnj", "lino", "Lino Mota", "Lino Mota", False),
-    ("ines", "veterano", "guardia", "ines", "Inês Calvo, capitana", "Inês Calvo, captain", False),
-    ("baltasar", "maton", "guardia", "baltasar", "Sargento Baltasar Pires", "Sergeant Baltasar Pires", False),
-    ("baltasar-veterano", "veterano3", "guardia", "baltasar", "Sargento Baltasar Pires (nivel 3)", "Sergeant Baltasar Pires (level 3)", False),
-    ("guardia", "guardia", "guardia", "guardia", "Guardia", "Guard", True),
-    ("mastin", "mastin", "guardia", "mastin", "Mastín de la Guardia", "Watch mastiff", True),
+    ("almoneda", "saga", "coleccion", "almoneda", "Almoneda", "Almoneda", False),
+    ("nives", "plebeyo", "coleccion", "nives", "Nives", "Nives", False),
+    ("ilario", "plebeyo", "coleccion", "ilario", "Ilario", "Ilario", False),
+    ("lia", "plebeyo", "coleccion", "lia", "Lía", "Lía", False),
+    ("espada", "espada", "ajuar", "espada", "Espada voladora", "Flying sword", True),
+    ("armadura", "armadura", "ajuar", "armadura", "Armadura animada", "Animated armor", True),
+    ("capa", "capa", "ajuar", "capa", "Capa oscura", "Darkmantle", True),
+    ("cieno", "cieno", "ajuar", "cieno", "Cieno gris", "Gray ooze", True),
+    ("jalea", "jalea", "ajuar", "jalea", "Jalea ocre", "Ochre jelly", True),
+    ("cubo", "cubo", "ajuar", "cubo", "Cubo gelatinoso", "Gelatinous cube", True),
 ]
 ACTOR_ID = {a[0]: fid(f"actor:{a[0]}") for a in ACTORES}
 BIO = {}  # slug -> {lang: html}, sale de «Quién es quién»
@@ -71,7 +68,6 @@ def limpia(d):
 def actor(a, reglas, lang):
     slug, base, carpeta, fig, n_es, n_en, gen = a
     pack = "monsters" if reglas == "2014" else "actors24"
-    base = {"veterano3": "veterano" if reglas == "2014" else "guerrero"}.get(base, base)
     src = SRD[pack][base]; d = limpia(src); nombre = n_es if lang == "es" else n_en
     d.update({"_id": ACTOR_ID[slug], "name": nombre, "img": A(f"actores/retratos/{fig}.webp"), "folder": FOLD[carpeta], "sort": 0,
               "ownership": {"default": 0}, "flags": {MOD: {"slug": slug, "figura": fig}}})
@@ -79,10 +75,27 @@ def actor(a, reglas, lang):
     bio = BIO.get(slug, {}).get(lang, "")
     d["system"]["details"]["biography"] = {"value": bio, "public": ""}
     t = d["prototypeToken"]
-    t.update({"name": nombre.split(",")[0].split(" (")[0].replace("Sargento ", "").replace("Sergeant ", ""), "displayName": 30,
-              "actorLink": not gen, "disposition": -1 if carpeta == "guardia" else 0, "ring": {"enabled": False}})
+    t.update({"name": nombre, "displayName": 30, "actorLink": not gen,
+              "disposition": -1 if carpeta == "ajuar" or slug == "almoneda" else 1, "ring": {"enabled": False}})
     t["texture"] = {**t.get("texture", {}), "src": A(f"actores/figuras/{fig}.webp"), "scaleX": 1, "scaleY": 1}
+    if slug == "almoneda": guarida(d, lang)
     return d
+
+
+def guarida(d, lang):
+    """Acciones de guarida del Gozne (contenido propio, igual en 2014 y 2024): un rasgo con actividad de guarida en iniciativa 20."""
+    d["system"]["resources"]["lair"].update({"value": True, "initiative": 20})
+    base = next(i for i in d["items"] if i["type"] == "feat" and i["system"].get("activities"))
+    it = copy.deepcopy(base); act = copy.deepcopy(next(iter(it["system"]["activities"].values())))
+    aid = fid(f"actividad:guarida:{lang}")
+    act.update({"_id": aid, "type": "utility", "name": "", "activation": {"type": "lair", "value": None, "override": False, "condition": ""}})
+    texto = next("\n".join(l) for jc, _, ps in lee(lang) for pc, _, l in ps if pc == "guarida")
+    it.update({"_id": fid(f"item:guarida:{lang}"), "name": "Acciones de guarida: el Gozne" if lang == "es" else "Lair actions: the Hinge",
+               "sort": 900000, "effects": [], "flags": {MOD: {"guarida": True}}})
+    it["system"]["activities"] = {aid: act}
+    it["system"]["description"] = {"value": bloques(texto.splitlines(), lang), "chat": ""}
+    it.pop("_stats", None)
+    d["items"].append(it)
 
 
 # ---------------------------------------------------------------- diarios (content/diarios-LANG.md -> HTML de dnd5e)
@@ -154,9 +167,9 @@ def lee(lang):
 
 PAG = {}
 J_AYUDAS = fid("diario:ayudas")
-AYUDAS = {1: L("La orden de traslado", "The transfer order"), 2: L("La orden del sargento", "The sergeant's orders"),
-          3: L("La nota por debajo de la puerta", "The note under the door"), 4: L("Las reglas de las puertas", "The rules of the doors"),
-          5: L("¿Qué puerta abrías?", "Which door were you opening?")}
+AYUDAS = {1: L("Las puertas", "The doors"), 2: L("¿Qué tenías a mano?", "What did you have to hand?"),
+          3: L("El libro de la colección", "The ledger of the collection"), 4: L("Los respaldos", "The chair backs"),
+          5: L("Las seis caras", "The six faces")}
 
 
 def ids_paginas():
@@ -209,24 +222,22 @@ def bios(lang):
         for pc, _, lineas in ps:
             texto = "\n".join(l for l in lineas if not l.startswith("@Actor"))
             BIO.setdefault(pc, {})[lang] = bloques(texto.splitlines(), lang)
-    for s in ("hijos",): BIO.setdefault(s, {}).update(BIO.get("marta", {}))
-    BIO.setdefault("baltasar-veterano", {}).update(BIO.get("baltasar", {}))
 
 
 # ---------------------------------------------------------------- audio
 ETIQ = {"puerta": L("Puerta que chirría", "Creaking door"), "campana": L("Campana", "Bell"), "golpe-metal": L("Golpe de acero", "Steel strike"),
-        "latido": L("Latido", "Heartbeat"), "piedra": L("Piedra que muele", "Grinding stone"), "perro": L("El perro", "The dog"),
-        "martillo": L("Martillo en la cuña", "Hammer on a wedge"), "imprenta": L("La prensa", "The press"), "portazo": L("Portazo", "Door slams open"),
+        "latido": L("Latido", "Heartbeat"), "piedra": L("Piedra que muele", "Grinding stone"),
+        "martillo": L("Martillo en la cuña", "Hammer on a wedge"), "imprenta": L("La prensa", "The press"), "portazo": L("Portazo", "Door slams"),
         "lluvia": L("Lluvia", "Rain"), "corriente": L("Corriente del hueco", "Draught from the gap"), "viento": L("Viento", "Wind"),
-        "horno": L("Horno", "Oven"), "reloj": L("Reloj", "Clock")}
-ICONO = {"puerta": "door-open", "campana": "bell", "golpe-metal": "shield-halved", "latido": "heart-pulse", "piedra": "cube", "perro": "dog",
+        "horno": L("Horno", "Oven"), "reloj": L("Reloj", "Clock"), "agua": L("Agua", "Water")}
+ICONO = {"puerta": "door-open", "campana": "bell", "golpe-metal": "shield-halved", "latido": "heart-pulse", "piedra": "cube",
          "martillo": "hammer", "imprenta": "scroll", "portazo": "door-closed", "lluvia": "cloud-rain", "corriente": "wind", "viento": "wind",
-         "horno": "fire", "reloj": "clock"}
-NOMBRE_MUSICA = {"seis-puertas": L("Las seis puertas", "The six doors"), "hueco": L("El hueco", "The gap"), "casa-damian": L("La casa de Damián", "Damián's house"),
-                 "cocina": L("La cocina", "The kitchen"), "polvo": L("Las salas del polvo", "The dust rooms"), "cuerdas": L("La sala de las cuerdas", "The room of ropes"),
-                 "imprenta": L("La imprenta", "The print shop"), "gozne": L("El Gozne", "The Hinge"), "patio": L("El patio de la cerería", "The chandlery yard"),
-                 "epilogo": L("La mesa", "The table"), "motivo-tension": L("Tensión", "Tension"), "motivo-combate": L("Combate", "Combat"),
-                 "motivo-melancolia": L("Melancolía", "Melancholy")}
+         "horno": "fire", "reloj": "clock", "agua": "droplet"}
+NOMBRE_MUSICA = {"seis-puertas": L("Las seis puertas", "The six doors"), "hueco": L("El hueco", "The gap"), "dormitorio": L("Hogar", "Home"),
+                 "cocina": L("La cocina", "The kitchen"), "polvo": L("Las salas del polvo", "The dust rooms"), "taller": L("El taller", "The workshop"),
+                 "acertijo": L("El acertijo", "The riddle"), "gozne": L("El Gozne", "The Hinge"), "salas": L("Las salas que giran", "The turning rooms"),
+                 "posada": L("La posada", "The inn"), "motivo-tension": L("Tensión", "Tension"), "motivo-combate": L("Combate", "Combat"),
+                 "motivo-melancolia": L("La nana", "The lullaby")}
 
 
 def listas(lang):
@@ -247,19 +258,20 @@ def listas(lang):
 # ---------------------------------------------------------------- escenas
 # (imagen, nombre es, nombre en, música, efectos y ambientes, figuras, ayudas, página de lectura)
 ESC = [
-    ("00-portada", "Las puertas de nadie", "Nobody's Doors", "seis-puertas", ["amb-lluvia"], [], [5], "guia"),
-    ("01-seis-puertas", "La sala de las seis puertas", "The room of six doors", "seis-puertas", ["sfx-piedra", "sfx-puerta", "sfx-portazo", "sfx-martillo"], ["sabina", "damian"], [4, 5], "seis"),
-    ("03-dormitorio", "El dormitorio", "The bedroom", "casa-damian", ["amb-lluvia", "sfx-puerta"], ["damian", "sabina"], [], "seis"),
-    ("02-el-hueco", "El hueco", "The gap", "hueco", ["amb-corriente", "sfx-piedra", "sfx-latido"], ["teo", "damian", "sabina"], [], "hueco"),
-    ("05-cocina", "La cocina de Sabina", "Sabina's kitchen", "cocina", ["amb-horno", "sfx-piedra", "sfx-puerta"], ["sabina", "teo", "damian"], [4], "cocina"),
-    ("04-cuarto-amaro", "El cuarto de Amaro", "Amaro's room", "casa-damian", ["amb-reloj", "amb-lluvia"], ["amaro", "teo", "damian", "sabina"], [], "amaro"),
-    ("06-salas-polvo", "Las salas del polvo", "The dust rooms", "polvo", ["amb-viento", "sfx-piedra", "sfx-perro", "sfx-martillo"], [], [3], "polvo"),
-    ("07-sala-cuerdas", "La sala de las cuerdas", "The room of ropes", "cuerdas", ["amb-lluvia", "sfx-portazo", "sfx-piedra"], ["marta", "hijos"], [], "cuerdas"),
-    ("08-imprenta", "La imprenta de Nuno", "Nuno's print shop", "imprenta", ["sfx-imprenta", "sfx-piedra", "sfx-perro"], ["nuno", "sabina"], [1], "imprenta"),
-    ("09-gozne", "El Gozne", "The Hinge", "gozne", ["amb-lluvia", "sfx-piedra", "sfx-golpe-metal", "sfx-perro", "sfx-portazo"],
-     ["nuno", "sabina", "teo", "damian", "marta", "hijos", "guardia"], [1, 2], "gozne"),
-    ("10-patio-cereria", "El patio de la cerería", "The chandlery yard", "patio", ["amb-lluvia", "sfx-perro", "sfx-golpe-metal"], ["ines", "guardia", "mastin"], [], "salidas"),
-    ("11-sala-mesa", "La mesa de cuatro sillas", "The table of four chairs", "epilogo", ["amb-horno", "sfx-puerta", "sfx-campana"], ["lino"], [], "mesa"),
+    ("00-portada-coleccionista", "Las puertas de nadie", "Nobody's Doors", "seis-puertas", ["sfx-piedra", "sfx-campana"], [], [1], "guia"),
+    ("15-posada", "La posada de la Lonja Vieja", "The Old Exchange inn", "posada", ["amb-lluvia", "sfx-puerta"], [], [2], "de-que-va"),
+    ("01-seis-puertas", "La sala de las seis puertas", "The room of six doors", "seis-puertas", ["sfx-piedra", "sfx-puerta", "sfx-portazo", "sfx-golpe-metal"], ["espada"], [1, 2], "seis"),
+    ("02-el-hueco", "El hueco", "The gap", "hueco", ["amb-corriente", "sfx-piedra", "sfx-latido"], ["capa"], [], "hueco"),
+    ("05-cocina", "La cocina de Nives", "Nives's kitchen", "cocina", ["amb-horno", "sfx-puerta"], ["nives"], [], "cocina"),
+    ("04-taller", "El taller de Ilario", "Ilario's workshop", "taller", ["sfx-martillo", "sfx-puerta"], ["ilario"], [4], "taller"),
+    ("12-armeria", "La armería giratoria", "The turning armoury", "salas", ["sfx-golpe-metal", "sfx-portazo", "sfx-piedra", "sfx-martillo"], ["armadura", "espada"], [1], "armeria"),
+    ("14-lavanderia", "La lavandería del cubo", "The laundry of the cube", "salas", ["amb-agua", "sfx-piedra", "sfx-portazo"], ["cubo", "cieno"], [1], "lavanderia"),
+    ("13-acertijo", "El acertijo de las seis caras", "The riddle of six faces", "acertijo", ["sfx-campana", "sfx-piedra", "sfx-portazo"], [], [5], "acertijo"),
+    ("06-salas-polvo", "Las salas del polvo", "The dust rooms", "polvo", ["amb-viento", "sfx-puerta", "sfx-piedra"], ["jalea", "cieno"], [], "polvo"),
+    ("08-imprenta", "La imprenta de las etiquetas", "The label print shop", "polvo", ["sfx-imprenta", "sfx-piedra"], [], [3], "imprenta"),
+    ("03-dormitorio-lia", "El dormitorio de Lía", "Lía's bedroom", "dormitorio", ["amb-reloj", "sfx-puerta"], ["lia"], [], "dormitorio"),
+    ("09-gozne", "El Gozne", "The Hinge", "gozne", ["sfx-piedra", "sfx-portazo", "sfx-golpe-metal", "sfx-campana", "sfx-latido"], ["almoneda", "armadura"], [4], "gozne"),
+    ("11-sala-mesa", "El comedor", "The dining room", "dormitorio", ["amb-horno", "sfx-campana", "sfx-latido"], ["almoneda"], [4], "comedor"),
 ]
 PRIMER = json.load(open(R / "content" / "primer-plano.json")) if (R / "content" / "primer-plano.json").exists() else {}
 
@@ -285,7 +297,7 @@ def escenas(lang):
                                                          "fit": "fill", "anchorX": 0.5, "anchorY": 0.5},
                 "x": mx, "y": my, "width": mw, "height": mh, "elevation": 1000, "sort": 0, "rotation": 0, "alpha": 1, "hidden": False, "locked": True,
                 "restrictions": {"light": False, "weather": False}, "occlusion": {"mode": 0, "alpha": 0}, "video": {"loop": True, "autoplay": True, "volume": 0}, "flags": {}}
-        out.append({"_id": fid(f"escena:{slug}"), "name": f"{i:02d} · {nombre}", "navName": nombre, "active": False, "navigation": i < 6, "navOrder": i,
+        out.append({"_id": fid(f"escena:{slug}"), "name": f"{i:02d} · {nombre}", "navName": nombre, "active": False, "navigation": False, "navOrder": i,
                     "background": {"src": A(f"escenas/{img}.webp"), "anchorX": 0, "anchorY": 0, "offsetX": 0, "offsetY": 0, "scaleX": 1, "scaleY": 1, "tint": "#ffffff"},
                     "width": w, "height": h, "padding": 0, "backgroundColor": "#14100c",
                     "grid": {"type": 0, "size": 200, "style": "solidLines", "thickness": 1, "color": "#000000", "alpha": 0, "distance": 5, "units": "ft"},
@@ -301,26 +313,23 @@ def direccion(lang):
     es = lang == "es"
     ref = lambda k: {"flag": [MOD, "slug", k]}
     cue = lambda k: {"label": ETIQ[k.split("-", 1)[1]][lang], "icon": ICONO[k.split("-", 1)[1]], "sound": ref(k)}
-    motivos = [("tension", L("Tensión", "Tension"), "eye"), ("combate", L("Combate", "Combat"), "hand-fist"), ("melancolia", L("Melancolía", "Melancholy"), "cloud-rain")]
-    dev = L(["La cocina de Sabina se pega a casa de Damián.", "La sala de las cuerdas se pega a casa del antiguo amo de Marta.",
-             "La imprenta se pega al cuerpo de guardia.", "Todos los refugios quedan pegados: la capitana entra con todos sus guardias."],
-            ["Sabina's kitchen sticks to Damián's house.", "The room of ropes sticks to the house of Marta's old master.",
-             "The print shop sticks to the guardhouse.", "Every refuge is stuck: the captain comes in with all her guards."])
-    giro = L(["Primer asalto: el laberinto empieza a girar.", "Segundo asalto: todas las puertas rechinan a la vez.", "Tercer asalto: cada refugio tiene puerta nueva."],
-             ["First round: the maze starts to turn.", "Second round: every door grinds at once.", "Third round: every refuge has a new door."])
+    motivos = [("tension", L("Tensión", "Tension"), "eye"), ("combate", L("Combate", "Combat"), "hand-fist"), ("melancolia", L("La nana", "The lullaby"), "moon")]
+    mesa = L(["Platos: ruido de loza por las rendijas.", "Velas: luz bajo las puertas, y la nana.", "Sillas: patas que se arrastran, arriba o abajo.",
+              "La campana: todas las puertas llevan al Gozne."],
+             ["Plates: the clatter of crockery through the cracks.", "Candles: light under the doors, and the lullaby.",
+              "Chairs: chair legs dragging, above or below.", "The bell: every door leads to the Hinge."])
     hitos = [("reglas", L("Si se cierran las seis, la sala gira", "Shut all six and the room turns")),
-             ("devolucion", L("Las salas vuelven a casa de quien más busca", "Rooms return to whoever searches hardest")),
-             ("gozne", L("El Gozne: dos puertas a la vez", "The Hinge: two doors at once")),
-             ("guardia", L("La Guardia busca a Nuno", "The Watch is after Nuno")),
-             ("hojas", L("Las cuarenta hojas", "The forty sheets")),
-             ("una-hoja", L("Con una hoja basta", "One sheet is enough"))]
+             ("nombre", L("La señora se llama Almoneda", "The lady is called Almoneda")),
+             ("salida", L("Si ella muere, todo vuelve a su casa", "If she dies, everything goes home")),
+             ("gozne", L("Todas las puertas acaban en el Gozne", "Every door ends at the Hinge")),
+             ("cunas", L("Dos cuñas a la vez fijan el Gozne", "Two wedges at once pin the Hinge")),
+             ("sillas", L("Cuatro sillas con vuestros nombres", "Four chairs with your names"))]
     pack = {"schema": 1, "id": MOD, "title": TITULO[lang], "version": VERSION, "author": "Manuel Romera Chinchilla", "license": "CC BY 4.0 (SRD) · MR-",
             "settings": {"fade": 3.5,
                          "motifs": [{"id": i, "label": l[lang], "icon": c, "music": ref(f"motivo-{i}")} for i, l, c in motivos],
                          "effects": [cue("sfx-piedra"), cue("sfx-puerta"), cue("sfx-latido")],
                          "markers": {"clocks": [
-                             {"id": "devolucion", "label": "La Devolución" if es else "The Return", "segments": 4, "public": False, "announce": False, "phrases": dev[lang]},
-                             {"id": "giro", "label": "El giro" if es else "The Turn", "segments": 3, "public": True, "announce": True, "phrases": giro[lang]}],
+                             {"id": "mesa", "label": "La mesa puesta" if es else "The table is laid", "segments": 4, "public": False, "announce": False, "phrases": mesa[lang]}],
                              "milestones": [{"id": k, "label": l[lang], "public": True} for k, l in hitos]}},
             "scenes": []}
     nombres = {a[0]: (a[4] if es else a[5]) for a in ACTORES}
@@ -335,12 +344,14 @@ def direccion(lang):
     return pack
 
 
-DESC = L("<p>Cuatro desconocidos caen, cada uno por su puerta, en un laberinto de habitaciones escondidas. Esta noche la Guardia ha forzado la entrada "
-         "y cada refugio vuelve a casa de quien más busca a quien vive en él. Una sesión de dos horas para nivel 1-3: diarios con las tiradas enlazadas, "
-         "doce escenas, retratos y figuras, cinco ayudas, banda sonora e integración con MR- Dirección.</p>",
-         "<p>Four strangers fall, each through their own door, into a maze of hidden rooms. Tonight the Watch has forced the way in, and every refuge "
-         "is returning to the house of whoever most wants to find the person living in it. A two-hour session for levels 1-3: journals with linked rolls, "
-         "twelve scenes, portraits and figures, five handouts, a soundtrack and MR- Dirección integration.</p>")
+DESC = L("<p>Cuatro viajeros se duermen en una posada y despiertan en la colección de una saga: cubos de piedra de seis puertas que giran al cerrarse, "
+         "cada uno con una habitación robada dentro. Hay que salir, y por el camino entender para qué los quiere. Una mazmorra en tres dimensiones de 3-4 horas "
+         "para nivel 3 (con tabla para 1 y 2), reglas de 2014 y 2024: diarios con las tiradas enlazadas, catorce escenas, retratos y figuras, acciones de guarida, "
+         "cinco ayudas, banda sonora e integración con MR- Dirección.</p>",
+         "<p>Four travellers fall asleep at an inn and wake inside a hag's collection: six-door stone cubes that turn when shut, each holding a stolen room. "
+         "They must get out, and on the way work out what she wants them for. A 3-4 hour three-dimensional dungeon for 3rd level (with a table for 1st and 2nd), "
+         "2014 and 2024 rules: journals with linked rolls, fourteen scenes, portraits and figures, lair actions, five handouts, a soundtrack and "
+         "MR- Dirección integration.</p>")
 
 
 def main():
@@ -353,7 +364,7 @@ def main():
             acts = [actor(a, reglas, lang) for a in ACTORES]
             for k, d in enumerate(acts): d["sort"] = (k + 1) * 100
             regla_txt = {"es": {"2014": "reglas de 2014", "2024": "reglas de 2024"}, "en": {"2014": "2014 rules", "2024": "2024 rules"}}[lang][reglas]
-            advs.append({"_id": fid(f"aventura:{lang}:{reglas}"), "name": f"{TITULO[lang]} ({regla_txt})", "img": A("escenas/00-portada.webp"),
+            advs.append({"_id": fid(f"aventura:{lang}:{reglas}"), "name": f"{TITULO[lang]} ({regla_txt})", "img": A("escenas/00-portada-coleccionista.webp"),
                          "sort": len(advs), "caption": f"D&D 5.ª · {regla_txt}" if lang == "es" else f"D&D 5e · {regla_txt}", "description": DESC[lang],
                          "actors": acts, "items": [], "scenes": esc, "journal": js, "playlists": pls, "tables": [], "macros": [], "cards": [],
                          "combats": [], "folders": carpetas(lang), "flags": {MOD: {"version": VERSION, "lang": lang, "reglas": reglas}}})

@@ -1,8 +1,8 @@
 {
   "id": "mr-puertas-de-nadie",
   "title": "MR- Las puertas de nadie",
-  "version": "1.0.1",
-  "description": "<p><strong>ES ·</strong> Aventura de una sesión (unas dos horas) para D&D 5.ª, reglas de 2014 y de 2024, cuatro personajes de nivel 1 a 3. Cuatro desconocidos caen en un laberinto de habitaciones escondidas la noche en que la Guardia fuerza la entrada. Diarios con tiradas enlazadas, doce escenas, retratos y figuras, cinco ayudas, banda sonora y MR- Dirección.</p><p><strong>EN ·</strong> One-session adventure (about two hours) for D&D 5e, 2014 and 2024 rules, four characters of levels 1 to 3. Four strangers fall into a maze of hidden rooms on the night the Watch forces its way in. Journals with linked rolls, twelve scenes, portraits and figures, five handouts, a soundtrack and MR- Dirección.</p>",
+  "version": "2.0.0",
+  "description": "<p><strong>ES ·</strong> Mazmorra en tres dimensiones de una sesión (3-4 horas) para D&D 5.ª, reglas de 2014 y de 2024, cuatro personajes de nivel 3 (con tabla para 1 y 2). Cuatro viajeros despiertan en la colección de una saga: cubos de piedra con seis puertas que giran al cerrarse. Diarios con tiradas enlazadas, catorce escenas, retratos y figuras, acciones de guarida, cinco ayudas, banda sonora, libro PDF y MR- Dirección.</p><p><strong>EN ·</strong> A one-session three-dimensional dungeon (3-4 hours) for D&D 5e, 2014 and 2024 rules, four 3rd-level characters (with a table for 1st and 2nd). Four travellers wake inside a hag's collection: six-door stone cubes that turn when shut. Journals with linked rolls, fourteen scenes, portraits and figures, lair actions, five handouts, a soundtrack, a PDF book and MR- Dirección.</p>",
   "authors": [
     {
       "name": "Manuel Romera Chinchilla",
@@ -69,7 +69,7 @@
   ],
   "url": "https://github.com/ManuRomera/mr-puertas-de-nadie",
   "manifest": "https://github.com/ManuRomera/mr-puertas-de-nadie/releases/latest/download/module.json",
-  "download": "https://github.com/ManuRomera/mr-puertas-de-nadie/releases/download/v1.0.1/mr-puertas-de-nadie.zip",
+  "download": "https://github.com/ManuRomera/mr-puertas-de-nadie/releases/download/v2.0.0/mr-puertas-de-nadie.zip",
   "readme": "https://github.com/ManuRomera/mr-puertas-de-nadie#readme",
   "changelog": "https://github.com/ManuRomera/mr-puertas-de-nadie/blob/main/CHANGELOG.md",
   "license": "https://github.com/ManuRomera/mr-puertas-de-nadie/blob/main/NOTICE.md",

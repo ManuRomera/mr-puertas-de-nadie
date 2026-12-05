@@ -12,66 +12,55 @@ TINTA = (38, 28, 20)
 
 # (fondo, márgenes x0,y0,x1, [(estilo, texto)])  estilo: t título · p párrafo · f firma a mano · m texto a mano · s sello · l lista · r fila de tabla · e espacio
 AYUDAS = {
- 1: {"fondo": "orden", "caja": (215, 250, 810), "es": [
-   ("t", "CÁRCEL REAL DEL PÓSITO"), ("t2", "Orden de traslado"),
-   ("p", "Por mandato del juez de la Lonja, entréguese al portador, para su traslado a la prisión de la Torre del Faro, a la presa"),
-   ("m", "Sabina Lauro, de veintiocho años,"), ("p", "por causa de heridas."),
-   ("p", "El carro hará parada en el almacén de la sal, donde se dará recibo."), ("e", ""),
-   ("p", "Recibido en el almacén de la sal, en la noche de la feria de la sal:"),
-   ("fs", "Rui Calvo · Lino Mota · Bento Sá")],
-  "en": [
-   ("t", "ROYAL GRANARY GAOL"), ("t2", "Transfer order"),
-   ("p", "By order of the judge of the Exchange, deliver to the bearer, for transfer to the prison of the Lighthouse Tower, the prisoner"),
-   ("m", "Sabina Lauro, aged twenty-eight,"), ("p", "on account of wounding."),
-   ("p", "The cart shall stop at the salt warehouse, where a receipt shall be given."), ("e", ""),
-   ("p", "Received at the salt warehouse, on the night of the salt fair:"),
-   ("fs", "Rui Calvo · Lino Mota · Bento Sá")]},
- 2: {"fondo": "nota", "caja": (150, 250, 874), "es": [
-   ("m", "Sargento Pires:"), ("e", ""),
-   ("m", "Entra por la puerta de la lavandería con dos y el perro. Busca al impresor Nuno Abrantes. Le quiero vivo y para el juez. No toques a nadie más si no te estorba."), ("e", ""),
-   ("m", "Cuando le tengas, llévale a la sala redonda. La puerta sin pomo se empuja desde vuestro lado; yo tendré abierta la de roble."), ("e", ""),
-   ("f", "— I. Calvo, capitana")],
-  "en": [
-   ("m", "Sergeant Pires:"), ("e", ""),
-   ("m", "Go in through the laundry door with two men and the dog. Find the printer Nuno Abrantes. I want him alive and for the judge. Touch nobody else unless they get in your way."), ("e", ""),
-   ("m", "When you have him, take him to the round room. The handleless door is pushed from your side; I'll have the oak one open."), ("e", ""),
-   ("f", "— I. Calvo, captain")]},
- 3: {"fondo": "nota", "caja": (170, 420, 854), "es": [
-   ("m", "La capitana quiere vivo al impresor. Tráelo a la sala redonda. Nadie más tiene que salir mal de esto."), ("e", ""),
-   ("f", "— B. P., por orden de la capitana")],
-  "en": [
-   ("m", "The captain wants the printer alive. Bring him to the round room. Nobody else has to come out of this badly."), ("e", ""),
-   ("f", "— B. P., by the captain's order")]},
- 4: {"fondo": "tarjeta", "caja": (200, 270, 824), "es": [
+ 1: {"fondo": "tarjeta", "caja": (200, 250, 824), "es": [
    ("t", "Las puertas"), ("e", ""),
-   ("l", "Cada sala tiene seis puertas."),
-   ("l", "Si se cierran las seis, la sala gira, y lo que había detrás de cada puerta ya no está."),
-   ("l", "Una puerta abierta sujeta su sala. Alguien, o algo, tiene que sujetarla: una mano, hierro, una cuerda atada al otro lado."),
-   ("l", "Mira antes de cruzar."),
-   ("l", "Siempre se baja hacia el centro.")],
+   ("l", "Cada sala es un cubo con seis puertas."),
+   ("l", "Si se cierran las seis, la sala gira. Lo que era pared pasa a ser suelo."),
+   ("l", "Quien no esté agarrado a algo, cae."),
+   ("l", "Una puerta abierta y sujeta fija la sala: una mano, una cuña, la tranca."),
+   ("l", "Una puerta abierta que nadie sujeta se cierra sola."),
+   ("l", "Ninguna puerta da afuera.")],
   "en": [
    ("t", "The doors"), ("e", ""),
-   ("l", "Every room has six doors."),
-   ("l", "If all six are shut, the room turns, and what was behind each door is gone."),
-   ("l", "An open door holds its room. Someone, or something, has to hold it: a hand, iron, a rope tied on the far side."),
-   ("l", "Look before you cross."),
-   ("l", "The way to the centre is always down.")]},
- 5: {"fondo": "tarjeta", "caja": (200, 260, 824), "es": [
-   ("t", "¿Qué puerta abrías?"), ("e", ""),
-   ("r", "1 · La de tu casa. Alguien que vive contigo la prestaba."),
-   ("r", "2 · Un portal de la calle, junto a la cerería, huyendo de la lluvia."),
-   ("r", "3 · El cuerpo de guardia. Sirves en la Guardia, o serviste."),
-   ("r", "4 · La escribanía del juzgado. Copias papeles para los jueces."),
-   ("r", "5 · El almacén de la sal. Trabajaste allí."),
-   ("r", "6 · La sacristía de un templo que esconde gente.")],
+   ("l", "Every room is a cube with six doors."),
+   ("l", "If all six are shut, the room turns. What was a wall becomes the floor."),
+   ("l", "Anyone not holding on to something falls."),
+   ("l", "An open door that is held keeps the room still: a hand, a wedge, the bar."),
+   ("l", "An open door nobody holds swings shut."),
+   ("l", "No door leads outside.")]},
+ 2: {"fondo": "tarjeta", "caja": (200, 260, 824), "es": [
+   ("t", "¿Qué tenías a mano?"), ("e", ""),
+   ("r", "1 · Una cuerda de 15 m."),
+   ("r", "2 · La tranca de la puerta."),
+   ("r", "3 · Una lámpara de aceite."),
+   ("r", "4 · La manta."),
+   ("r", "5 · Una jarra de agua."),
+   ("r", "6 · El orinal."), ("e", ""),
+   ("p", "Tira 1d6, sin repetir. Cada cosa tiene un uso ahí dentro.")],
   "en": [
-   ("t", "Which door were you opening?"), ("e", ""),
-   ("r", "1 · Your own front door. Someone who lives with you was lending it."),
-   ("r", "2 · A street doorway by the chandlery, out of the rain."),
-   ("r", "3 · The guardhouse. You serve in the Watch, or did."),
-   ("r", "4 · The court clerks' office. You copy papers for the judges."),
-   ("r", "5 · The salt warehouse. You worked there."),
-   ("r", "6 · The vestry of a temple that hides people.")]},
+   ("t", "What did you have to hand?"), ("e", ""),
+   ("r", "1 · A 50-foot rope."),
+   ("r", "2 · The door bar."),
+   ("r", "3 · An oil lamp."),
+   ("r", "4 · The blanket."),
+   ("r", "5 · A jug of water."),
+   ("r", "6 · The chamber pot."), ("e", ""),
+   ("p", "Roll 1d6, no repeats. Everything has a use in there.")]},
+ # el libro: una entrada a mano en cada etiqueta (centros medidos sobre el fondo)
+ 3: {"fondo": "libro", "etiquetas": {"x": ((130, 478), (556, 904)), "y": (322, 470, 600, 730, 858, 988, 1120)}, "es": [
+   ["El comedor. Mío. Cuatro sillas.", "Cocina, calle del Tinte. Con lo que haya dentro: una.",
+    "Taller, puerto de abajo. Con lo que haya dentro: uno. Que talle puertas.", "Dormitorio. Con lo que haya dentro: una niña y un gato.",
+    "polvo", "polvo", "polvo"],
+   ["polvo", "polvo", "polvo", "polvo",
+    "Cuarto grande, posada de la Lonja Vieja. Con lo que haya dentro: cuatro. Para la mesa."]],
+  "en": [
+   ["The dining room. Mine. Four chairs.", "Kitchen, Dyers' Street. With whatever is inside: one.",
+    "Workshop, lower harbour. With whatever is inside: one. To carve doors.", "Bedroom. With whatever is inside: a girl and a cat.",
+    "dust", "dust", "dust"],
+   ["dust", "dust", "dust", "dust",
+    "Big room, Old Exchange inn. With whatever is inside: four. For the table."]]},
+ 4: {"fondo": "respaldos", "caja": (0, 0, 1024), "es": [], "en": []},
+ 5: {"fondo": "caras", "caja": (0, 0, 1024), "es": [], "en": []},
 }
 ESTILO = {"t": (FELL, 50, 1.15, "c"), "t2": (FELL, 40, 1.3, "c"), "p": (FELL, 36, 1.3, "l"), "m": (MANO, 54, 1.1, "l"),
           "f": (MANO, 54, 1.2, "r"), "l": (FELL, 42, 1.3, "l"), "r": (FELL, 40, 1.25, "l"), "e": (FELL, 24, 1, "l"), "fs": (MANO, 44, 1.2, "c")}
@@ -88,7 +77,14 @@ def envuelve(d, texto, fuente, ancho):
 
 def pinta(n, lang):
     a = AYUDAS[n]; im = Image.open(R / f"assets/ayudas/fondos/{a['fondo']}.webp").convert("RGB"); d = ImageDraw.Draw(im)
-    x0, y, x1 = a["caja"]
+    if "etiquetas" in a:
+        f = ImageFont.truetype(MANO, 29)
+        for (x0, x1), col in zip(a["etiquetas"]["x"], a[lang]):
+            for yc, texto in zip(a["etiquetas"]["y"], col):
+                ls = envuelve(d, texto, f, x1 - x0 - 24); y = yc - len(ls) * 16 - 4
+                for ln in ls: d.text(((x0 + x1 - d.textlength(ln, font=f)) / 2, y), ln, font=f, fill=TINTA); y += 32
+        a = {**a, lang: []}
+    x0, y, x1 = a.get("caja", (0, 0, 0))
     for est, texto in a[lang]:
         fam, tam, interl, al = ESTILO[est]; f = ImageFont.truetype(fam, tam)
         if est == "e": y += tam; continue

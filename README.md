@@ -27,25 +27,27 @@
 
 # MR- Las puertas de nadie
 
-**¿Quién tiene derecho a saber dónde vives?** Cuatro desconocidos abren a la vez cuatro puertas corrientes de la ciudad y caen, cada uno por la suya, en un laberinto de habitaciones escondidas donde vive gente que huyó. Esta noche la Guardia ha forzado la entrada, y cada refugio vuelve a casa de quien más busca a quien vive en él.
+**Os dormisteis en una posada. Os despertáis en una sala de piedra con seis puertas.** Una saga, Almoneda, colecciona habitaciones de casas ajenas con lo que haya dentro, y anoche se llevó la vuestra. Su colección son cubos de piedra que **giran 90° cuando se cierran sus seis puertas**: lo que era pared pasa a ser suelo. Hay que salir, y por el camino cuatro pistas dicen para qué os quiere.
 
-Aventura original de **una sesión (unas dos horas)** para **Dungeons & Dragons 5.ª edición**, cuatro personajes de **nivel 1 a 3**. Funciona con las **reglas de 2014 y de 2024**: el módulo mira el idioma y las reglas de tu mundo e importa la versión que toca.
+Mazmorra original en tres dimensiones, de **una sesión de 3-4 horas**, para **Dungeons & Dragons 5.ª edición** y cuatro personajes de **nivel 3** (con tabla para jugarla a nivel 1 o 2). Funciona con las **reglas de 2014 y de 2024**: el módulo mira el idioma y las reglas de tu mundo e importa la versión que toca.
 
-<p align="center"><img src="docs/img/escena-es.webp" alt="La cocina de Sabina con la barra de MR- Dirección" width="49%"> <img src="docs/img/diario-es.webp" alt="Diario de la cocina con recuadros y tiradas enlazadas" width="49%"></p>
+<p align="center"><img src="docs/img/escena-es.webp" alt="El taller de Ilario con la barra de MR- Dirección" width="49%"> <img src="docs/img/diario-es.webp" alt="Diario con recuadros y tiradas enlazadas" width="49%"></p>
 
 ### Qué trae
 
-- **La aventura entera en diarios**, escena a escena: texto para leer en voz alta en recuadros, notas para el director y cada tirada enlazada (un clic pide la prueba o la salvación con su CD).
-- **Doce escenas ilustradas**, vacías para poner encima las figuras, con **primeros planos**: camas, prensas y mesas tapan a quien pasa por detrás.
-- **Trece personajes** con retrato y figura de cuerpo entero, sobre fichas del **SRD 5.1** (2014) o **5.2** (2024).
-- **Cinco ayudas** como imagen: la orden de traslado, la orden del sargento, la nota, las reglas de las puertas y «¿Qué puerta abrías?».
+- **La aventura entera en diarios**, sala a sala: texto para leer en voz alta en recuadros, notas para el director y cada tirada enlazada (un clic pide la prueba o la salvación con su CD).
+- **Reglas de la mazmorra que gira:** caídas, cuñas, empujar enemigos por las puertas, el hueco entre cubos con su propia gravedad, y cómo funcionan aquí *Caída de pluma*, *Paso brumoso*, *Mano de mago*, *Cerradura arcana*, *Dormir* y *Detectar magia*.
+- **Catorce escenas ilustradas**, vacías para poner encima las figuras, con **primeros planos**: camas, bancos y tinas tapan a quien pasa por detrás.
+- **Diez personajes y monstruos** con retrato y figura, sobre fichas del **SRD 5.1** (2014) o **5.2** (2024). Almoneda trae sus **acciones de guarida** en la iniciativa 20.
+- **Tabla de equilibrio por nivel** (1, 2 y 3) para cada encuentro.
+- **Cinco ayudas** como imagen: las puertas, ¿qué tenías a mano?, el libro de la colección, los respaldos y las seis caras del acertijo.
 - **Banda sonora** (Scott Buckley y Kevin MacLeod), ambientes y efectos en listas de reproducción.
-- **MR- Dirección**: cada escena con su música, efectos, figuras, ayudas y lectura; motivos con fundido cruzado; relojes *La Devolución* y *El giro*; hitos.
-- **El libro en PDF** ([descargar](https://github.com/ManuRomera/mr-puertas-de-nadie/releases/latest/download/Las-puertas-de-nadie.pdf)), 24 páginas A4 listas para imprimir: la aventura por capítulos con sus ilustraciones, los perfiles del SRD de 2014 y 2024 y las ayudas a página completa. Sirve para dirigir sin Foundry.
+- **MR- Dirección**: cada escena con su música, efectos, figuras, ayudas y lectura; motivos con fundido cruzado (entre ellos, la nana); el reloj *La mesa puesta*; hitos.
+- **El libro en PDF** ([descargar](https://github.com/ManuRomera/mr-puertas-de-nadie/releases/latest/download/Las-puertas-de-nadie.pdf)), 27 páginas A4 listas para imprimir: la aventura por capítulos con sus ilustraciones, los perfiles del SRD de 2014 y 2024 y las ayudas a página completa. Sirve para dirigir sin Foundry.
 - **Piel de fichas y tiradas de dnd5e** (pizarra mojada y luz de vela) con modo claro y oscuro, y **portada del mundo**.
 
-<p align="center"><img src="docs/img/escenas.webp" alt="Las doce escenas" width="100%"></p>
-<p align="center"><img src="docs/img/personajes.webp" alt="Figuras de los personajes" width="100%"></p>
+<p align="center"><img src="docs/img/escenas.webp" alt="Las catorce escenas" width="100%"></p>
+<p align="center"><img src="docs/img/personajes.webp" alt="Figuras de personajes y monstruos" width="100%"></p>
 <p align="center"><img src="docs/img/ayudas.webp" alt="Las cinco ayudas" width="100%"></p>
 
 ### Instalación
@@ -60,7 +62,7 @@ Actívalo en un mundo de **dnd5e 5.x**. En un mundo vacío se importa solo; si y
 
 ### Contenido
 
-Trata **violencia de pareja (pasada)**, cárcel y una muerte en prisión, siempre en elipsis. El diario *Antes de jugar* explica cómo llevarlo y una alternativa.
+Una saga que colecciona gente y una niña coleccionada (en una sala opcional que se puede quitar). No hay muertes en escena salvo las de los monstruos.
 
 ---
 
@@ -68,22 +70,28 @@ Trata **violencia de pareja (pasada)**, cárcel y una muerte en prisión, siempr
 
 # MR- Nobody's Doors
 
-**Who has the right to know where you live?** Four strangers open four ordinary doors in the city at the same moment and fall, each through their own, into a maze of hidden rooms where people who ran away now live. Tonight the Watch has forced its way in, and every refuge is returning to the house of whoever most wants to find the person living in it.
+**You fell asleep at an inn. You wake in a stone room with six doors.** A hag, Almoneda, collects rooms from other people's houses with whatever is inside, and last night she took yours. Her collection is made of stone cubes that **turn 90° when all six of their doors are shut**: what was a wall becomes the floor. You have to get out, and on the way four clues tell you what she wants you for.
 
-An original **one-session adventure (about two hours)** for **Dungeons & Dragons 5th edition**, four characters of **levels 1 to 3**. It works with the **2014 and the 2024 rules**: the module checks your world's language and rules and imports the matching version.
+An original three-dimensional dungeon, **one 3-4 hour session**, for **Dungeons & Dragons 5th edition** and four **3rd-level** characters (with a table to play it at 1st or 2nd level). It works with the **2014 and the 2024 rules**: the module checks your world's language and rules and imports the matching version.
 
-<p align="center"><img src="docs/img/escena-en.webp" alt="Nuno's print shop, with the press in front of the figures" width="49%"> <img src="docs/img/diario-en.webp" alt="Journal with read-aloud boxes and linked rolls" width="49%"></p>
+<p align="center"><img src="docs/img/escena-en.webp" alt="Ilario's workshop: the bench in front of the figure, with the MR- Dirección bar" width="49%"> <img src="docs/img/diario-en.webp" alt="Journal with read-aloud boxes and linked rolls" width="49%"></p>
 
 ### What's inside
 
-- **The whole adventure as journals**, scene by scene: read-aloud boxes, GM notes and every roll linked (one click requests the check or save at its DC).
-- **Twelve illustrated scenes**, left empty for your figures, with **foreground depth**: beds, presses and tables hide whoever walks behind them.
-- **Thirteen characters** with portrait and full-body figure, built on **SRD 5.1** (2014) or **5.2** (2024) stat blocks.
-- **Five handouts** as images: the transfer order, the sergeant's orders, the note, the rules of the doors and "Which door were you opening?".
+- **The whole adventure as journals**, room by room: read-aloud boxes, GM notes and every roll linked (one click requests the check or save at its DC).
+- **Rules for the turning dungeon:** falls, wedges, pushing enemies through doors, the gap between cubes with its own gravity, and how *Feather Fall*, *Misty Step*, *Mage Hand*, *Arcane Lock*, *Sleep* and *Detect Magic* work here.
+- **Fourteen illustrated scenes**, left empty for your figures, with **foreground depth**: beds, benches and tubs hide whoever walks behind them.
+- **Ten characters and monsters** with portrait and figure, built on **SRD 5.1** (2014) or **5.2** (2024) stat blocks. Almoneda comes with her **lair actions** on initiative 20.
+- **A balance table by level** (1st, 2nd and 3rd) for every encounter.
+- **Five handouts** as images: the doors, what did you have to hand?, the ledger of the collection, the chair backs and the six faces of the riddle.
 - **Soundtrack** (Scott Buckley and Kevin MacLeod), ambiences and effects in playlists.
-- **MR- Dirección**: every scene with its music, effects, figures, handouts and reading; crossfading motifs; *The Return* and *The Turn* clocks; milestones.
-- **The PDF book** ([download](https://github.com/ManuRomera/mr-puertas-de-nadie/releases/latest/download/Nobodys-Doors.pdf)), 24 print-ready A4 pages: the adventure chapter by chapter with its illustrations, the 2014 and 2024 SRD profiles and the handouts at full page. You can run it without Foundry.
+- **MR- Dirección**: every scene with its music, effects, figures, handouts and reading; crossfading motifs (the lullaby among them); *The table is laid* clock; milestones.
+- **The PDF book** ([download](https://github.com/ManuRomera/mr-puertas-de-nadie/releases/latest/download/Nobodys-Doors.pdf)), 27 print-ready A4 pages: the adventure chapter by chapter with its illustrations, the 2014 and 2024 SRD profiles and the handouts at full page. You can run it without Foundry.
 - **dnd5e sheet and roll skin** (wet slate and candlelight) in light and dark modes, plus a **world cover**.
+
+<p align="center"><img src="docs/img/escenas.webp" alt="The fourteen scenes" width="100%"></p>
+<p align="center"><img src="docs/img/personajes.webp" alt="Character and monster figures" width="100%"></p>
+<p align="center"><img src="docs/img/ayudas.webp" alt="The five handouts" width="100%"></p>
 
 ### Installation
 
@@ -97,7 +105,7 @@ Enable it in a **dnd5e 5.x** world. In an empty world it imports itself; if the 
 
 ### Content
 
-It deals with **domestic violence (in the past)**, prison and a death in custody, always in ellipsis. The *Before you play* journal explains how to handle it and offers an alternative.
+A hag who collects people and a collected little girl (in an optional room you can remove). There are no deaths on screen except monsters'.
 
 ---
 

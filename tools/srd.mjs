@@ -7,8 +7,10 @@ const require = createRequire("/Volumes/Datos_Dock/FoundryVTT/Data/modules/mr-re
 const { ClassicLevel } = require("classic-level");
 const SYS = "/Volumes/Datos_Dock/FoundryVTT/Data/systems/dnd5e/packs";
 const QUIERO = {
-  monsters: { guardia: "E9CvDPDg5dFEpVjS", veterano: "J8xjoG4Dxb8WkHtV", maton: "Cy3A0rsNMPLZozam", mastin: "YTpL2c3NO4sOn2UA", plebeyo: "SqZRuJ8lt2KGJBbq" },
-  actors24: { guardia: "mmGuard000000000", veterano: "mmGuardCaptain00", maton: "mmTough000000000", mastin: "mmMastiff0000000", plebeyo: "mmCommoner000000", guerrero: "mmWarriorVeteran" }
+  monsters: { plebeyo: "SqZRuJ8lt2KGJBbq", saga: "saq6WM959pKHuaqP", espada: "EqJUA3Z3181RSSFU", armadura: "eORmAXuV5v3nWsQL", capa: "g7FSu2oU4YHPgWNA",
+              cieno: "fqbFYtbtkrL53FOC", jalea: "xBhG7Dos3tkg9jWz", cubo: "3fzQVYQhXxCXRa2o" },
+  actors24: { plebeyo: "mmCommoner000000", saga: "mmGreenHag000000", espada: "mmAnimatedFlying", armadura: "mmAnimatedArmor0", capa: "mmDarkmantle0000",
+              cieno: "mmGrayOoze000000", jalea: "mmOchreJelly0000", cubo: "mmGelatinousCube" }
 };
 const out = {};
 for (const [pack, ids] of Object.entries(QUIERO)) {

@@ -27,14 +27,14 @@ jobs:
           node scripts/build.mjs
           for f in module.json packs/aventura/CURRENT scripts/main.mjs scripts/primer-plano.mjs styles/mr-puertas.css lang/es.json lang/en.json \
                    content/direccion-es.json content/direccion-en.json content/primer-plano-escenas.json assets/primer-plano/08-imprenta-1.webp \
-                   assets/cover.webp assets/portada-mundo.webp assets/marca/mr-marca.webm assets/escenas/00-portada.webp assets/fonts/IMFellEnglish-Regular.ttf \
-                   assets/escenas/thumbs/00-portada.webp assets/actores/figuras/sabina.webp assets/ayudas/ayuda-5-en.webp \
+                   assets/cover.webp assets/portada-mundo.webp assets/marca/mr-marca.webm assets/escenas/00-portada-coleccionista.webp assets/fonts/IMFellEnglish-Regular.ttf \
+                   assets/escenas/thumbs/00-portada-coleccionista.webp assets/actores/figuras/almoneda.webp assets/ayudas/ayuda-5-en.webp \
                    assets/audio/musica/gozne.ogg assets/audio/efectos/piedra.ogg assets/audio/ambientes/lluvia.ogg NOTICE.md; do
             unzip -l dist/mr-puertas-de-nadie.zip | grep -q "$f" || { echo "missing $f"; exit 1; }
           done
       - name: Release notes
         run: |
-          awk -v v="${{ steps.version.outputs.version }}" '$0 ~ "^## "v" " {f=1; next} /^## / {f=0} f' CHANGELOG.md > notes.md
+          awk -v v="${{ steps.version.outputs.version }}" '$0 == "## "v {f=1; next} /^## / {f=0} f' CHANGELOG.md > notes.md
           [ -s notes.md ] || echo "MR- Las puertas de nadie v${{ steps.version.outputs.version }}" > notes.md
       - name: Create or update GitHub Release
         env:

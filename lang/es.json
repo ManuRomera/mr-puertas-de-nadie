@@ -10,8 +10,11 @@
       "SinPack": "No se encuentra el compendio de la aventura."
     },
     "Ajustes": {
-      "piel": { "Name": "Piel «Las puertas de nadie» en fichas y tiradas", "Hint": "Da a las fichas, tarjetas de tirada y diálogos de dnd5e el aspecto del módulo (pizarra mojada y luz de vela). Sigue el tema claro u oscuro de Foundry." }
+      "piel": {
+        "Name": "Piel «Las puertas de nadie» en fichas y tiradas",
+        "Hint": "Da a las fichas, tarjetas de tirada y diálogos de dnd5e el aspecto del módulo (pizarra mojada y luz de vela). Sigue el tema claro u oscuro de Foundry."
+      }
     },
-    "DescripcionMundo": "Esta noche la Guardia ha forzado la puerta del laberinto, y cada refugio vuelve a casa de quien más busca a quien vive en él. ¿Quién tiene derecho a saber dónde vives? Una aventura de D&D 5.ª para nivel 1-3."
+    "DescripcionMundo": "Os dormisteis en una posada y os despertáis en la colección de una saga: cubos de piedra con seis puertas que giran al cerrarse. Hay que salir, y entender para qué os quiere. Una mazmorra de D&D 5.ª para nivel 3."
   }
 }

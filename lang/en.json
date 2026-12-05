@@ -10,8 +10,11 @@
       "SinPack": "The adventure compendium could not be found."
     },
     "Ajustes": {
-      "piel": { "Name": "\"Nobody's Doors\" skin on sheets and rolls", "Hint": "Gives dnd5e sheets, roll cards and dialogs the module's look (wet slate and candlelight). Follows Foundry's light or dark theme." }
+      "piel": {
+        "Name": "\"Nobody's Doors\" skin on sheets and rolls",
+        "Hint": "Gives dnd5e sheets, roll cards and dialogs the module's look (wet slate and candlelight). Follows Foundry's light or dark theme."
+      }
     },
-    "DescripcionMundo": "Tonight the Watch has forced the door of the maze, and every refuge is returning to the house of whoever most wants to find the person living in it. Who has the right to know where you live? A D&D 5e adventure for levels 1-3."
+    "DescripcionMundo": "You fell asleep at an inn and wake inside a hag's collection: stone cubes with six doors that turn when shut. You must get out, and work out what she wants you for. A D&D 5e dungeon for 3rd level."
   }
 }

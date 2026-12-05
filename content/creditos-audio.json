@@ -15,7 +15,7 @@
    "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/09/Katabasis_II.mp3"
   },
   {
-   "clave": "casa-damian",
+   "clave": "dormitorio",
    "titulo": "Home Was You",
    "autor": "Scott Buckley (scottbuckley.com.au)",
    "licencia": "CC-BY 4.0",
@@ -36,14 +36,14 @@
    "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/05/Unraveling.mp3"
   },
   {
-   "clave": "cuerdas",
+   "clave": "taller",
    "titulo": "Teller of the Tales",
    "autor": "Kevin MacLeod (incompetech.com)",
    "licencia": "CC-BY 4.0",
    "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Teller%20of%20the%20Tales.mp3"
   },
   {
-   "clave": "imprenta",
+   "clave": "acertijo",
    "titulo": "Midnight Tale",
    "autor": "Kevin MacLeod (incompetech.com)",
    "licencia": "CC-BY 4.0",
@@ -57,14 +57,14 @@
    "origen": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/09/Katabasis_I.mp3"
   },
   {
-   "clave": "patio",
+   "clave": "salas",
    "titulo": "This House",
    "autor": "Kevin MacLeod (incompetech.com)",
    "licencia": "CC-BY 4.0",
    "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/This%20House.mp3"
   },
   {
-   "clave": "epilogo",
+   "clave": "posada",
    "titulo": "Angevin",
    "autor": "Kevin MacLeod (incompetech.com)",
    "licencia": "CC-BY 4.0",
@@ -129,6 +129,13 @@
    "origen": "https://commons.wikimedia.org/wiki/File:LA2_kitchen_clock.ogg"
   },
   {
+   "clave": "agua",
+   "titulo": "sfx100v2 loop water 01",
+   "autor": "rubberduck (OpenGameArt)",
+   "licencia": "CC0 1.0",
+   "origen": "https://opengameart.org/content/100-cc0-sfx-2"
+  },
+  {
    "clave": "puerta",
    "titulo": "Puerta chirriando",
    "autor": "stephan",
@@ -163,12 +170,6 @@
    "id": "844329",
    "autor": "NahuelMartinez",
    "titulo": "Stone Slab Door Grinding - Heavy Rock Scrape (Mono)"
-  },
-  {
-   "clave": "perro",
-   "id": "440866",
-   "autor": "v23",
-   "titulo": "Angry big dog barking - Close [d15].wav"
   },
   {
    "clave": "martillo",

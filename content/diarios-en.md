@@ -2,23 +2,25 @@
 
 ## How to use this module {guia}
 
-*Nobody's Doors* is a one-session adventure, about two hours long, for four characters of levels 1 to 3 in Dungeons & Dragons 5th edition. It works the same with the 2014 and the 2024 rules: the module checks which rules your world uses and imports the matching stat blocks.
+*Nobody's Doors* is a single-session dungeon of **3 to 4 hours** for four **3rd-level** characters in Dungeons & Dragons 5th edition, with a table to run it at 1st or 2nd level. It works the same with the 2014 and the 2024 rules: the module checks which rules your world uses and imports the matching stat blocks.
+
+The characters fall asleep at an inn and wake inside a hag's collection: stone cubes with six doors that turn when they are shut, each holding a room stolen from a house. They have to get out. On the way, four clues tell them what she wants them for.
 
 ### What's inside
 
-- **The whole adventure as journals**, scene by scene, with read-aloud text in boxes and every roll linked: one click requests the check or save at its DC.
-- **Twelve illustrated scenes**, left empty so you can place figures on them. Foreground objects hide whoever walks behind them.
-- **The non-player characters** with portraits and full-body figures, built on SRD stat blocks (5.1 for 2014, 5.2 for 2024).
-- **Five handouts** as images ready to show: the transfer order, the sergeant's orders, the note, the rules of the doors and the "Which door were you opening?" table.
-- **Soundtrack and sound effects**, in playlists.
+- **The whole adventure in journals**, room by room, with read-aloud text in boxes and every roll linked: one click asks for the check or save with its DC.
+- **Fourteen illustrated scenes**, empty, to place figures on.
+- **The characters and monsters** with portraits and figures, on SRD stat blocks (5.1 for 2014, 5.2 for 2024). Almoneda comes with her **lair actions**.
+- **Five handouts** as images ready to show.
+- **A soundtrack and effects**, in playlists.
 
 ### With MR- Dirección
 
-If **MR- Dirección** is active, its bar comes ready: each scene brings its music, its effects (doors, grinding stone, the dog, the hammer, the press), its figures and its handouts, and the reading button opens the right page. The **motifs** (tension, combat, melancholy) crossfade the music. Two clocks are set up, **The Return** and **The Turn**, and the milestones are what the table needs to learn to reach the ending.
+If **MR- Dirección** is active, its bar comes set up: each scene has its music, effects, figures and handouts, and the reading button opens the right page. There is one clock, **The table is laid**, and the milestones are what the table needs to know to get out.
 
 ### Where to start
 
-Read **01 · Before you play** in full; it takes ten minutes. After that, each journal is a scene: the title says where it happens, the box says what to read aloud and the notes say what the people there know.
+Read **01 · Before you play** in full; it takes ten minutes. Print or keep handout 1, **The doors**, at hand: it is the dungeon's rule and you'll use it in every room.
 
 ## Credits and licences {creditos}
 
@@ -28,494 +30,403 @@ Read **01 · Before you play** in full; it takes ten minutes. After that, each j
 
 ## What it's about {de-que-va}
 
-Four strangers open four ordinary doors in the city at the same moment and fall, each through their own, into a maze of hidden rooms where people who ran away now live. Tonight the Watch has forced a way in, and the maze has begun to return every room to the house of whoever most wants to find the person living in it.
+Four travellers sleep in the big room of an inn. They wake on the floor of a stone room with six doors, one on each face, and the door of their room is one of them. A hag, **Almoneda**, collects rooms from other people's houses with whatever is inside, and last night she took theirs.
 
-The adventure asks one question, and the table answers it: **who has the right to know where you live?**
+It is a three-dimensional dungeon: every room is a cube that turns when its six doors are shut, and what was the floor becomes a wall. The traps are falls and gravity, fights are won by pushing enemies through doors and turning the room, and the way out is in the centre, at the **Hinge**, where she waits.
 
-:: What nobody says out loud
-:: Everything in this story is an address and who keeps it. The captain is looking for a printer; a husband is looking for his wife; the spell looks, for each person in hiding, for whoever most wants to find them. The people in hiding look for nobody: they cook, they print, they hang out the washing.
+:: What the table finds out on the way
+:: Why them. Four physical clues tell it bit by bit: their door, four chair backs with their names, a label in a ledger and a lullaby. The last piece falls in the final battle, when the Hinge turns and reveals a dining room with the table laid.
 
-## What really happened {lo-que-paso}
+## What happened {lo-que-paso}
 
-1. Generations ago, a sorceress who signed her work **Nobody** built refuges between the rooms of the city. Each is reached through a **borrowed door**: an ordinary door that, opened a certain way, leads to the refuge. Over the lintel of each room she carved her mark, a small open door. Among people who need to hide, the saying is "knocking on nobody's door".
-2. Seven years ago, **Sabina Lauro** wounded her husband, **Damián Ferro**, so she could get out of his house. She was jailed for it.
-3. Weeks later, **Nuno Abrantes**, a printer, forged forty transfer orders and got forty prisoners out of jail, Sabina among them. They vanished into the refuges. Each order carries one prisoner's name and, beneath it, the receipt signatures of three porters from the salt warehouse: **Rui Calvo, Lino Mota and Bento Sá**. Nuno wrote those signatures himself.
-4. The three porters went to jail as accomplices. Rui died there of fever three winters ago, aged nineteen. Lino and Bento are still inside.
-5. Since then Sabina has lived in a refuge that is a kitchen. Her brother **Teo** visits her every week. He also visits their father, **Amaro**, who has lived in Damián's house since Sabina disappeared and can barely get up now: Damián looks after him. Teo has never told either of them that he sees the other.
-6. The captain of the Watch, **Inês Calvo**, is Rui's sister. She has spent seven years after Nuno. A year ago she arrested one of the forty, who, in exchange for not going back to her cell, told her the rules of the refuges, where the chandlery door was and what happens if it is forced.
-7. **Tonight** Inês forced, with an iron bar, the oak door that leads to the centre of the maze, in a chandlery yard. The spell answered by pulling in every entrance at once: anyone crossing a borrowed door at that moment fell inside. That is how the characters arrive, and how Sergeant **Baltasar Pires** arrives too, with two guards and a dog, who were coming in through a laundry door.
-8. And **the Return** began: each refuge is being dragged to the house of whoever most wants to find the person living in it, and sticks to it by one door. Sabina's kitchen is heading for Damián's bedroom. Nuno's print shop, for the captain's guardhouse.
+1. **Centuries ago**, Almoneda's four children left home and never came back. She kept the dining room and the laid table. It was the first room in her collection.
+2. Since then she has **collected rooms**: a kitchen, a workshop, a bedroom, with whatever is inside. She hangs them in stone cubes around the Hinge. Her rule: **she can only take what crosses one of her doors of its own free will.**
+3. **Sixty years ago** she took **Nives**'s kitchen, with Nives in it. **Forty years ago**, the workshop of **Ilario**, a carpenter, and ever since she has made him carve her doors: cedar, with the mark of an I and a compass. **A month ago**, the bedroom of **Lía**, a little girl, with her cat.
+4. **Three nights ago** she swapped the door of the big room at the Old Exchange inn for one of hers. Through the cracks she heard the four travellers sleeping there, waiting for a caravan, and learned their names. She ordered four chair backs with those names from Ilario.
+5. **Last night**, the four went to bed through that door and one of them shut it. The room joined the collection.
+6. **The motive:** the characters are the first to arrive as four, together and on their own feet. To her, they are her children coming home for supper.
 
 ## The forces {fuerzas}
 
-**The Return.** It wants nothing: it pushes. Every few minutes another refuge sticks to a house in the city. It can move rooms even with a door held open by hands or by rope, turn a room by force, and open a refuge door onto a house, with its rain and its noise. It cannot move the centre of the maze (the Hinge) or a door held with iron. You hear it: grinding stone, falling dust, rain bursting in through a door that a minute ago led to another room. Only one thing stops it: opening both doors of the Hinge at once.
+**Almoneda.** An old green hag who talks like a kitchen grandmother. She doesn't wait: **she lays the table** (clock *The table is laid*). Meanwhile she mimics voices through the cracks, raises false doors with her illusions and sends the household goods, armour and swords, to guard the doors.
 
-**The Watch.** Inês knows the rules. Outside, in the chandlery yard, she waits with six guards and a mastiff; she has more people in her guardhouse, where the print shop will stick. Inside goes Sergeant Baltasar with two guards, the dog, a bag of iron wedges and written orders. The Watch can fix doors with iron and wait wherever each refuge will stick. It cannot come in in force until the Hinge turns, and it cannot open the turning door: it has no handle on the Hinge side and only opens when pushed from inside the maze. The oak door Inês forced leads to the Hinge and nowhere else. That is why she needs someone inside.
+- **She can:** open and shut her cedar doors from the Hinge; listen through the cracks; turn the Hinge (her lair actions).
+- **She can't:** take what doesn't cross her door on its own feet; enter Nives's kitchen, whose door to the Hinge Nives nailed shut sixty years ago; turn the Hinge if both its great doors are nailed at once; see inside the rooms.
 
-Inês kills no one unarmed and lets no guard of hers do it. She wants a judge.
-
-**Damián.** Helps. Asks. Follows Sabina two steps behind. Does not lie about anything he is asked.
+**The animated household.** Armour, swords and whatever lives in the abandoned rooms. It doesn't think: it attacks whoever opens a door that isn't theirs.
 
 ## Content and safety {contenido}
 
-The story touches on **domestic violence (in the past)**, prison and a death in custody. It is written in ellipsis: Damián never raises a hand on stage and nobody describes what he did; you see it in how Sabina keeps her distance. The adventure does not ask the table to forgive or to condemn Damián, and Sabina does not have to speak to him if she doesn't want to.
-
-Say so before you start and use your table's safety tools. If someone would rather avoid the subject, Damián can be an older brother who kept her shut in the house: the story works the same.
+A hag who collects people; a collected little girl (in an optional room); rooms where someone died of old age, only dust and a shape on the bed. There are no deaths on screen except monsters'. If the table prefers, Lía's bedroom can be removed without changing anything.
 
 ## The player characters {pjs}
 
-Any character of level 1 to 3 will do. Before you start, each player chooses (or rolls 1d6) **which door they were opening** when they fell. No two players may share one. Show handout 5.
+Any 1st- to 3rd-level characters will do; **3rd level** is best. They don't need tying to anything: all four were sleeping in the same room, waiting for the same caravan.
 
-| d6 | The door | What it brings inside |
+At the start, each player rolls 1d6 (no repeats) for **what they had to hand in the room**. Show handout 2. Each thing has a use in the dungeon:
+
+| d6 | What you have | What it's for here |
 |---|---|---|
-| 1 | **Your own front door.** Someone who lives with you was lending it without your knowing. | In one room you'll find something of theirs hanging on a nail: a scarf, a coat, a key. That person has a refuge here. Do you look for them, or let them hide from you too? |
-| 2 | **A street doorway**, sheltering from the rain, next to the chandlery. | You saw the Watch waiting in the yard with an iron bar, and a sergeant with two guards and a dog go into a laundry. You know how many they are and where they wait. |
-| 3 | **The guardhouse.** You serve in the Watch, or did. Inês is your captain. | Around the middle, a note from the sergeant reaches you under a door. |
-| 4 | **The court clerks' office.** You copy papers for the judges. | You know the case of the forty and the three porters, and you can tell a forged order. You know what a paper is worth before a judge. |
-| 5 | **The salt warehouse.** You worked there. | You knew Rui, Lino and Bento. They were your workmates. |
-| 6 | **The vestry of a temple** that hides people. | You know Nobody's mark and the saying. You have helped someone disappear and don't know if you did right. |
+| 1 | A 50-foot rope | Tie two together: if one falls in a turn, the other pulls ([[/skill athletics 10]]). |
+| 2 | The door bar | Counts as a wedge: holds a door open. |
+| 3 | An oil lamp | The gelatinous cube won't come within 5 feet of the flame. |
+| 4 | The blanket | Two wrapped together have advantage on a turn's save. |
+| 5 | A jug of water | The water runs towards the side that will become the floor, a round before the turn. |
+| 6 | The chamber pot | +1 AC against falls. And laughs. |
 
-:: What rubs against them before the end
-:: Use them when they fit, one or two, not all.
-:: **Door 1:** the object on the nail, in the dust rooms or the room of ropes.
-:: **Door 3:** the sergeant's note (journal 06).
-:: **Door 5:** Nuno says he knew Rui, Lino and Bento. So did the character.
-:: **Door 6:** Marta recognises their face: they were the one who brought her to her refuge years ago.
-:: **Anyone:** Damián, alone with them, asks where Sabina lives now.
+## The doors {reglas}
 
-**Whose ending it is:** whoever holds the city door in the Hinge. If there is a character from door 3 or door 5, the captain talks to them.
+The dungeon's rule. Show it with handout 1 as soon as they discover it.
 
-## The rules of the doors {reglas}
+- **Every room is a cube with six doors**, one on each face.
+- **If all six are shut, the room turns 90°** to one side. What was a wall becomes the floor. Anyone not holding on to something falls: [[/save dex 13]] or [[/damage 1d6 bludgeoning]] and prone. In the first room the DC is 10.
+- **An open door that is held keeps the room still:** a hand, a wedge, a bar, *Arcane Lock* on the open door. An open door nobody holds swings shut at the end of the round.
+- **A room's doors lead to other rooms or to the gap**, the dark space between cubes. None leads outside, except one in the Hinge.
+- **Driving a wedge** takes an action; pulling one out, [[/check str 15]].
 
-Everything is original except the SRD stat blocks. Difficulties suit levels 1 to 3: easy 10, medium 13, hard 15.
+### Spells and the doors
 
-- **Every room** is a stone cube four paces across with six doors: one in each wall, one in the ceiling and one in the floor. If all six are shut, the room turns a quarter and each door leads somewhere else. An open door that is held (a hand, an iron wedge, a rope tied on the far side, a spell) fixes its room and the one opposite.
-- **Holding a door against the Return:** at the end of each round in which the room pulls, [[/skill athletics 12]]. With an iron wedge driven in (an action), no roll is needed.
-- **When a room turns:** anyone not tied down or holding on makes a [[/save dex 10]]; on a failure they fall prone and take [[/damage 1d4 bludgeoning]].
-- **Where the door leads now** (roll 1d8 when a room has turned): 1, another dust room; 2, the gap; 3, an inhabited room; 4, a house in the city (rain and voices); 5, the room you came from, upside down; 6, whichever room you most want right now (the kitchen, the print shop or the Hinge); 7, solid stone; 8, the GM chooses.
-- **The gap:** jumping from one frame to another, [[/skill athletics 12]] or [[/skill acrobatics 12]]. Anyone who falls makes a [[/save dex 13]] to catch a passing frame; on a failure they take [[/damage 2d6 bludgeoning]] and land on the roof of another room. Getting back costs time: advance the Return clock.
-- **The way to the centre is always down.** Under each of Nobody's marks there are notches: the fewer, the closer to the Hinge.
+| Spell | What it does here |
+|---|---|
+| *Feather Fall* | Cancels damage from a turn or from a fall into the gap, for up to five creatures. It costs the reaction: it doesn't stop you landing badly placed. |
+| *Misty Step* | Crosses the gap or repositions after a turn. Needs to see the destination: it doesn't go through shut doors. |
+| *Mage Hand* | Opens or shuts a door 30 feet away: it can shut the sixth from afar and cause the turn. It doesn't hold a door against a push. |
+| *Arcane Lock* | A door shut this way can't be opened by the dungeon; on an open door, it holds it. In the Hinge it works on **one** of the two great doors. |
+| *Sleep* | Barely works: armour, swords and oozes don't sleep. "What doesn't sleep isn't alive." Almoneda can fall asleep (at 3rd level, with luck). |
+| *Detect Magic* | Transmutation on every cedar door, conjuration in the Hinge. It gives away Almoneda's illusions: the false doors glow differently. |
 
-:: How to run the maze
-:: It is not a tactical map: it is theatre of the mind with illustrated scenes. You don't need to track which door leads where. When the table opens a door, say what's behind it and let the stone grind. The 1d8 table is there for when you want the die to decide.
+## Balance by level {escalado}
+
+For four characters. At 3rd level the main route adds up to about 4,350 adjusted XP (2014 rules), within one day's budget.
+
+| Room | 1st level | 2nd level | 3rd level |
+|---|---|---|---|
+| The six doors | 2 @Actor[espada]{flying swords} | 3 swords | 4 swords |
+| The gap | 1 @Actor[capa]{darkmantle} | 2 darkmantles | 3 darkmantles |
+| The armoury | 1 @Actor[armadura]{animated armor} | 2 armors | 3 armors and 1 sword |
+| The laundry | 2 @Actor[cieno]{gray oozes} | 1 @Actor[cubo]{gelatinous cube} | cube and 2 oozes |
+| The dust rooms | 2 gray oozes | 1 @Actor[jalea]{ochre jelly} | jelly and 2 oozes |
+| The Hinge | @Actor[almoneda]{Almoneda} wounded* | Almoneda | Almoneda and 1 armor |
+
+\*At 1st level, Almoneda starts with half her hit points and doesn't use lair action 3. This is our own adjustment. With the 2024 rules the same encounters measure one band lower: don't raise them, the real danger is the falls.
 
 ## How the session runs {sesion}
 
-About two hours. The session's question: **will everyone get out without anyone handing anyone over?**
+| Room | Minutes | |
+|---|---|---|
+| The six doors | 20 | they learn the turn |
+| The gap | 25 | the real 3D |
+| Nives's kitchen | 20 | calm, rest, the villain's name |
+| Ilario's workshop | 20 | the chair backs |
+| The armoury or the laundry | 30 | fighting with turns |
+| The riddle | 25 | the way to the centre |
+| An optional room | 20 | dust, print shop or bedroom |
+| The Hinge | 40 | the battle and the dining room |
 
-| Stretch | Minutes | Journals | High point |
-|---|---|---|---|
-| The six doors | 0–15 | 02 | Sabina's fall, Damián in the bedroom |
-| The gap and the kitchen | 15–35 | 03, 04 (05 if Sabina goes to her father) | Teo's rescue |
-| The rooms | 35–75 | 06, 07, 08, 09 | the guards inside, or the print shop sticking |
-| The Hinge | 75–115 | 10 | the turn |
-| The table | 115–120 | 11 | the fifth chair |
+### The clock: The table is laid
 
-**The small decision** that rehearses the big one comes at minute ten: leaving the frame they must come back through in Damián's hands. **The captain** is only heard until the Hinge: nobody sees her before.
+Four steps. It advances one for every **rest outside the kitchen**, every **failure at the riddle** and every **hour in the kitchen** after the first rest. On the third riddle failure it jumps to 4.
 
-### Clocks
-
-- **The Return** (four segments, GM only). Advances when the table wastes time, falls into the gap or shuts six doors. 1: the kitchen sticks to Damián's house. 2: the room of ropes sticks to the house of Marta's old master. 3: the print shop sticks to the guardhouse. 4: every refuge is stuck; the captain comes in through the guardhouse and the print shop with all her guards.
-- **The Turn** (three segments, public). The three rounds of the ending.
+1. **Plates.** The clatter of crockery through the cracks.
+2. **Candles.** Light under the doors, and the lullaby (@Pag[nana]{journal 12}).
+3. **Chairs.** Chair legs dragging somewhere, above or below.
+4. **The bell.** Every door leads to the Hinge. The characters arrive prone.
 
 # 02 · The six doors {seis}
 
 ## The room of six doors {seis}
 
-:: Before reading
-:: Ask each player which door they were opening (before you play, handout 5). Then read this.
-
-> Each of you remembers a different door: your hand on the handle, the cold of the iron, the rain at your back. None of you remembers going through it.
+> A grey stone room, four paces a side. Six cedar doors: one in each wall, one in the ceiling, another beneath you. Above every lintel, carved, an I with a compass. A lantern, bolted to the wall. Your things all over the floor, as if someone had tipped the room over.
 >
-> You open your eyes on the floor of a grey stone room, four paces across. It has six doors: one in each wall, one in the ceiling and one beneath you. Over each one a small open door is carved. It smells of a snuffed candle.
->
-> The room grinds, like a millstone. The floor tilts. The door in the ceiling flies open and through it falls a barefoot woman with a long braid and a boot in each hand.
+> One of the six doors is yours. The door of your room at the inn. Last night it was pine.
 
-**Sabina** lands on her feet. The first thing she does is put her boots on; while she does, she talks: "My brother. Teo. He's left hanging from my kitchen door." If anyone shuts a door: "Don't shut all six. If all six are shut, it turns."
+Let them look. If anyone opens their own door, it leads to the gap, like the rest: darkness, cold and, far off, stone cubes rolling. On the other side there is no inn any more.
 
-> The room settles. Through the ceiling door, which is now in the wall opposite, comes lamplight and the sound of real rain. It is a bedroom: a big bed, a chest, a wet window. In the doorway stands a very large man in his shirt, holding an old woman's boot.
+:: What's here
+:: **The rule, learned the hard way.** Three doors are open at the start: south, east and ceiling. The swords shut doors.
+:: **4 @Actor[espada]{flying swords}** (3rd level) hang from the frames, one per open door and another in the ceiling. They wake as soon as someone stands up. Their first move isn't to attack: they push the open doors **shut**.
+:: **If all six are shut**, the room turns: [[/save dex 10]] or [[/damage 1d6 bludgeoning]] and prone. The swords don't fall: they fly.
+:: **If they bar a door** with the bar or a wedge, the room doesn't turn and the swords set about prising it loose ([[/check str 15]] each).
 
-**Damián** heard her voice from his bed, took the boot out of the chest and came to the frame. He sets it on the threshold. He takes no further step. "Sabina." She doesn't look at him. She speaks to him formally: "That was my room."
+> The fifth door slams shut. Only one is left open, the one in the ceiling. The swords stop fighting and rise towards it, all at once. On the right-hand wall there is a lantern bolted on. If that door shuts, the lantern wall will be the floor.
 
-:: What happens here
-:: **The bedroom** is a room in the city: Sabina's kitchen is on its way to it, and this room has taken its place. You can get out to the street through that door. Sabina won't.
-:: **Damián** has one sentence ready and he says it: "Your father is in the next room. He asks after you every night. Ten steps." If Sabina wants to go, @Pag[amaro]{journal 05}.
-:: **Through the crack** the turning room left, a man is heard shouting "Sabina!" from below, in the dark. Damián lies down on the bedroom floor and looks: "There's a gap underneath. I can see him. I'll hold the frame." Go to @Pag[hueco]{journal 03}.
-:: **In the bedroom**, behind the door, hangs a young man's coat, dry, not Damián's size. If Teo gets to see it, he looks at it and says nothing. Don't explain it.
-:: **Sabina** keeps as far from Damián as the room allows, doesn't look him in the face and speaks to him formally. If asked who he is: "He was my husband." If asked why she ran: "Same reason as everyone."
+:: When they turn, or when they win
+:: Through the door left open you can see the gap and, far off, a huge, still cube: the centre. If anyone looks through the keyhole of any door, they see the same.
+:: Clue 1, **the door**: theirs is cedar and bears the mark. If nobody mentions it, let the door mention it: it shuts by itself, no swords.
 
-:: The other doors
-:: North and west lead to the dust rooms. East and floor, to the gap. South, to solid stone. If they ask where they are: the entrance hall of the maze; every borrowed door leads here tonight.
-:: In the frame of the north door an **iron wedge** is driven in, still bright from the hammer, with hobnailed boot prints and dog prints going out through it. Someone in Watch boots was here not long ago. A door 3 character recognises the wedge: it is Watch kit.
-
-**The small decision.** To go down for Teo, someone has to hold the bedroom frame, which is the way back. Damián offers. It means leaving the way back in the hands of a man Sabina doesn't trust. Let the table decide.
+**Next:** any door leads to the gap, @Pag[hueco]{journal 03}. Through the north one, a trail of dust leads to @Pag[polvo]{journal 09}.
 
 # 03 · The gap {hueco}
 
 ## The gap {hueco}
 
-> Beneath the bedroom there is no floor. There is darkness, and in the darkness rooms go by: stone cubes with an open door here and there and light inside, scraping against each other and grinding like millstones. Cold air rises.
+> Darkness, and in it, stone cubes the size of a house rolling slowly, grinding like millstones. Each has its own down: the dust falls towards it. Old wedges hang from the frames and there are scratch marks, from someone who held on. Far off, an open door shows a kitchen with the fire lit. It smells of bread.
+
+**How you move here.** Each cube has its own gravity: jumping from one frame to another, down changes mid-leap. Jumping between nearby frames is [[/skill athletics 12]] or [[/skill acrobatics 12]]. On a failure, the jumper is left hanging from the frame (holding on: [[/save dex 13]]) or falls into the gap: [[/damage 2d6 bludgeoning]] and turns up, bruised, at the frame of another cube of the GM's choice. A tied rope lowers the DC to 8.
+
+:: The encounter
+:: **3 @Actor[capa]{darkmantles}** (3rd level) hang from the ceiling of the cube they cross. When that cube turns, the ceiling is below and the darkmantles are in front.
+:: The first time the characters cross a frame, the next cube turns. The darkmantles release their magical darkness just as down changes.
+
+:: Where they can go
+:: **The kitchen** (smells of bread): @Pag[cocina]{journal 04}. The wedges and scratches lead there and to the workshop.
+:: **A workshop** with shavings falling the other way: @Pag[taller]{journal 05}.
+:: **Some grey doors** with dust: @Pag[polvo]{journal 09}.
+:: **The central cube** has no open door on this side: the gap doesn't reach it.
+
+# 04 · Nives's kitchen {cocina}
+
+## Nives's kitchen {cocina}
+
+> Two loaves on the table, one started. Three chairs; the one with the cushion, by the fire. A street painted on the stone, where a window should be: washing hung out that the wind doesn't move. It smells of bread, and of nothing else: no smoke, no street. A very old woman kneads without looking at who comes in.
 >
-> Three metres down a lit kitchen goes by, its oven burning and its door open. From the frame of that door hangs a young man, holding on with both hands. The kitchen is moving away.
+> "Sit down. The door, shut it properly."
 
-**Teo** shouts upwards: "The kitchen! It's going to his house!" He doesn't know who he's telling.
+**@Actor[nives]{Nives}** feeds them. She talks while she kneads. Here they can take **a short rest without the clock advancing**: Almoneda doesn't come in, because sixty years ago Nives nailed shut the door that led to the Hinge. If they stay longer, Nives throws them out: "This is for resting, not for living."
 
-:: What is guaranteed
-:: If the table doesn't go for Teo, Teo shouts and Sabina throws herself after him. If the table lets her go alone, Damián follows her.
+:: What Nives says, if asked
+:: **Where they are:** "In her collection. This is my kitchen, from Dyers' Street. She took it sixty years ago, with me in it."
+:: **Who:** "The lady. Almoneda. A hag. She smells of moss when she's near."
+:: **How the rooms move:** "Shut all six and it turns. Leave one open and held, and it keeps still."
+:: **How you get out:** "If she dies, every room goes back to its house. Mine too."
+:: **The table:** "She's asked me for four more plates for the table. I cook; what she puts in it, I don't know. Don't eat at her table. Whoever sits down doesn't get up."
+:: **Where she writes down what she takes:** "Through the blue door in the gap there's the print shop. She writes it all down there."
+:: **Ilario:** "The carpenter. He makes her doors. Through the door with the shavings."
 
-### The rescue
+:: What she doesn't say
+:: Nives doesn't know what Almoneda wants the characters for. She thinks the four plates are for guests. If they explain it, she sits down and stops kneading for the first time.
 
-- **There are three rounds** before the kitchen is gone. Teo hangs three metres below the bedroom frame.
-- **Climbing down** on a rope, in a chain or hanging off: [[/skill athletics 12]]. **Holding** whoever goes down, from above: [[/skill athletics 10]].
-- **Jumping** to the kitchen frame: [[/skill athletics 12]] or [[/skill acrobatics 12]].
-- **Anyone who falls** makes a [[/save dex 13]] to catch a passing frame; on a failure they take [[/damage 2d6 bludgeoning]] and land on the roof of another room. Getting back costs: advance **The Return**.
-- **If two slip in the same round** (Teo and a character), Damián can only catch one. He catches Teo.
+# 05 · Ilario's workshop {taller}
 
-:: If they ask
-:: **How long do we have?** Three rounds.
-:: **What's down there?** More rooms colliding. Whoever falls catches one or lands on its roof, and getting back costs.
+## Ilario's workshop {taller}
 
-**When it's over**, Teo and whoever went down are in the kitchen, or the kitchen has gone with Sabina inside and the door open. Either way leads to @Pag[cocina]{journal 04}.
+> Cedar shavings up to the ankle. Half-carved doors against the walls, all with the same mark. A bench bolted to the floor. On the bench, four chair backs, each with a different flower: a rose, a daisy, a thistle, a lily. And a name on each.
+>
+> They're yours.
 
-# 04 · Sabina's kitchen {cocina}
+**@Actor[ilario]{Ilario}** doesn't look up. He sands. When he finally speaks, he looks at the hands of whoever is talking to him, not the face.
 
-## Sabina's kitchen {cocina}
+Show handout 4, **The chair backs**, and say the characters' names aloud, one by one. This is clue 2.
 
-> It is a small, warm kitchen. The bread oven is lit. The table is nailed to the floor and laid for two. The cups hang from strings. In a corner there is a narrow bed with two leather straps. Everything here is tied or nailed down.
+:: What Ilario says, if asked
+:: **The chair backs:** "She ordered them three days ago. I thought they were for some customers."
+:: **Who he is:** "A carpenter. From the lower harbour. Forty years she's had me making her doors."
+:: **The mark:** "The I is mine. The compass, hers. On every lintel I carve what she tells me: 'until the mistress is gone'."
+:: **How you get out:** "When she dies, everything goes back. The lintel says so."
+:: **How to reach the centre:** "All my doors end at the Hinge. To get there you have to get past the riddle, beyond the armoury or the laundry."
+:: **How to beat her:** he shows his wedges. "Drive one into each great door of the Hinge, both at once, and she can't turn it. It takes two. I'm alone."
+:: **The girl:** "There's a new girl, in a bedroom next to the centre. I hear her crying at night."
 
-:: What this room teaches
-:: The rule, without explaining it: whoever lives here knows their home turns. If anyone asks why everything is tied down, Sabina: "Because it turns."
+Ilario gives them **eight wedges** if they ask, or if he sees them grip something hard. If they take the chair backs, let them: the chairs in the dining room have the names chalked on, waiting.
 
-**Sabina**, putting her boots on again (her laces came loose in the gap), tells what she knows:
+**Next:** @Pag[armeria]{journal 06} or @Pag[lavanderia]{journal 07}, and then the riddle. If they look for the girl, @Pag[dormitorio]{journal 11}.
 
-- "The way to the centre is always down. That's where the Hinge is: if both its doors open at once, everything turns and everyone comes out somewhere else. The turning door has no handle: you push it from this side."
-- "Nuno lives two rooms along. If the Watch is in, it's for him." Leads to @Pag[imprenta]{journal 09}.
-- "Behind my kitchen are the dust rooms. Nobody's lived there for years: that's the way down." Leads to @Pag[polvo]{journal 06}.
+# 06 · The turning armoury {armeria}
 
-**Teo** is soaked in sweat and wants to sit down. He speaks quietly and in the plural, like someone smoothing things over: "We're fine. We're here." He puts his hand on Sabina's shoulder and takes it away the moment Damián comes in.
+## The turning armoury {armeria}
 
-### The kitchen sticks
+> On the left-hand wall hang shields, point down, like teeth. Suits of armour stand in every frame, pinned with wooden wedges. Swords on racks. On the floor, a mallet and a handful of wedges.
 
-When the table comes out of the gap, the kitchen reaches its place.
+It's the household goods: what Almoneda keeps to defend the house.
 
-> One of the kitchen's six doors grinds against something. It opens by itself. Behind it is a house corridor, with a rug and an oil lamp. At the far end an old man coughs.
+:: The encounter
+:: **3 @Actor[armadura]{animated armors} and 1 @Actor[espada]{flying sword}** (3rd level). The armours are wedged to the frames: they don't move until the sixth door shuts. When the room turns, the wedges pop and the armours land on their feet, one in each doorway.
+:: **The shields** end up on the floor after the first turn, point up: falling on them deals an extra [[/damage 1d4 piercing]].
+:: **Pushing an armor** through a door open onto the gap: contested [[/skill athletics 12]]. It falls into the gap and doesn't return for 1d4 rounds.
+:: **Pinning an armor** to a frame with a wedge: an action and [[/skill athletics 12]]; it is restrained until the room turns again.
 
-It is Damián's house. Sabina's kitchen has stuck to it. Sabina looks at the door and doesn't move. If nobody shuts it, she does. If the table leaves it open, Damián comes in through it.
+> Another door slams shut. Only one is left open. The armours stop pushing and look at that frame, all at once. If it shuts, the wall of shields will be the floor.
 
-:: How to get out of here
-:: Through the Hinge. Sabina knows and says so if asked.
+**Next:** the far door leads to @Pag[acertijo]{journal 08}.
 
-# 05 · Amaro's room {amaro}
+# 07 · The laundry of the cube {lavanderia}
 
-## Amaro's room {amaro}
+## The laundry of the cube {lavanderia}
 
-:: When
-:: Only if someone goes: Sabina, pushed by the table or by Damián, or the characters on their own from the bedroom or from the corridor that opens in the kitchen. If nobody goes, this scene doesn't happen and nothing needed is lost.
+> Sheets hung from wall to wall. Tubs tied to the floor. The floor, wet and soapy. In one corner, something that shines like water when the light catches it, and inside, floating: some keys, a chamber pot, a silver teaspoon.
 
-> The corridor is ten steps long. At the end is a room that smells of camphor and broth. A very thin old man lies in a bed with a rail. Beside the bed is a chair with two cups on it.
+The teaspoon bears the mark of the I and the compass (a minor clue: everything here is hers).
 
-**Amaro** mixes up the days and asks the time. Hearing voices: "Teo? Is it Teo's time already?" If he sees Sabina: "Girl. You've left a boot behind."
+:: The encounter
+:: **1 @Actor[cubo]{gelatinous cube} and 2 @Actor[cieno]{gray oozes}** (3rd level).
+:: **The cube falls.** On every turn, the cube slides to the new floor before anyone else. Whoever is on that wall, [[/save dex 13]] or is engulfed. The characters can turn the room on purpose to make it fall far away, or to crush it against a shut door: [[/damage 3d6 bludgeoning]] to the cube.
+:: **The soapy floor:** moving more than half speed calls for [[/save dex 10]] or falling prone.
+:: **The sheets** block sight: the cube is transparent and, among the sheets, can't be seen until it is within 5 feet.
 
-:: What you see if you look
-:: **Teo** walks in without asking, goes straight to the medicine chest, takes out the right bottle and gives it to his father. He knows this house.
-:: **Damián** stays in the doorway, not knowing where to put his hands.
-:: Nobody says it. If a player draws the conclusion out loud, let them: what is confirmed in the Hinge they'll already know.
+**Next:** the far door leads to @Pag[acertijo]{journal 08}.
 
-**Sabina** can stay a minute. No more: the kitchen is about to move again. Let her decide, or let the table decide for her.
+# 08 · The riddle of six faces {acertijo}
 
-# 06 · The dust rooms {polvo}
+## The riddle of six faces {acertijo}
+
+> An empty room. Six doors, all shut. In the centre of each face, carved large, a picture: a plate, a spoon, a cup, a candle, a chair and a bell. From the middle of the room hangs a bronze bell, still, even though the room isn't.
+
+Show handout 5, **The six faces**.
+
+**The riddle.** The six faces have to be brought to the bottom, one after another, **in the order a table is laid**: plate, spoon, cup, candle, chair and, last, the bell that calls everyone to supper. To bring a face down, turn the room towards it: shut the six doors with the right face in the direction of the turn (the room turns towards the side of the last door shut).
+
+:: How it plays
+:: Each right turn: the bell rings once, softly. Each wrong turn: a 2d6 fall ([[/damage 2d6 bludgeoning]]; [[/save dex 13]] for half) and **one step on the clock**.
+:: On the **third failure**, the clock jumps to 4: the bell rings loud and every door leads to the Hinge.
+:: **If they get stuck**, the hint is in the kitchen (the plates), in the workshop (the chairs) or right here: the bell in the centre, still, always hangs towards the chair face until the chair is down.
+:: A hint for the table, if they look for one: the order of the pictures is that of a supper, and the bell comes last.
+
+**When it's done**, the bell face is at the bottom and in it there's a great iron-banded door: @Pag[gozne]{journal 13}.
+
+# 09 · The dust rooms {polvo}
 
 ## The dust rooms {polvo}
 
-> Several rooms in a row, all alike, with a finger of dust on the floor. The furniture is covered with sheets. On one wall a coat rack is nailed up with a hat on it. In the dust there are bare footprints, old ones, going every which way.
+> Furniture under grey dust sheets. A rocking chair. A coat stand nailed to the floor, with a hat. On the bed, under the sheet, the shape of someone lying down, and dust on top. A lot of dust.
+
+These are rooms whose owners died of old age inside: in here time goes slowly, but it goes. It's the clue to what the collection is.
 
 :: What's here
-:: **Over the old prints** are fresh prints of hobnailed boots and a large dog. They head for a room that smells of ink: the print shop (@Pag[imprenta]{journal 09}).
-:: **Over every lintel**, Nobody's mark with notches beneath: the fewer the notches, the closer the centre. A door 6 character knows this without looking.
-:: **Behind a door** with clothes poking through the crack, a child is singing softly. Leads to @Pag[cuerdas]{journal 07}.
-:: **Door 1:** hanging on the coat rack, next to the hat, is the scarf (or coat, or key) of someone who lives with that character.
+:: **The doors change.** These are half-turned rooms: each door opened leads somewhere different (1d8: 1-2 another dust room, 3 the gap, 4 the kitchen, 5 the workshop, 6 the print shop, 7 Lía's bedroom, 8 the same room, seen from the ceiling).
+:: **The encounter:** 1 @Actor[jalea]{ochre jelly} and 2 @Actor[cieno]{gray oozes} (3rd level), living on what the dead left behind. The jelly splits if hit with lightning or a slashing blow.
+:: **If they lift a sheet**, underneath there is dust in the shape of a person and a pair of shoes. No bones.
 
-**The hat** belongs to someone who lived here and is gone. If asked: nobody knows whose.
+# 10 · The label print shop {imprenta}
 
-:: If a room turns with the table inside
-:: Save and the "Where the door leads now" table (@Pag[reglas]{Before you play}). It fits best here.
+## The label print shop {imprenta}
 
-## The note under the door {nota}
+> A small press, bolted to the floor. Labels hung on strings to dry, like washing. An account book open on a lectern, with labels pasted on every page, in rows.
 
-:: When
-:: Only if there is a door 3 character (from the Watch). Around the middle of the session, in any room, best if they are apart from the group.
+It's the inventory of the collection. Show handout 3, **The ledger of the collection**. This is clue 3.
 
-> A room turns and settles. Under the west door a folded paper is pushed through. When you open it, on the other side there's only dust and an iron wedge driven into the frame.
+:: What it says
+:: The first page: *"The dining room. Mine. Four chairs."*
+:: The following ones: Nives's kitchen, Ilario's workshop, Lía's bedroom, seven pages with the ink faded and the word "dust".
+:: The last: *"Big room, Old Exchange inn. With whatever is inside: four. For the table."*
 
-Give the player @Ayuda[3]{handout 3}. Only them. The sergeant wrote it: he saw them unconscious in the room of six doors and recognised them.
+The print shop has no encounter. It's the room where the table breathes and starts to suspect what they're wanted for.
 
-:: What the note does
-:: It puts in front of them an order the others don't get. They don't have to show it. If they do, the table learns the Watch wants Nuno alive, and wants him in the "round room".
+# 11 · Lía's bedroom {dormitorio}
 
-# 07 · The room of ropes {cuerdas}
+## Lía's bedroom {dormitorio}
 
-## The room of ropes {cuerdas}
+> A small bed with a patchwork quilt. A rag doll. On the wall, charcoal drawings of a house with smoke from the chimney. A saucer of milk on the floor. A wardrobe pushed against a door.
+>
+> A girl in a nightgown looks at you from the bed, a black cat in her arms. "Are you the lady's too?"
 
-> A room crossed with ropes from wall to wall, hung with washing. Three straw mattresses are tied to the floor, and there's a wooden horse on a string. A woman steps in front of two children, a boy of five and a girl of eight, and counts under her breath: "One, two."
+**@Actor[lia]{Lía}** is nine and has been here a month. Her father died and the lady came. She tells the truth without a filter.
 
-**Marta Rebelo** ran from the house where she was in service, with her two children. Every time something moves, she counts them. She lets nobody near them.
+:: What Lía knows
+:: "The lady says I'm here until she dies."
+:: "Behind the wardrobes you get to the centre. I know because the cat did it." It's a **short cut to the Hinge** that skips the riddle, but it comes in through the small door: the characters reach the Hinge without having nailed anything and with Almoneda waiting.
+:: If they take her along, Lía doesn't fight: she hides. She won't leave without the cat.
 
-:: What she says
-:: If asked about the centre: "If you're looking for the centre, go down. It's always down."
-:: If asked what they're doing here: "Waiting."
-:: **Door 6:** she recognises the character's face: they were the one who brought her here years ago. She says nothing until the children aren't looking.
+Rescuing her costs nothing. She is an ally who knows the short cuts.
 
-### The master's house
+# 12 · The lullaby {nana}
 
-> One of the doors bursts open. Rain and lantern light come in, and a man's voice is heard in a yard. Marta throws herself at the door and shuts it with her shoulder.
-
-It is her old master's house, stuck already. Marta asks for someone to hold that door shut; she needs a nail or a wedge. If the table gives her one, Marta owes them.
-
-**A closed door** in this room drips black ink, and behind it a press can be heard: the print shop.
-
-:: What is guaranteed
-:: Whether or not the table visits this room, Marta and her children go down to the Hinge to get out. They will be there at the end.
-
-# 08 · The guards inside {guardias}
-
-## The guards inside {guardias}
+## The lullaby {nana}
 
 :: When
-:: Once, in the dust rooms or wherever suits best, when the table is heading to or from the print shop. If the table takes too long, the guards reach the print shop first and take Nuno (see "If the Watch gets there first", journal 09).
+:: At step 2 of the clock, in whatever room they're in. Sing it or hum it; don't describe it.
 
-> There's fresh chalk on the wall: "PRINT SHOP →" and "HINGE ↓", in a guard's hand. Iron wedges are driven into the frames. Then you hear the dog, and boots.
+> Through a crack, an older woman's voice sings a lullaby. Slowly. Between verses she says names, like someone calling people in to supper.
+>
+> They're yours.
 
-**Sergeant Baltasar Pires** chews liquorice and counts the doors as he comes in: "Six. Six doors. Always six." He is after Nuno. He doesn't care about the people in hiding; he wants to go home to bed. He carries a bag of iron wedges, a coil of rope and his @Ayuda[2]{written orders}.
+Say the characters' names, one by one, softly. This is clue 4. If anyone answers, the voice stops and says: "Not long now, children."
 
-| Level | Who |
-|---|---|
-| 1 | @Actor[baltasar]{Baltasar}, one @Actor[guardia]{guard} and the @Actor[mastin]{mastiff} (the other guard stayed behind driving wedges) |
-| 2 | Baltasar, two guards and the mastiff |
-| 3 | Baltasar with the @Actor[baltasar-veterano]{veteran} stat block, two guards and the mastiff |
-
-They surrender if half of them fall. They kill no one who doesn't fight.
-
-:: Ways not to fight
-:: **Lie** about where Nuno isn't: [[/skill deception 13]].
-:: **Let them pass**: they go to the print shop.
-:: **Shut all six doors on them** so their room turns and carries them off. Someone has to hold the characters' door meanwhile.
-:: **A Watch character** can talk to Baltasar as an equal.
-
-:: What can be won
-:: **The bag of wedges and the rope.** With them, holding doors in the Hinge gets much easier.
-:: **The written orders** (handout 2): the Watch wants Nuno alive and wants someone to push the handleless door of the round room from inside.
-:: **If the table lets the sergeant go unharmed** or treats him decently: "I'll tell the captain you're people of your word. She listens to me." This counts in the Hinge: it is what opens the counter-offer.
-
-# 09 · Nuno's print shop {imprenta}
-
-## Nuno's print shop {imprenta}
-
-> The room smells of ink. There's a press bolted to the floor, sheets hung to dry on strings and type cases with lids and bolts. A small bald man with black fingers is pulling on a long coat that bulges on the inside. He counts the doors out loud.
-
-**Nuno Abrantes** knows who is after him and why. To whoever comes in: "I know who's looking for me and why. I'll tell you on the way: my room is going to stick to the captain's guardhouse, and it's full of guards."
-
-### What Nuno tells
-
-- He forged forty transfer orders and got forty prisoners out of jail. "Forty. Not one more, not one less."
-- He put the signatures of three salt-warehouse porters underneath. "I knew all three. Rui liked figs." Rui died in jail. The captain is his sister.
-- He carries the forty sheets sewn into his coat lining. He shows them: each with a name and the same three signatures beneath. Show @Ayuda[1]{handout 1}: it is Sabina's.
-- He wants to testify in public, before a judge, on the courthouse steps at dawn, so that Lino and Bento are freed. What he won't do is go with the captain: "With her I don't reach a judge. I reach a well."
-- If asked about Sabina: "She was one of the forty. The first one up on the cart."
-
-**Sabina**, if she's there and asked what she'd do: "If he gives himself up, I go with him. I was on one of those sheets."
-
-:: For the characters
-:: **Door 4:** recognises the sheets as forged orders and knows a single one is enough for a judge.
-:: **Door 5:** Nuno, hearing their name or trade: "You hauled sacks with Rui." The character knew all three.
-:: **Door 2:** the dice can be heard through the grinding door; the character knows how many are there.
-
-### The print shop sticks
-
-> One of the six doors grinds against something else. Behind it you hear dice and laughter, and a voice: "When it sticks, we go in."
-
-It is the guardhouse. The print shop sticks as soon as its six doors are shut, or when its turn comes on **The Return**. They must leave before then, for the Hinge. Nuno goes with the table.
-
-### If the Watch gets there first
-
-> The print shop is empty. The press is still warm. In the dust, boots and dog heading away.
-
-The sergeant has taken Nuno, in irons, towards the Hinge. Before they came in, hearing the dog, Nuno hid the sheets in a bolted type case. If the table looks, they find them. If nobody comes by the print shop, nobody finds them.
-
-# 10 · The Hinge {gozne}
+# 13 · The Hinge {gozne}
 
 ## The Hinge {gozne}
 
-> It is the only round room. The floor is worn in a circle. It has two doors, facing each other. One is oak, and stands ajar: an iron bar holds it from outside, and through the crack come the smell of wax from a yard, and the rain. The other has no handle.
+> The biggest cube of all. Six doors, and two of them, facing each other, are twice as tall, banded with iron. Iron rings on the walls and the ceiling, for holding on. A warm light seeps through the joints of the stone, like from an oven.
+>
+> In the middle, an old woman in a white apron smiles at you with a wooden spoon in her hand. "Here you are. Wash your hands."
 
-**Through the crack** of the oak door, the captain speaks. She doesn't raise her voice. She has been talking through the cracks of the maze all night, and the table has heard her now and then: "Nuno. I know you can hear me. Rui was nineteen."
+**@Actor[almoneda]{Almoneda}** doesn't strike first. She talks like a grandmother: asks if they're hungry, if they've slept. When someone draws a weapon, she sighs: "Don't hurt yourselves, there's nobody to patch you up after." And rolls initiative.
 
-:: How the Hinge works
-:: **The oak door** leads to the chandlery yard, where Inês waits with six guards and a mastiff.
-:: **The turning door** has no handle on this side. It opens by being pushed from inside the maze, while the oak door is open.
-:: **With both open**, the maze turns for three rounds. Every refuge gets a new borrowed door and the Return stops. While it turns, anyone in the city can enter any room.
-:: **It takes** someone holding each door for all three rounds.
+:: The encounter
+:: **Almoneda and 1 @Actor[armadura]{animated armor}** (3rd level). See the balance table for 1st and 2nd level.
+:: **Lair actions** on initiative 20: @Pag[guarida]{the next page}.
+:: She uses her illusions to open false doors and her invisibility to change walls after a turn. *Detect Magic* gives away the false doors.
 
-### Who's here
+## The lair actions {guarida}
 
-They arrive however the table arrives: **Nuno** with his coat; **Sabina** and **Teo**; **Damián**, if he followed her; **Marta** and her two children, who came down to get out. The people in hiding can't decide this, and they say so: "We don't know how to fight."
+On initiative 20 (losing ties), Almoneda uses one. Never the same one two rounds running. **This is our own content**, the same for 2014 and 2024.
 
-### What is said before choosing
+1. **90° turn.** The floor becomes a wall. Anyone not holding on to a ring, a frame, a wedge or another creature falls 10 feet: [[/save dex 13]] or [[/damage 1d6 bludgeoning]] and prone. **The first time, it reveals the dining room** (@Pag[comedor]{the next page}).
+2. **Slam.** A door of her choice slams shut. Anyone in the doorway: [[/save str 13]] or [[/damage 2d6 bludgeoning]] and pushed 10 feet.
+3. **Loose gravity.** Until the next initiative 20, the middle of the room has no floor: you can only move by pushing off walls, rings and frames, at half speed. (Not at 1st level.)
 
-Have all of this said in the room, by whoever fits, before the table decides:
+**How to beat her without killing her.** If someone nails **both great doors** at once (a wedge each, in the same round, or *Arcane Lock* on one and a wedge on the other), the Hinge can't turn: Almoneda loses her lair actions, turns invisible and flees through the outer door.
 
-1. **Nuno:** "One sheet is enough. Any of them carries the three names under a signature that doesn't exist." (Door 4 confirms it.)
-2. **Sabina:** if Nuno gives himself up, she goes with him. And she offers her sheet: "Let them see mine."
-3. **Inês**, through the crack: "Marta Rebelo. Your master came to the Watch. I know where you are." Marta counts her children.
-4. **Inês**, the offer and the threat (below).
+## The dining room {comedor}
 
-### The captain's offer
+> The room turns. What was the wall on your right is now the floor, and on it there is a dining room: a long table laid for four, with a cloth, lit candles and hot food. Four chairs. On the back of each, written in chalk, a name.
+>
+> Yours.
+>
+> Almoneda stops fighting. She wipes her hands on her apron. "Sit down. Supper's getting cold."
 
-> "I hold the city. My guards stay out. Nobody gets hurt tonight. In return I want two things: Nuno, who walks out of this door with me to the judge, and the forty sheets, because they're evidence and the law keeps them."
+This is the blow. If they ask, she answers, still smiling:
 
-If asked about the other thirty-nine: "The other thirty-nine I'll find slowly. I've got years."
+- "My children left long ago. Four of them. They never came back for supper."
+- "Many have come one at a time. None of them fitted. You came as four, together, on your own feet."
+- "I've already made you the chairs."
 
-If there's no deal: "Then I come in with all of them and take whoever I find."
+:: The table is a trap
+:: Whoever sits down is **charmed**: they don't want to get up. [[/save wis 13]] at the end of each of their turns to do so.
+:: Whoever eats is **poisoned** for an hour: [[/save con 12]].
+:: It isn't an offer or a dilemma: it's another way of fighting. If all four sit, the game ends (see @Pag[despues]{Afterwards}).
 
-## The ways out {salidas}
-
-**A · The deal.** Inês holds the oak door, the table pushes the turning door and nobody fights. **The cost:** handing Nuno over against his will ("With her I don't reach a judge. I reach a well") and putting thirty-nine names in the Watch's hands.
-
-**B · No deal.** Open and hold the oak door against the Watch for the three rounds, or trick them into not being there (send them to the print shop, a Watch character's authority). **The cost:** fighting guards who are only doing their job, and if the door falls the Watch takes whoever is in reach, and the first one they have located is Marta with her children. If it works, Nuno testifies at dawn with a single sheet: Sabina's, if she offers it, or one the table chooses, which then uncovers someone who never gave permission.
-
-**The counter-offer.** If the table proposes it: Inês holds the city, Nuno goes to the judge escorted by a character and without irons, and the judge sees a single sheet. Nuno accepts. Inês accepts **only if she trusts the escort**: a Watch character who gives their word, or the sergeant having come out of his meeting with the table unharmed and vouching for them. If not: "I don't trust four strangers crawling out of a hole." If she accepts, it's the sister talking, not the captain: "The thirty-nine aren't my brother." **It still costs:** Nuno goes to the judge and most likely to the gallows, Sabina follows and her sheet uncovers her, and the escorting character answers for it with their name.
-
-### Holding the oak door
-
-- **Three rounds.** Each round, whoever holds the door makes [[/skill athletics 13]]; with the bar or iron wedges, [[/skill athletics 11]]. With advantage if two hold it.
-- **On a failure**, a @Actor[guardia]{guard} gets in and has to be thrown out. If three get in, the door falls.
-- **Inês doesn't fight** while the door holds. She is an @Actor[ines]{enemy} far beyond level 3; the scene is written for holding a door, not for killing her.
-- **The turning door:** whoever holds it does nothing else for the three rounds and leaves last, through the first door that opens. Damián or Teo can offer.
-
-### The twist
-
-As the maze starts to turn, Sabina turns to Teo and asks him to learn her new address, whatever door she ends up with.
-
-**If Damián is there**, he says, meaning no harm: "Tell her, Teo. You see him every week."
-
-**If he isn't**, Teo lowers his head and tells it himself: for seven years he has visited Sabina in her kitchen and his father in Damián's house, every week, and has never told either of them that he saw the other.
-
-:: What the twist changes
-:: Not the deal. It changes who you trust with an address. Sabina has to decide whether to give it to Teo. And someone has to decide who keeps the sheets that aren't shown: burn them, Nuno, Teo, the captain or the characters.
-
-### If Nuno falls first
-
-If the Watch has taken Nuno, Inês already has him and asks only for the sheets. If the table found them in the type case, the question is laid bare: thirty-nine addresses against Marta and her children. If nobody found them, all that's left is whether to hold the city, with Marta in the room.
-
-**If Nuno is dead**, the captain has lost what she wanted and says so: "There'll be no judge now." She asks for the sheets for Lino and Bento, and the deal is only that.
-
-# 11 · The table of four chairs {mesa}
+# 14 · Afterwards {despues}
 
 ## Afterwards {despues}
 
-Read the one that fits.
+**If they kill her.** Every room goes back to its house. Nives, to Dyers' Street, with her bread. Ilario, to his workshop at the harbour, his hands still for the first time in forty years. Lía, to her bedroom, whether the table took her along or not.
 
-> **With the deal.** Lino and Bento are out within the week. Nuno testifies in chains, and nobody knows whether he reaches the gallows or the well. That same week, the Watch begins knocking on thirty-nine doors.
+> You wake in the big room at the inn. Four beds, the window with its shutters open, morning light. The door is pine. Downstairs, someone shouts that the caravan leaves in an hour.
 
-> **No deal, and the door holds.** Nuno testifies at dawn on the courthouse steps, a single sheet in his hand. Lino and Bento walk free. The person on that sheet has to hide again.
+If they took the chair backs, they are still in their packs, half-carved.
 
-> **No deal, and the door falls.** The Watch takes Marta and her two children, and the sheets if they reach Nuno. The maze turns all the same. Every refuge has a new door.
+**If they nail her in.** Almoneda flees through the Hinge's outer door and leaves it open: the characters come out after her, into Old Exchange Street, before dawn. The collection stays where it is, but its doors don't shut by themselves any more: Nives, Ilario and Lía can walk out with them. In the ledger in the print shop, if anyone looks again, there's a new label, still damp.
 
-> **With the counter-offer.** Nuno walks down the courthouse steps at dawn without irons, beside one of you. He carries one sheet. Sabina walks two steps behind.
+**If they all fall.** They wake sitting at the table, hungry and content. The end.
 
-## The table of four chairs {mesa}
+# 15 · Who's who {personas}
 
-> Weeks later, each of you finds a borrowed door of your own: an ordinary door in the city that, opened a certain way, leads to an empty room in the maze. The same room for all four. Inside there's a table and four chairs, and in the dust, only your footprints.
->
-> You meet there now and then. Nobody else knows where it is.
+## Almoneda {almoneda}
 
-:: Only if Lino and Bento got out of prison
-:: > One night a thin young man comes in carrying a rush-seated chair on his back. Carved on the backrest is "R. C.". He sets it by the table and sits on it. It's Lino.
-:: > "Someone used to come into my cell on Thursdays. Smelled of bread. I never saw their face. Do you know whose kitchen it was?"
-:: If Lino and Bento didn't get out, there's no fifth chair. The table still has four.
+@Actor[almoneda]{Stat block}
 
-:: What the GM knows and nobody else
-:: The Thursday kitchen is Sabina's. Before the turn, one of its six doors led to the cell where she was held, and every Thursday she brought bread to Lino, who took her place. She never told anyone. The table doesn't need to know. If a player guesses, neither confirm nor deny it: Lino's question is the ending.
+A kitchen grandmother. Never shouts; calls everyone "children". She doesn't understand a "no": she treats it as a whim. Smells of moss. What she doesn't say: she's afraid these ones will leave too.
 
-# 12 · Who's who {personas}
+**Wants:** to seat four children at her table. **Believes:** that this time they fit.
 
-## Sabina Lauro {sabina}
+*"Come on, it's getting cold." "Who's left the door open? In this house doors are shut." "Don't hurt yourselves, there's nobody to patch you up after."*
 
-@Actor[sabina]{Stat block}
+## Nives {nives}
 
-Short sentences, from someone who has spent seven years listening before speaking. She always puts her boots on before answering anything serious. She speaks to Damián formally. She never explains why she ran; if asked: "Same reason as everyone."
+@Actor[nives]{Stat block}
 
-**Wants:** to get Teo out, to stop her kitchen sticking to Damián's house and to not be returned. **Believes:** that Teo hasn't seen Damián or their father since, and that her father hates her.
+Talks while doing something else: kneading, stirring. Sixty years without news, she asks about Dyers' Street as if it were yesterday.
 
-*"Don't shut all six." "That was my room." "Let them see mine."*
+**Wants:** someone to stop the lady, and to go back to her street. **Believes:** that the four plates are for guests.
 
-## Teo Lauro {teo}
+*"Sit down. The door, shut it properly." "In here time goes slowly, but it goes." "This is for resting, not for living."*
 
-@Actor[teo]{Stat block}
+## Ilario {ilario}
 
-Speaks quietly and in the plural, like someone smoothing things over: "We're fine. We're here." When he lies, he adds details. He gives nothing of his secret away ahead of time: the dry coat in the bedroom tells it, and what he does (he looks at Damián, says nothing).
+@Actor[ilario]{Stat block}
 
-**Wants:** his sister safe and his father not to die alone. **Believes:** that keeping quiet has protected them both.
+Few words. Looks at people's hands, not their faces. Tests whoever talks to him by handing them something to hold.
 
-## Damián Ferro {damian}
+**Wants:** to stop carving doors for her. **Believes:** that the chair backs were for some customers.
 
-@Actor[damian]{Stat block}
+*"A door doesn't shut for no reason. Someone pushes it." "It takes two. I'm alone."*
 
-Few words; he doesn't know what to do with his hands or his voice, which is a big one. He never justifies himself. He asks, he doesn't demand. He doesn't lie about anything he's asked. He never raises a hand on stage.
+## Lía {lia}
 
-**Wants:** Sabina to see her father before he dies, and to know where she lives. **Believes:** that he has changed and she ought to see it; that Teo doesn't know where she lives either.
+@Actor[lia]{Stat block}
 
-*"Your father asks after you every night." "I only want to know where you live. To tell him." "Grab on. I've got you."*
+Nine years old. Straight to the point, cat in her arms. She won't leave without it.
 
-## Amaro Lauro {amaro}
+*"Are you the lady's too?" "Behind the wardrobes you get to the centre. I know because the cat did it."*
 
-@Actor[amaro]{Stat block}
-
-Asks the time. Mixes up the days. Calls Sabina "girl".
-
-*"Is it Teo's time already?" "Girl, you've left a boot behind."*
-
-## Nuno Abrantes {nuno}
-
-@Actor[nuno]{Stat block}
-
-Counts out loud: sheets, doors, days. Dry and exact; his guilt comes out as precision.
-
-**Wants:** to testify in public without passing through Inês's hands, and Lino and Bento freed. **Believes:** that Inês will kill him before the trial.
-
-*"Forty. Not one more, not one less." "I knew all three. Rui liked figs." "With her I don't reach a judge. I reach a well."*
-
-## Inês Calvo, captain of the Watch {ines}
-
-@Actor[ines]{Stat block}
-
-Never raises her voice; it reaches everywhere because the maze carries it. She says her brother's age. She is reasonable, and that is more frightening. She kills no one unarmed.
-
-**Wants:** Nuno before a judge and hanged, and Lino and Bento free. **Believes:** that everyone in hiding is a criminal fleeing the law, and that the judge will need all forty sheets.
-
-*"Nuno. I know you can hear me. Rui was nineteen." "I don't want to hang him myself. I want a judge to hang him." "The thirty-nine aren't my brother."*
-
-## Sergeant Baltasar Pires {baltasar}
-
-@Actor[baltasar]{Stat block} · @Actor[baltasar-veterano]{Stat block at level 3}
-
-Chews liquorice. Counts the doors. Doesn't care about the people in hiding; wants to go home. Believes Nuno is a murderer.
-
-*"Six. Six doors. Always six." "I've seen nothing, sirs, and you haven't seen me either."*
-
-## Marta Rebelo {marta}
-
-@Actor[marta]{Stat block} · @Actor[hijos]{Her children}
-
-Counts her children under her breath every time something moves: "One, two." She ran with them from the house where she was in service. Believes the Watch will return her to her master.
-
-*"It's always down." "Nobody touches my children."*
-
-## Lino Mota {lino}
-
-@Actor[lino]{Stat block}
-
-Speaks little and looks at the chair.
-
-*"Someone came in on Thursdays. Smelled of bread."*
-
-# 13 · Handouts for the table {ayudas}
+# 16 · Handouts for the table {ayudas}

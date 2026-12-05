@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Maqueta el libro de Las puertas de nadie (HTML → Chrome headless → PDF A4), en español y en inglés, desde la misma fuente
 que el módulo: content/diarios-LANG.md, tools/srd.json y el arte de assets/. Portada a sangre, créditos e índice con páginas,
-un capítulo por diario (01-12) a dos columnas justificadas con guionado, perfiles del SRD, las cinco ayudas y contraportada.
+un capítulo por diario (01-15) a dos columnas justificadas con guionado, perfiles del SRD, las cinco ayudas y contraportada.
 Salida: docs/pdf/Las-puertas-de-nadie.pdf y docs/pdf/Nobodys-Doors.pdf
 Uso: python3 tools/libro.py"""
 import html, json, re, subprocess, sys
@@ -23,18 +23,18 @@ esc = html.escape
 NOMBRE = {"es": "Las-puertas-de-nadie", "en": "Nobodys-Doors"}
 
 # capítulo (clave del diario) -> escena de cabecera
-CABECERA = {"antes": "00-portada", "seis": "01-seis-puertas", "hueco": "02-el-hueco", "cocina": "05-cocina", "amaro": "04-cuarto-amaro",
-            "polvo": "06-salas-polvo", "cuerdas": "07-sala-cuerdas", "guardias": "03-dormitorio", "imprenta": "08-imprenta",
-            "gozne": "09-gozne", "mesa": "11-sala-mesa"}
+CABECERA = {"antes": "15-posada", "seis": "01-seis-puertas", "hueco": "02-el-hueco", "cocina": "05-cocina", "taller": "04-taller",
+            "armeria": "12-armeria", "lavanderia": "14-lavanderia", "acertijo": "13-acertijo", "polvo": "06-salas-polvo",
+            "imprenta": "08-imprenta", "dormitorio": "03-dormitorio-lia", "gozne": "09-gozne"}
 # figuras dentro del texto: (capítulo, página que abren) -> (escena, pie es, pie en)
-LAMINAS = {("gozne", "salidas"): ("10-patio-cereria", "El patio de la cerería", "The chandlery yard")}
+LAMINAS = {("gozne", "comedor"): ("11-sala-mesa", "El comedor", "The dining room")}
 
 TX = {
-    "es": dict(sub="¿Quién tiene derecho a saber dónde vives?", pie="Aventura para <b>D&amp;D 5.ª edición</b> · reglas de 2014 y 2024 · 4 personajes de nivel 1–3 · una sesión",
+    "es": dict(sub="Una mazmorra que gira y una mesa puesta para cuatro", pie="Aventura para <b>D&amp;D 5.ª edición</b> · reglas de 2014 y 2024 · 4 personajes de nivel 3 (con tabla para 1–2) · una sesión de 3–4 horas",
                indice="Índice", cap="Capítulo", perfiles="Apéndice A · Perfiles del SRD", ayudas="Apéndice B · Ayudas para la mesa",
-               ayuda="Ayuda", gancho="Cuatro desconocidos abren a la vez cuatro puertas corrientes y caen, cada uno por la suya, en un laberinto de habitaciones escondidas donde vive gente que huyó. Esta noche la Guardia ha forzado la entrada, y cada refugio vuelve a casa de quien más busca a quien vive en él.",
-               contra_t="Cada puerta lleva a alguien", contra="Un laberinto de salas escondidas detrás de puertas corrientes. Una cocina que huele a pan, una imprenta con cuarenta hojas cosidas en un abrigo, una sala de cuerdas donde un niño canta bajito. Y una capitana que solo necesita una dirección.",
-               contra2="Aventura de una sesión para <b>Dungeons &amp; Dragons 5.ª edición</b>, con reglas de 2014 y de 2024. Tiene módulo para Foundry VTT con escenas, música y fichas.",
+               ayuda="Ayuda", gancho="Cuatro viajeros se duermen en el cuarto grande de una posada y despiertan en una sala de piedra con seis puertas. Una saga colecciona habitaciones con lo que haya dentro, y anoche se llevó la suya. Para salir hay que aprender a girar la mazmorra; por el camino, cuatro pistas dicen para qué los quiere.",
+               contra_t="Sentaos. La cena se enfría.", contra="Cubos de piedra con seis puertas que giran al cerrarse. Una cocina que huele a pan, un taller con cuatro respaldos que llevan vuestros nombres, una lavandería donde algo transparente cae siempre hacia el suelo nuevo. Y en el centro, una abuela con delantal que ha puesto la mesa.",
+               contra2="Mazmorra de una sesión para <b>Dungeons &amp; Dragons 5.ª edición</b>, con reglas de 2014 y de 2024. Tiene módulo para Foundry VTT con escenas, música, fichas y acciones de guarida.",
                t14="Reglas de 2014 (SRD 5.1)", t24="Reglas de 2024 (SRD 5.2)", quien="Quién", ca="CA", pg="PG", vd="VD",
                nota_perf="Los bloques completos están en el System Reference Document de cada edición (y en el módulo de Foundry, ya montados). Aquí va lo justo para dirigir sin él.",
                cred=lambda: (f"<p><b>Historia, texto, arte, maquetación y módulo de Foundry:</b> Manuel Romera Chinchilla (MR-). Edición {VERSION}. "
@@ -44,11 +44,11 @@ TX = {
                              "(creativecommons.org/licenses/by/4.0/legalcode). Producto independiente, no afiliado a Wizards of the Coast.</p>"
                              "<p>Letras: IM Fell English (Igino Marini), Crimson Text (Sebastian Kosch) y Caveat (Impallari Type), licencia SIL Open Font. "
                              "Se permite imprimir y fotocopiar para uso personal.</p>")),
-    "en": dict(sub="Who has the right to know where you live?", pie="An adventure for <b>D&amp;D 5th edition</b> · 2014 and 2024 rules · 4 characters of levels 1–3 · one session",
+    "en": dict(sub="A dungeon that turns and a table laid for four", pie="An adventure for <b>D&amp;D 5th edition</b> · 2014 and 2024 rules · 4 characters of 3rd level (with a table for 1st–2nd) · one 3–4 hour session",
                indice="Contents", cap="Chapter", perfiles="Appendix A · SRD profiles", ayudas="Appendix B · Handouts for the table",
-               ayuda="Handout", gancho="Four strangers open four ordinary doors at the same moment and fall, each through their own, into a maze of hidden rooms where people who ran away now live. Tonight the Watch has forced its way in, and every refuge is returning to the house of whoever most wants to find the person living in it.",
-               contra_t="Every door leads to someone", contra="A maze of hidden rooms behind ordinary doors. A kitchen that smells of bread, a print shop with forty sheets sewn into a coat lining, a room of ropes where a child sings softly. And a captain who only needs an address.",
-               contra2="A one-session adventure for <b>Dungeons &amp; Dragons 5th edition</b>, with 2014 and 2024 rules. Comes with a Foundry VTT module with scenes, music and stat blocks.",
+               ayuda="Handout", gancho="Four travellers fall asleep in the big room of an inn and wake in a stone room with six doors. A hag collects rooms with whatever is inside, and last night she took theirs. To get out they must learn to turn the dungeon; on the way, four clues tell them what she wants them for.",
+               contra_t="Sit down. Supper's getting cold.", contra="Stone cubes with six doors that turn when they are shut. A kitchen that smells of bread, a workshop with four chair backs bearing your names, a laundry where something transparent always falls towards the new floor. And in the centre, a grandmother in an apron who has laid the table.",
+               contra2="A one-session dungeon for <b>Dungeons &amp; Dragons 5th edition</b>, with 2014 and 2024 rules. Comes with a Foundry VTT module with scenes, music, stat blocks and lair actions.",
                t14="2014 rules (SRD 5.1)", t24="2024 rules (SRD 5.2)", quien="Who", ca="AC", pg="HP", vd="CR",
                nota_perf="The full stat blocks are in each edition's System Reference Document (and ready-made in the Foundry module). This is just enough to run it without them.",
                cred=lambda: (f"<p><b>Story, text, art, layout and Foundry module:</b> Manuel Romera Chinchilla (MR-). Edition {VERSION}. "
@@ -64,7 +64,7 @@ TX = {
 HAB = {"athletics": ("Fuerza (Atletismo)", "Strength (Athletics)"), "acrobatics": ("Destreza (Acrobacias)", "Dexterity (Acrobatics)"),
        "deception": ("Carisma (Engaño)", "Charisma (Deception)")}
 SAV = {"dex": ("Destreza", "Dexterity"), "str": ("Fuerza", "Strength"), "con": ("Constitución", "Constitution"), "wis": ("Sabiduría", "Wisdom")}
-DAN = {"bludgeoning": ("contundente", "bludgeoning")}
+DAN = {"bludgeoning": ("contundente", "bludgeoning"), "piercing": ("perforante", "piercing")}
 
 
 def tiradas(s, lang):
@@ -72,6 +72,8 @@ def tiradas(s, lang):
     s = re.sub(r"\[\[/skill (\w+) (\d+)\]\]", lambda m: f"<span class='cd'>{'DC' if e else 'CD'} {m.group(2)} {HAB[m.group(1)][e]}</span>", s)
     s = re.sub(r"\[\[/save (\w+) (\d+)\]\]", lambda m: "<span class='cd'>" + (f"DC {m.group(2)} {SAV[m.group(1)][1]} saving throw" if e
                                                                               else f"salvación de {SAV[m.group(1)][0]} CD {m.group(2)}") + "</span>", s)
+    s = re.sub(r"\[\[/check (\w+) (\d+)\]\]", lambda m: "<span class='cd'>" + (f"DC {m.group(2)} {SAV[m.group(1)][1]} check" if e
+                                                                             else f"prueba de {SAV[m.group(1)][0]} CD {m.group(2)}") + "</span>", s)
     return re.sub(r"\[\[/damage (\S+) (\w+)\]\]", lambda m: "<span class='cd'>" + (f"{m.group(1)} {DAN[m.group(2)][1]} damage" if e
                                                                                   else f"{m.group(1)} de daño {DAN[m.group(2)][0]}") + "</span>", s)
 
@@ -113,10 +115,9 @@ def guiona(h, lang):
 
 # ------------------------------------------------------------------ perfiles del SRD
 SRD = json.load(open(R / "tools" / "srd.json"))
-NOMBRES = {"es": {"Commoner": "Plebeyo", "Guard": "Guardia", "Thug": "Matón", "Tough": "Matón", "Veteran": "Veterano", "Guard Captain": "Capitán de la guardia",
-                  "Warrior Veteran": "Guerrero veterano", "Mastiff": "Mastín"}, "en": {}}
-CA = {"Commoner": 10, "Guard": 16, "Thug": 11, "Tough": 12, "Veteran": 17, "Mastiff": 12, "Warrior Veteran": 17}  # en 2014 la calcula Foundry por la armadura
-PERFIL_24 = {"veterano3": "guerrero"}   # Baltasar a nivel 3 usa el guerrero veterano en 2024
+NOMBRES = {"es": {"Commoner": "Plebeyo", "Green Hag": "Saga verde", "Flying Sword": "Espada voladora", "Animated Flying Sword": "Espada voladora",
+                  "Animated Armor": "Armadura animada", "Darkmantle": "Capa oscura", "Gray Ooze": "Cieno gris", "Ochre Jelly": "Jalea ocre",
+                  "Gelatinous Cube": "Cubo gelatinoso"}, "en": {}}
 FR = {"0": "0", "0.125": "1/8", "0.25": "1/4", "0.5": "1/2"}
 ABR = {"str": "FUE", "dex": "DES", "con": "CON", "int": "INT", "wis": "SAB", "cha": "CAR"}
 
@@ -125,7 +126,7 @@ def bloque(pack, clave, lang):
     a = SRD[pack][clave]; s = a["system"]; t = TX[lang]
     hab = " · ".join(f"{k.upper() if lang == 'en' else ABR[k]} {v['value']}" for k, v in s["abilities"].items())
     cr = FR.get(str(s["details"]["cr"]), str(s["details"]["cr"]))
-    ca = s["attributes"]["ac"].get("flat") or CA.get(a["name"], "—")
+    ca = s["attributes"]["ac"].get("flat") or 10 + (s["abilities"]["dex"]["value"] - 10) // 2  # «default»: 10 + Destreza
     n = NOMBRES[lang].get(a["name"], a["name"])
     return f"<b>{esc(n)}</b><br><span class='st'>{t['ca']} {ca} · {t['pg']} {s['attributes']['hp']['max']} · {t['vd']} {cr}</span><br><span class='hab'>{hab}</span>"
 
@@ -133,9 +134,8 @@ def bloque(pack, clave, lang):
 def perfiles(lang):
     filas = []
     for slug, base, _, _, n_es, n_en, _ in F.ACTORES:
-        k14 = "veterano" if base == "veterano3" else base
-        filas.append(f"<tr><td class='quien'>{esc(n_es if lang == 'es' else n_en)}</td><td>{bloque('monsters', k14, lang)}</td>"
-                     f"<td>{bloque('actors24', PERFIL_24.get(base, base), lang)}</td></tr>")
+        filas.append(f"<tr><td class='quien'>{esc(n_es if lang == 'es' else n_en)}</td><td>{bloque('monsters', base, lang)}</td>"
+                     f"<td>{bloque('actors24', base, lang)}</td></tr>")
     t = TX[lang]; k, tit = t["perfiles"].split(" · ")
     return (f'<section class="cap nueva apendice"><header><p class="kick">{esc(k)}</p><h1>{esc(tit)}</h1></header>'
             f'<p class="nota">{t["nota_perf"]}</p><table class="perfiles"><thead><tr><th>{t["quien"]}</th><th>{t["t14"]}</th><th>{t["t24"]}</th></tr></thead>'
@@ -173,7 +173,7 @@ def capitulos(lang):
                 partes.append(f'<div class="cols">{guiona(h, lang)}</div>')
             cuerpo = "".join(partes)
         cab = CABECERA.get(jc)
-        img = f'<img class="cabecera" src="{u(f"escenas/{cab}.webp")}" alt="">' if cab else ""
+        img = f'<img class="cabecera" src="{u(f"escenas/{cab}.webp")}" alt="">' if cab and (A / "escenas" / f"{cab}.webp").exists() else ""
         caps.append({"id": jc, "titulo": titulo, "html": f'<section class="cap nueva" id="{jc}">{img}<header><p class="kick">{TX[lang]["cap"]} {int(num)}</p>'
                      f'<h1>{esc(titulo)}</h1></header>{cuerpo}</section>'})
     return caps
@@ -201,7 +201,7 @@ def documento(lang, pags=None):
     logo = u(FUENTES / "mr-logo-marfil.png", 600)
     titulo = F.TITULO[lang].replace("MR- ", "")
     return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><title>{esc(titulo)}</title><style>{css}</style></head><body>
-<section class="portada"><img src="{u("escenas/00-portada.webp", 2560)}" alt=""><div class="titulo"><h1>{esc(titulo)}</h1><p>{esc(t["sub"])}</p></div>
+<section class="portada"><img src="{u("escenas/00-portada-coleccionista.webp", 2560)}" alt=""><div class="titulo"><h1>{esc(titulo)}</h1><p>{esc(t["sub"])}</p></div>
 <div class="pie"><span>{t["pie"]}</span><img src="{logo}" alt="MR"></div></section>
 <section class="pag creditos"><p class="gancho">{esc(t["gancho"])}</p><h2>{t["indice"]}</h2><ol class="indice">{indice}</ol><div class="cred">{t["cred"]()}</div></section>
 {"".join(c["html"] for c in caps)}

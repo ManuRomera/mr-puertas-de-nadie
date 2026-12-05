@@ -1,5 +1,11 @@
 # Cambios · Changelog
 
+## 2.0.0
+
+**ES ·** Aventura nueva sobre el mismo título. *Las puertas de nadie* pasa a ser una **mazmorra en tres dimensiones de 3-4 horas para nivel 3** (con tabla para 1 y 2): cuatro viajeros despiertan en la colección de Almoneda, una saga verde que roba habitaciones, y tienen que salir de unos cubos de piedra que giran al cerrarse sus seis puertas. Diarios nuevos en español e inglés, reglas de giros, caídas, cuñas y conjuros, catorce escenas (ocho nuevas), diez personajes y monstruos del SRD con retrato y figura, **acciones de guarida** de Almoneda, cinco ayudas nuevas, reloj *La mesa puesta* e hitos nuevos en MR- Dirección, música reorganizada y libro PDF de 27 páginas. La historia del 1.0.1 (Sabina, Nuno y la Guardia) se va a otro módulo, para Mothership.
+
+**EN ·** A new adventure under the same title. *Nobody's Doors* becomes a **3-4 hour three-dimensional dungeon for 3rd level** (with a table for 1st and 2nd): four travellers wake in the collection of Almoneda, a green hag who steals rooms, and must get out of stone cubes that turn when their six doors are shut. New journals in Spanish and English, rules for turns, falls, wedges and spells, fourteen scenes (eight new), ten SRD characters and monsters with portrait and figure, Almoneda's **lair actions**, five new handouts, *The table is laid* clock and new milestones in MR- Dirección, a reorganised soundtrack and a 27-page PDF book. The 1.0.1 story (Sabina, Nuno and the Watch) moves to another module, for Mothership.
+
 ## 1.0.1
 
 **ES ·** El libro de la aventura en PDF, maquetado y listo para imprimir, en español y en inglés (24 páginas A4): portada, índice, un capítulo por escena con su ilustración, texto para leer en voz alta en recuadros, perfiles del SRD de 2014 y 2024 y las cinco ayudas a página completa. Se descarga desde la release y desde el README.

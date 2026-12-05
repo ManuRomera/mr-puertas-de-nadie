@@ -2,7 +2,7 @@
  "schema": 1,
  "id": "mr-puertas-de-nadie",
  "title": "MR- Las puertas de nadie",
- "version": "1.0.1",
+ "version": "2.0.0",
  "author": "Manuel Romera Chinchilla",
  "license": "CC BY 4.0 (SRD) · MR-",
  "settings": {
@@ -34,8 +34,8 @@
    },
    {
     "id": "melancolia",
-    "label": "Melancolía",
-    "icon": "cloud-rain",
+    "label": "La nana",
+    "icon": "moon",
     "music": {
      "flag": [
       "mr-puertas-de-nadie",
@@ -83,28 +83,16 @@
   "markers": {
    "clocks": [
     {
-     "id": "devolucion",
-     "label": "La Devolución",
+     "id": "mesa",
+     "label": "La mesa puesta",
      "segments": 4,
      "public": false,
      "announce": false,
      "phrases": [
-      "La cocina de Sabina se pega a casa de Damián.",
-      "La sala de las cuerdas se pega a casa del antiguo amo de Marta.",
-      "La imprenta se pega al cuerpo de guardia.",
-      "Todos los refugios quedan pegados: la capitana entra con todos sus guardias."
-     ]
-    },
-    {
-     "id": "giro",
-     "label": "El giro",
-     "segments": 3,
-     "public": true,
-     "announce": true,
-     "phrases": [
-      "Primer asalto: el laberinto empieza a girar.",
-      "Segundo asalto: todas las puertas rechinan a la vez.",
-      "Tercer asalto: cada refugio tiene puerta nueva."
+      "Platos: ruido de loza por las rendijas.",
+      "Velas: luz bajo las puertas, y la nana.",
+      "Sillas: patas que se arrastran, arriba o abajo.",
+      "La campana: todas las puertas llevan al Gozne."
      ]
     }
    ],
@@ -115,28 +103,28 @@
      "public": true
     },
     {
-     "id": "devolucion",
-     "label": "Las salas vuelven a casa de quien más busca",
+     "id": "nombre",
+     "label": "La señora se llama Almoneda",
+     "public": true
+    },
+    {
+     "id": "salida",
+     "label": "Si ella muere, todo vuelve a su casa",
      "public": true
     },
     {
      "id": "gozne",
-     "label": "El Gozne: dos puertas a la vez",
+     "label": "Todas las puertas acaban en el Gozne",
      "public": true
     },
     {
-     "id": "guardia",
-     "label": "La Guardia busca a Nuno",
+     "id": "cunas",
+     "label": "Dos cuñas a la vez fijan el Gozne",
      "public": true
     },
     {
-     "id": "hojas",
-     "label": "Las cuarenta hojas",
-     "public": true
-    },
-    {
-     "id": "una-hoja",
-     "label": "Con una hoja basta",
+     "id": "sillas",
+     "label": "Cuatro sillas con vuestros nombres",
      "public": true
     }
    ]
@@ -166,13 +154,24 @@
    "motifs": null,
    "cues": [
     {
-     "label": "Lluvia",
-     "icon": "cloud-rain",
+     "label": "Piedra que muele",
+     "icon": "cube",
      "sound": {
       "flag": [
        "mr-puertas-de-nadie",
        "slug",
-       "amb-lluvia"
+       "sfx-piedra"
+      ]
+     }
+    },
+    {
+     "label": "Campana",
+     "icon": "bell",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-campana"
       ]
      }
     }
@@ -182,31 +181,31 @@
    "handouts": [
     {
      "ref": {
-      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.FI8zooLFYMU0z32J"
+      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.Yt0CiYYrxnAt2tXU"
      },
-     "label": "5 · ¿Qué puerta abrías?"
+     "label": "1 · Las puertas"
     }
    ],
    "notes": "",
-   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/00-portada.webp",
+   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/00-portada-coleccionista.webp",
    "stage": {
     "method": "manual",
     "mode": "horizon",
-    "eye": 0.5,
+    "eye": 0.45,
     "k": 1.0,
     "fine": 1,
     "anchors": [
      [
       0.5,
-      0.95
+      0.8
      ],
      [
-      0.35,
-      0.92
+      0.38,
+      0.85
      ],
      [
-      0.65,
-      0.92
+      0.62,
+      0.85
      ]
     ]
    }
@@ -220,6 +219,85 @@
     ]
    },
    "order": 1,
+   "name": "La posada de la Lonja Vieja",
+   "reading": {
+    "uuid": "JournalEntry.3NZ2rTHp2EGteS1r.JournalEntryPage.Suc56sGLLg2VQBrx"
+   },
+   "music": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "posada"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Lluvia",
+     "icon": "cloud-rain",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "amb-lluvia"
+      ]
+     }
+    },
+    {
+     "label": "Puerta que chirría",
+     "icon": "door-open",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-puerta"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.fS5ymSui4Alj754m"
+     },
+     "label": "2 · ¿Qué tenías a mano?"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/15-posada.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.45,
+    "k": 1.2,
+    "fine": 1,
+    "anchors": [
+     [
+      0.55,
+      0.85
+     ],
+     [
+      0.42,
+      0.92
+     ],
+     [
+      0.68,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "e02"
+    ]
+   },
+   "order": 2,
    "name": "La sala de las seis puertas",
    "reading": {
     "uuid": "JournalEntry.9U0UK3NZLqHI4k2D.JournalEntryPage.d7XYTHrStpSsjoAF"
@@ -267,13 +345,13 @@
      }
     },
     {
-     "label": "Martillo en la cuña",
-     "icon": "hammer",
+     "label": "Golpe de acero",
+     "icon": "shield-halved",
      "sound": {
       "flag": [
        "mr-puertas-de-nadie",
        "slug",
-       "sfx-martillo"
+       "sfx-golpe-metal"
       ]
      }
     }
@@ -282,29 +360,23 @@
    "figures": [
     {
      "ref": {
-      "uuid": "Actor.hUFkHRkTr4h3UklQ"
+      "uuid": "Actor.77WOrVkg9zrbwmlq"
      },
-     "label": "Sabina Lauro"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.ffPUi0KBM1uAajT3"
-     },
-     "label": "Damián Ferro"
+     "label": "Espada voladora"
     }
    ],
    "handouts": [
     {
      "ref": {
-      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.FDRO4jYsZJQ5cCus"
+      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.Yt0CiYYrxnAt2tXU"
      },
-     "label": "4 · Las reglas de las puertas"
+     "label": "1 · Las puertas"
     },
     {
      "ref": {
-      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.FI8zooLFYMU0z32J"
+      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.fS5ymSui4Alj754m"
      },
-     "label": "5 · ¿Qué puerta abrías?"
+     "label": "2 · ¿Qué tenías a mano?"
     }
    ],
    "notes": "",
@@ -327,91 +399,6 @@
      [
       0.65,
       0.9
-     ]
-    ]
-   }
-  },
-  {
-   "ref": {
-    "flag": [
-     "mr-puertas-de-nadie",
-     "slug",
-     "e02"
-    ]
-   },
-   "order": 2,
-   "name": "El dormitorio",
-   "reading": {
-    "uuid": "JournalEntry.9U0UK3NZLqHI4k2D.JournalEntryPage.d7XYTHrStpSsjoAF"
-   },
-   "music": {
-    "flag": [
-     "mr-puertas-de-nadie",
-     "slug",
-     "casa-damian"
-    ]
-   },
-   "motifs": null,
-   "cues": [
-    {
-     "label": "Lluvia",
-     "icon": "cloud-rain",
-     "sound": {
-      "flag": [
-       "mr-puertas-de-nadie",
-       "slug",
-       "amb-lluvia"
-      ]
-     }
-    },
-    {
-     "label": "Puerta que chirría",
-     "icon": "door-open",
-     "sound": {
-      "flag": [
-       "mr-puertas-de-nadie",
-       "slug",
-       "sfx-puerta"
-      ]
-     }
-    }
-   ],
-   "ambient": null,
-   "figures": [
-    {
-     "ref": {
-      "uuid": "Actor.ffPUi0KBM1uAajT3"
-     },
-     "label": "Damián Ferro"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.hUFkHRkTr4h3UklQ"
-     },
-     "label": "Sabina Lauro"
-    }
-   ],
-   "handouts": [],
-   "notes": "",
-   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/03-dormitorio.webp",
-   "stage": {
-    "method": "manual",
-    "mode": "horizon",
-    "eye": 0.45,
-    "k": 1.2,
-    "fine": 1,
-    "anchors": [
-     [
-      0.6,
-      0.85
-     ],
-     [
-      0.75,
-      0.8
-     ],
-     [
-      0.45,
-      0.92
      ]
     ]
    }
@@ -476,21 +463,9 @@
    "figures": [
     {
      "ref": {
-      "uuid": "Actor.OmpS5t6fAnxWgtXM"
+      "uuid": "Actor.MT9IyhcoyI7vVeNB"
      },
-     "label": "Teo Lauro"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.ffPUi0KBM1uAajT3"
-     },
-     "label": "Damián Ferro"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.hUFkHRkTr4h3UklQ"
-     },
-     "label": "Sabina Lauro"
+     "label": "Capa oscura"
     }
    ],
    "handouts": [],
@@ -527,7 +502,7 @@
     ]
    },
    "order": 4,
-   "name": "La cocina de Sabina",
+   "name": "La cocina de Nives",
    "reading": {
     "uuid": "JournalEntry.dHwIbMiEOR9Smg1G.JournalEntryPage.aIPuFdegCmmw5n1x"
    },
@@ -552,17 +527,6 @@
      }
     },
     {
-     "label": "Piedra que muele",
-     "icon": "cube",
-     "sound": {
-      "flag": [
-       "mr-puertas-de-nadie",
-       "slug",
-       "sfx-piedra"
-      ]
-     }
-    },
-    {
      "label": "Puerta que chirría",
      "icon": "door-open",
      "sound": {
@@ -578,31 +542,12 @@
    "figures": [
     {
      "ref": {
-      "uuid": "Actor.hUFkHRkTr4h3UklQ"
+      "uuid": "Actor.9Bu8vP1DAVq7sX5Y"
      },
-     "label": "Sabina Lauro"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.OmpS5t6fAnxWgtXM"
-     },
-     "label": "Teo Lauro"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.ffPUi0KBM1uAajT3"
-     },
-     "label": "Damián Ferro"
+     "label": "Nives"
     }
    ],
-   "handouts": [
-    {
-     "ref": {
-      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.FDRO4jYsZJQ5cCus"
-     },
-     "label": "4 · Las reglas de las puertas"
-    }
-   ],
+   "handouts": [],
    "notes": "",
    "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/05-cocina.webp",
    "stage": {
@@ -636,38 +581,38 @@
     ]
    },
    "order": 5,
-   "name": "El cuarto de Amaro",
+   "name": "El taller de Ilario",
    "reading": {
-    "uuid": "JournalEntry.t32ftQusseMfl4Lx.JournalEntryPage.SezGYBt5Oo7kWAtK"
+    "uuid": "JournalEntry.9HofUymvpYmYHAor.JournalEntryPage.1PclAZsg2jC5H1FM"
    },
    "music": {
     "flag": [
      "mr-puertas-de-nadie",
      "slug",
-     "casa-damian"
+     "taller"
     ]
    },
    "motifs": null,
    "cues": [
     {
-     "label": "Reloj",
-     "icon": "clock",
+     "label": "Martillo en la cuña",
+     "icon": "hammer",
      "sound": {
       "flag": [
        "mr-puertas-de-nadie",
        "slug",
-       "amb-reloj"
+       "sfx-martillo"
       ]
      }
     },
     {
-     "label": "Lluvia",
-     "icon": "cloud-rain",
+     "label": "Puerta que chirría",
+     "icon": "door-open",
      "sound": {
       "flag": [
        "mr-puertas-de-nadie",
        "slug",
-       "amb-lluvia"
+       "sfx-puerta"
       ]
      }
     }
@@ -676,50 +621,39 @@
    "figures": [
     {
      "ref": {
-      "uuid": "Actor.lPATl1uEgFo8Qm7w"
+      "uuid": "Actor.OESzauetihLXbXJv"
      },
-     "label": "Amaro Lauro"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.OmpS5t6fAnxWgtXM"
-     },
-     "label": "Teo Lauro"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.ffPUi0KBM1uAajT3"
-     },
-     "label": "Damián Ferro"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.hUFkHRkTr4h3UklQ"
-     },
-     "label": "Sabina Lauro"
+     "label": "Ilario"
     }
    ],
-   "handouts": [],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.FDRO4jYsZJQ5cCus"
+     },
+     "label": "4 · Los respaldos"
+    }
+   ],
    "notes": "",
-   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/04-cuarto-amaro.webp",
+   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/04-taller.webp",
    "stage": {
     "method": "manual",
     "mode": "horizon",
-    "eye": 0.45,
+    "eye": 0.42,
     "k": 1.15,
     "fine": 1,
     "anchors": [
      [
-      0.55,
-      0.88
+      0.3,
+      0.92
      ],
      [
-      0.75,
-      0.85
+      0.7,
+      0.92
      ],
      [
-      0.85,
-      0.95
+      0.5,
+      0.97
      ]
     ]
    }
@@ -733,6 +667,313 @@
     ]
    },
    "order": 6,
+   "name": "La armería giratoria",
+   "reading": {
+    "uuid": "JournalEntry.kAQQ3V4kIhkDZDCM.JournalEntryPage.RHoshR28F3lDFnE3"
+   },
+   "music": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "salas"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Golpe de acero",
+     "icon": "shield-halved",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-golpe-metal"
+      ]
+     }
+    },
+    {
+     "label": "Portazo",
+     "icon": "door-closed",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-portazo"
+      ]
+     }
+    },
+    {
+     "label": "Piedra que muele",
+     "icon": "cube",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-piedra"
+      ]
+     }
+    },
+    {
+     "label": "Martillo en la cuña",
+     "icon": "hammer",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-martillo"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.Ake92749WYzY636G"
+     },
+     "label": "Armadura animada"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.77WOrVkg9zrbwmlq"
+     },
+     "label": "Espada voladora"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.Yt0CiYYrxnAt2tXU"
+     },
+     "label": "1 · Las puertas"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/12-armeria.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.42,
+    "k": 1.15,
+    "fine": 1,
+    "anchors": [
+     [
+      0.4,
+      0.82
+     ],
+     [
+      0.6,
+      0.82
+     ],
+     [
+      0.5,
+      0.92
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "e07"
+    ]
+   },
+   "order": 7,
+   "name": "La lavandería del cubo",
+   "reading": {
+    "uuid": "JournalEntry.7haRCkNwzAqiRU2d.JournalEntryPage.EdaAFnFbSLQPZCkf"
+   },
+   "music": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "salas"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Agua",
+     "icon": "droplet",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "amb-agua"
+      ]
+     }
+    },
+    {
+     "label": "Piedra que muele",
+     "icon": "cube",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-piedra"
+      ]
+     }
+    },
+    {
+     "label": "Portazo",
+     "icon": "door-closed",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-portazo"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.tbKhtF7ZaMeIyMqd"
+     },
+     "label": "Cubo gelatinoso"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.teKRmvlTCuzrjFL2"
+     },
+     "label": "Cieno gris"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.Yt0CiYYrxnAt2tXU"
+     },
+     "label": "1 · Las puertas"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/14-lavanderia.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.42,
+    "k": 1.15,
+    "fine": 1,
+    "anchors": [
+     [
+      0.4,
+      0.82
+     ],
+     [
+      0.6,
+      0.82
+     ],
+     [
+      0.5,
+      0.92
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "e08"
+    ]
+   },
+   "order": 8,
+   "name": "El acertijo de las seis caras",
+   "reading": {
+    "uuid": "JournalEntry.PAU7yTX4wlLOUh3a.JournalEntryPage.GP1vVqRlimJbO9KG"
+   },
+   "music": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "acertijo"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Campana",
+     "icon": "bell",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-campana"
+      ]
+     }
+    },
+    {
+     "label": "Piedra que muele",
+     "icon": "cube",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-piedra"
+      ]
+     }
+    },
+    {
+     "label": "Portazo",
+     "icon": "door-closed",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-portazo"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.FI8zooLFYMU0z32J"
+     },
+     "label": "5 · Las seis caras"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/13-acertijo.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.42,
+    "k": 1.15,
+    "fine": 1,
+    "anchors": [
+     [
+      0.4,
+      0.82
+     ],
+     [
+      0.6,
+      0.82
+     ],
+     [
+      0.5,
+      0.92
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "e09"
+    ]
+   },
+   "order": 9,
    "name": "Las salas del polvo",
    "reading": {
     "uuid": "JournalEntry.CV75JNU3jSgpdE4D.JournalEntryPage.tSCaDtmOCADHgjgU"
@@ -758,6 +999,17 @@
      }
     },
     {
+     "label": "Puerta que chirría",
+     "icon": "door-open",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-puerta"
+      ]
+     }
+    },
+    {
      "label": "Piedra que muele",
      "icon": "cube",
      "sound": {
@@ -767,40 +1019,24 @@
        "sfx-piedra"
       ]
      }
-    },
-    {
-     "label": "El perro",
-     "icon": "dog",
-     "sound": {
-      "flag": [
-       "mr-puertas-de-nadie",
-       "slug",
-       "sfx-perro"
-      ]
-     }
-    },
-    {
-     "label": "Martillo en la cuña",
-     "icon": "hammer",
-     "sound": {
-      "flag": [
-       "mr-puertas-de-nadie",
-       "slug",
-       "sfx-martillo"
-      ]
-     }
     }
    ],
    "ambient": null,
-   "figures": [],
-   "handouts": [
+   "figures": [
     {
      "ref": {
-      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.1d051qEdjjW2VCrN"
+      "uuid": "Actor.Iqec0vmMQ3cIeSv6"
      },
-     "label": "3 · La nota por debajo de la puerta"
+     "label": "Jalea ocre"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.teKRmvlTCuzrjFL2"
+     },
+     "label": "Cieno gris"
     }
    ],
+   "handouts": [],
    "notes": "",
    "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/06-salas-polvo.webp",
    "stage": {
@@ -830,107 +1066,11 @@
     "flag": [
      "mr-puertas-de-nadie",
      "slug",
-     "e07"
+     "e10"
     ]
    },
-   "order": 7,
-   "name": "La sala de las cuerdas",
-   "reading": {
-    "uuid": "JournalEntry.BsTDT4rpcnrBRYe8.JournalEntryPage.ucWXEtPBywlRVBst"
-   },
-   "music": {
-    "flag": [
-     "mr-puertas-de-nadie",
-     "slug",
-     "cuerdas"
-    ]
-   },
-   "motifs": null,
-   "cues": [
-    {
-     "label": "Lluvia",
-     "icon": "cloud-rain",
-     "sound": {
-      "flag": [
-       "mr-puertas-de-nadie",
-       "slug",
-       "amb-lluvia"
-      ]
-     }
-    },
-    {
-     "label": "Portazo",
-     "icon": "door-closed",
-     "sound": {
-      "flag": [
-       "mr-puertas-de-nadie",
-       "slug",
-       "sfx-portazo"
-      ]
-     }
-    },
-    {
-     "label": "Piedra que muele",
-     "icon": "cube",
-     "sound": {
-      "flag": [
-       "mr-puertas-de-nadie",
-       "slug",
-       "sfx-piedra"
-      ]
-     }
-    }
-   ],
-   "ambient": null,
-   "figures": [
-    {
-     "ref": {
-      "uuid": "Actor.808hJGc6kKHC8bZw"
-     },
-     "label": "Marta Rebelo"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.FnhYNdJHkSoqxnvg"
-     },
-     "label": "Los hijos de Marta"
-    }
-   ],
-   "handouts": [],
-   "notes": "",
-   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/07-sala-cuerdas.webp",
-   "stage": {
-    "method": "manual",
-    "mode": "horizon",
-    "eye": 0.42,
-    "k": 1.1,
-    "fine": 1,
-    "anchors": [
-     [
-      0.45,
-      0.8
-     ],
-     [
-      0.6,
-      0.85
-     ],
-     [
-      0.75,
-      0.9
-     ]
-    ]
-   }
-  },
-  {
-   "ref": {
-    "flag": [
-     "mr-puertas-de-nadie",
-     "slug",
-     "e08"
-    ]
-   },
-   "order": 8,
-   "name": "La imprenta de Nuno",
+   "order": 10,
+   "name": "La imprenta de las etiquetas",
    "reading": {
     "uuid": "JournalEntry.22V0wzMp5wNs7kwl.JournalEntryPage.7Y0BcjqhDoYdBWc3"
    },
@@ -938,7 +1078,7 @@
     "flag": [
      "mr-puertas-de-nadie",
      "slug",
-     "imprenta"
+     "polvo"
     ]
    },
    "motifs": null,
@@ -964,40 +1104,16 @@
        "sfx-piedra"
       ]
      }
-    },
-    {
-     "label": "El perro",
-     "icon": "dog",
-     "sound": {
-      "flag": [
-       "mr-puertas-de-nadie",
-       "slug",
-       "sfx-perro"
-      ]
-     }
     }
    ],
    "ambient": null,
-   "figures": [
-    {
-     "ref": {
-      "uuid": "Actor.rtn5GNdE4duXfeUp"
-     },
-     "label": "Nuno Abrantes"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.hUFkHRkTr4h3UklQ"
-     },
-     "label": "Sabina Lauro"
-    }
-   ],
+   "figures": [],
    "handouts": [
     {
      "ref": {
-      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.Yt0CiYYrxnAt2tXU"
+      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.1d051qEdjjW2VCrN"
      },
-     "label": "1 · La orden de traslado"
+     "label": "3 · El libro de la colección"
     }
    ],
    "notes": "",
@@ -1029,10 +1145,89 @@
     "flag": [
      "mr-puertas-de-nadie",
      "slug",
-     "e09"
+     "e11"
     ]
    },
-   "order": 9,
+   "order": 11,
+   "name": "El dormitorio de Lía",
+   "reading": {
+    "uuid": "JournalEntry.mxfpUuZZgPlOw4vP.JournalEntryPage.M1ZBrWQIV8Qwoqxs"
+   },
+   "music": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "dormitorio"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Reloj",
+     "icon": "clock",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "amb-reloj"
+      ]
+     }
+    },
+    {
+     "label": "Puerta que chirría",
+     "icon": "door-open",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-puerta"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.QnEz0c0fDnbiXWmV"
+     },
+     "label": "Lía"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/03-dormitorio-lia.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.45,
+    "k": 1.2,
+    "fine": 1,
+    "anchors": [
+     [
+      0.48,
+      0.85
+     ],
+     [
+      0.62,
+      0.88
+     ],
+     [
+      0.75,
+      0.92
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-puertas-de-nadie",
+     "slug",
+     "e12"
+    ]
+   },
+   "order": 12,
    "name": "El Gozne",
    "reading": {
     "uuid": "JournalEntry.HTFQspss9mIdo5JX.JournalEntryPage.ll48dUK7tHDZO5x3"
@@ -1047,17 +1242,6 @@
    "motifs": null,
    "cues": [
     {
-     "label": "Lluvia",
-     "icon": "cloud-rain",
-     "sound": {
-      "flag": [
-       "mr-puertas-de-nadie",
-       "slug",
-       "amb-lluvia"
-      ]
-     }
-    },
-    {
      "label": "Piedra que muele",
      "icon": "cube",
      "sound": {
@@ -1065,6 +1249,17 @@
        "mr-puertas-de-nadie",
        "slug",
        "sfx-piedra"
+      ]
+     }
+    },
+    {
+     "label": "Portazo",
+     "icon": "door-closed",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-portazo"
       ]
      }
     },
@@ -1080,24 +1275,24 @@
      }
     },
     {
-     "label": "El perro",
-     "icon": "dog",
+     "label": "Campana",
+     "icon": "bell",
      "sound": {
       "flag": [
        "mr-puertas-de-nadie",
        "slug",
-       "sfx-perro"
+       "sfx-campana"
       ]
      }
     },
     {
-     "label": "Portazo",
-     "icon": "door-closed",
+     "label": "Latido",
+     "icon": "heart-pulse",
      "sound": {
       "flag": [
        "mr-puertas-de-nadie",
        "slug",
-       "sfx-portazo"
+       "sfx-latido"
       ]
      }
     }
@@ -1106,59 +1301,23 @@
    "figures": [
     {
      "ref": {
-      "uuid": "Actor.rtn5GNdE4duXfeUp"
+      "uuid": "Actor.eunCwvzvIbgwZjO7"
      },
-     "label": "Nuno Abrantes"
+     "label": "Almoneda"
     },
     {
      "ref": {
-      "uuid": "Actor.hUFkHRkTr4h3UklQ"
+      "uuid": "Actor.Ake92749WYzY636G"
      },
-     "label": "Sabina Lauro"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.OmpS5t6fAnxWgtXM"
-     },
-     "label": "Teo Lauro"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.ffPUi0KBM1uAajT3"
-     },
-     "label": "Damián Ferro"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.808hJGc6kKHC8bZw"
-     },
-     "label": "Marta Rebelo"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.FnhYNdJHkSoqxnvg"
-     },
-     "label": "Los hijos de Marta"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.YZIpubutbmpeKD3q"
-     },
-     "label": "Guardia"
+     "label": "Armadura animada"
     }
    ],
    "handouts": [
     {
      "ref": {
-      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.Yt0CiYYrxnAt2tXU"
+      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.FDRO4jYsZJQ5cCus"
      },
-     "label": "1 · La orden de traslado"
-    },
-    {
-     "ref": {
-      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.fS5ymSui4Alj754m"
-     },
-     "label": "2 · La orden del sargento"
+     "label": "4 · Los respaldos"
     }
    ],
    "notes": "",
@@ -1190,121 +1349,19 @@
     "flag": [
      "mr-puertas-de-nadie",
      "slug",
-     "e10"
+     "e13"
     ]
    },
-   "order": 10,
-   "name": "El patio de la cerería",
+   "order": 13,
+   "name": "El comedor",
    "reading": {
-    "uuid": "JournalEntry.HTFQspss9mIdo5JX.JournalEntryPage.j6sHVYhCwwoji0SS"
+    "uuid": "JournalEntry.HTFQspss9mIdo5JX.JournalEntryPage.tDjXmu6lO25VyLL9"
    },
    "music": {
     "flag": [
      "mr-puertas-de-nadie",
      "slug",
-     "patio"
-    ]
-   },
-   "motifs": null,
-   "cues": [
-    {
-     "label": "Lluvia",
-     "icon": "cloud-rain",
-     "sound": {
-      "flag": [
-       "mr-puertas-de-nadie",
-       "slug",
-       "amb-lluvia"
-      ]
-     }
-    },
-    {
-     "label": "El perro",
-     "icon": "dog",
-     "sound": {
-      "flag": [
-       "mr-puertas-de-nadie",
-       "slug",
-       "sfx-perro"
-      ]
-     }
-    },
-    {
-     "label": "Golpe de acero",
-     "icon": "shield-halved",
-     "sound": {
-      "flag": [
-       "mr-puertas-de-nadie",
-       "slug",
-       "sfx-golpe-metal"
-      ]
-     }
-    }
-   ],
-   "ambient": null,
-   "figures": [
-    {
-     "ref": {
-      "uuid": "Actor.zXxTANQrqmQVehzO"
-     },
-     "label": "Inês Calvo"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.YZIpubutbmpeKD3q"
-     },
-     "label": "Guardia"
-    },
-    {
-     "ref": {
-      "uuid": "Actor.5r1Cx0hRu5gGsb0a"
-     },
-     "label": "Mastín de la Guardia"
-    }
-   ],
-   "handouts": [],
-   "notes": "",
-   "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/10-patio-cereria.webp",
-   "stage": {
-    "method": "manual",
-    "mode": "horizon",
-    "eye": 0.45,
-    "k": 1.2,
-    "fine": 1,
-    "anchors": [
-     [
-      0.5,
-      0.75
-     ],
-     [
-      0.4,
-      0.85
-     ],
-     [
-      0.6,
-      0.85
-     ]
-    ]
-   }
-  },
-  {
-   "ref": {
-    "flag": [
-     "mr-puertas-de-nadie",
-     "slug",
-     "e11"
-    ]
-   },
-   "order": 11,
-   "name": "La mesa de cuatro sillas",
-   "reading": {
-    "uuid": "JournalEntry.HgTxV9QX81J33ZDm.JournalEntryPage.bGDnG71rjqkXL6xS"
-   },
-   "music": {
-    "flag": [
-     "mr-puertas-de-nadie",
-     "slug",
-     "epilogo"
+     "dormitorio"
     ]
    },
    "motifs": null,
@@ -1321,17 +1378,6 @@
      }
     },
     {
-     "label": "Puerta que chirría",
-     "icon": "door-open",
-     "sound": {
-      "flag": [
-       "mr-puertas-de-nadie",
-       "slug",
-       "sfx-puerta"
-      ]
-     }
-    },
-    {
      "label": "Campana",
      "icon": "bell",
      "sound": {
@@ -1341,18 +1387,36 @@
        "sfx-campana"
       ]
      }
+    },
+    {
+     "label": "Latido",
+     "icon": "heart-pulse",
+     "sound": {
+      "flag": [
+       "mr-puertas-de-nadie",
+       "slug",
+       "sfx-latido"
+      ]
+     }
     }
    ],
    "ambient": null,
    "figures": [
     {
      "ref": {
-      "uuid": "Actor.o6L5qTHcMhkUFJJS"
+      "uuid": "Actor.eunCwvzvIbgwZjO7"
      },
-     "label": "Lino Mota"
+     "label": "Almoneda"
     }
    ],
-   "handouts": [],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.Q1maE1lU3xng9Nex.JournalEntryPage.FDRO4jYsZJQ5cCus"
+     },
+     "label": "4 · Los respaldos"
+    }
+   ],
    "notes": "",
    "thumb": "modules/mr-puertas-de-nadie/assets/escenas/thumbs/11-sala-mesa.webp",
    "stage": {

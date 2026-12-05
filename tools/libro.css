@@ -35,10 +35,10 @@ h1, h2, h3, h4 { font-family: Fell, serif; font-weight: normal; color: var(--pi)
 
 /* ---------- créditos e índice ---------- */
 .pag { break-before: page; }
-.creditos .gancho { font-family: Fell; font-size: 15pt; line-height: 1.35; text-align: left; color: var(--pi); border-left: 1.2mm solid var(--ve); padding: 1mm 0 1mm 6mm; margin: 6mm 0 9mm; }
+.creditos .gancho { font-family: Fell; font-size: 14pt; line-height: 1.3; text-align: left; color: var(--pi); border-left: 1.2mm solid var(--ve); padding: 1mm 0 1mm 6mm; margin: 4mm 0 6mm; }
 .creditos h2 { font-size: 22pt; margin: 0 0 3mm; }
 .indice { list-style: none; padding: 0; margin: 0 0 10mm; }
-.indice li { display: flex; align-items: baseline; gap: 3mm; padding: 1.6mm 0; border-bottom: .2mm dotted var(--li); font-size: 12pt; }
+.indice li { display: flex; align-items: baseline; gap: 3mm; padding: 1mm 0; border-bottom: .2mm dotted var(--li); font-size: 12pt; }
 .indice span { font-family: Fell; color: var(--ve2); width: 8mm; }
 .indice b { font-family: Fell; font-weight: normal; flex: 1; }
 .indice i { font-family: Fell; font-style: normal; }

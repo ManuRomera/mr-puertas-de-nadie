@@ -8,19 +8,21 @@ B = Path("/Volumes/Datos_Dock/Trigkey NAS/Compartido/Biblioteca_Sonora_MR")
 FS = Path("/Volumes/Datos_Dock/FoundryVTT/Trabajo PUERTAS/audio-fuentes/freesound")
 MUSICA = {  # clave -> ruta en la biblioteca
     "seis-puertas": "Musica/terror-gotico/misterio/penumbra.ogg", "hueco": "Musica/terror-gotico/tension/katabasis-ii.ogg",
-    "casa-damian": "Musica/terror-gotico/anoranza/home-was-you.ogg", "cocina": "Musica/terror-gotico/calma/winter-waltz.ogg",
-    "polvo": "Musica/terror-gotico/investigacion/unraveling.ogg", "cuerdas": "Musica/medieval/calma/teller-of-the-tales.ogg",
-    "imprenta": "Musica/medieval/investigacion/midnight-tale.ogg", "gozne": "Musica/terror-gotico/miedo/katabasis-i.ogg",
-    "patio": "Musica/terror-gotico/tension/this-house.ogg", "epilogo": "Musica/medieval/calma/angevin.ogg",
+    "dormitorio": "Musica/terror-gotico/anoranza/home-was-you.ogg", "cocina": "Musica/terror-gotico/calma/winter-waltz.ogg",
+    "polvo": "Musica/terror-gotico/investigacion/unraveling.ogg", "taller": "Musica/medieval/calma/teller-of-the-tales.ogg",
+    "acertijo": "Musica/medieval/investigacion/midnight-tale.ogg", "gozne": "Musica/terror-gotico/miedo/katabasis-i.ogg",
+    "salas": "Musica/terror-gotico/tension/this-house.ogg", "posada": "Musica/medieval/calma/angevin.ogg",
     "motivo-tension": "Musica/medieval/tension/final-count.ogg", "motivo-combate": "Musica/medieval/accion/volatile-reaction.ogg",
     "motivo-melancolia": "Musica/medieval/anoranza/sad-trio.ogg"}
 AMBIENTES = {"lluvia": "Ambientes/lluvia-suave.ogg", "corriente": "Ambientes/cripta-corriente-helada.ogg", "viento": "Ambientes/viento-nocturno.ogg",
-             "horno": "Ambientes/hoguera-chimenea.ogg", "reloj": "Ambientes/reloj-tictac.ogg"}
+             "horno": "Ambientes/hoguera-chimenea.ogg", "reloj": "Ambientes/reloj-tictac.ogg",
+             "agua": "Efectos/rpg-medieval/sfx100v2-loop-water-01.ogg"}
 EFECTOS = {"puerta": "Efectos/puertas-pasos/puerta-chirrido.ogg", "campana": "Efectos/puertas-pasos/campana.ogg",
            "golpe-metal": "Efectos/combate/espada-metal.ogg", "latido": "Efectos/terror-tension/latido-corazon.ogg"}
 
 cat = {p["ruta"]: p for p in json.load(open(B / "catalogo.json"))["pistas"]}
 cred = {"musica": [], "biblioteca": [], "freesound": []}
+for f in (R / "assets/audio").rglob("*.ogg"): f.unlink()  # limpia claves viejas
 for carpeta, tabla in (("musica", MUSICA), ("ambientes", AMBIENTES), ("efectos", EFECTOS)):
     d = R / "assets/audio" / carpeta; d.mkdir(parents=True, exist_ok=True)
     for k, ruta in tabla.items():
