@@ -41,7 +41,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: v${{ steps.version.outputs.version }}
         run: |
-          FILES="dist/mr-puertas-de-nadie.zip module.json"
+          FILES="dist/mr-puertas-de-nadie.zip module.json docs/pdf/*.pdf"
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" $FILES --clobber
             gh release edit "$TAG" --notes-file notes.md

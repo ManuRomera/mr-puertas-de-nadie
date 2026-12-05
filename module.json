@@ -1,7 +1,7 @@
 {
   "id": "mr-puertas-de-nadie",
   "title": "MR- Las puertas de nadie",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "<p><strong>ES ·</strong> Aventura de una sesión (unas dos horas) para D&D 5.ª, reglas de 2014 y de 2024, cuatro personajes de nivel 1 a 3. Cuatro desconocidos caen en un laberinto de habitaciones escondidas la noche en que la Guardia fuerza la entrada. Diarios con tiradas enlazadas, doce escenas, retratos y figuras, cinco ayudas, banda sonora y MR- Dirección.</p><p><strong>EN ·</strong> One-session adventure (about two hours) for D&D 5e, 2014 and 2024 rules, four characters of levels 1 to 3. Four strangers fall into a maze of hidden rooms on the night the Watch forces its way in. Journals with linked rolls, twelve scenes, portraits and figures, five handouts, a soundtrack and MR- Dirección.</p>",
   "authors": [
     {
@@ -69,7 +69,7 @@
   ],
   "url": "https://github.com/ManuRomera/mr-puertas-de-nadie",
   "manifest": "https://github.com/ManuRomera/mr-puertas-de-nadie/releases/latest/download/module.json",
-  "download": "https://github.com/ManuRomera/mr-puertas-de-nadie/releases/download/v1.0.0/mr-puertas-de-nadie.zip",
+  "download": "https://github.com/ManuRomera/mr-puertas-de-nadie/releases/download/v1.0.1/mr-puertas-de-nadie.zip",
   "readme": "https://github.com/ManuRomera/mr-puertas-de-nadie#readme",
   "changelog": "https://github.com/ManuRomera/mr-puertas-de-nadie/blob/main/CHANGELOG.md",
   "license": "https://github.com/ManuRomera/mr-puertas-de-nadie/blob/main/NOTICE.md",

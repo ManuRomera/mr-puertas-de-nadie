@@ -1,0 +1,94 @@
+/* Las puertas de nadie · libro A4. Pizarra mojada, papel de cuaderno y luz de vela (la misma paleta que la piel del módulo). */
+@font-face { font-family: Fell; src: url("ASSETS/fonts/IMFellEnglish-Regular.ttf"); }
+@font-face { font-family: Crimson; src: url("FUENTES/CrimsonText-Regular.ttf"); }
+@font-face { font-family: Crimson; font-weight: 700; src: url("FUENTES/CrimsonText-Bold.ttf"); }
+@font-face { font-family: Crimson; font-style: italic; src: url("FUENTES/CrimsonText-Italic.ttf"); }
+@font-face { font-family: Crimson; font-style: italic; font-weight: 700; src: url("FUENTES/CrimsonText-BoldItalic.ttf"); }
+:root { --pa: #efe7d6; --pa2: #e2d6bd; --ti: #22262b; --ve: #b9802c; --ve2: #8a5e1c; --pi: #2b3540; --li: rgba(43, 53, 64, .28); }
+
+@page { size: A4; margin: 16mm 15mm 18mm 15mm;
+  @bottom-center { content: counter(page); font-family: Fell; font-size: 11pt; color: var(--pi); } }
+@page sangre { margin: 0; @bottom-center { content: none; } }
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+html, body { margin: 0; background: var(--pa); color: var(--ti); }
+body { font-family: Crimson, serif; font-size: 10.1pt; line-height: 1.33; hyphens: manual; }
+p { margin: 0 0 .4em; text-align: justify; orphans: 2; widows: 2; }
+strong, b { font-weight: 700; }
+h1, h2, h3, h4 { font-family: Fell, serif; font-weight: normal; color: var(--pi); break-after: avoid; }
+.kick { font-family: Fell; letter-spacing: .12em; text-transform: uppercase; color: var(--ve2); font-size: 10pt; margin: 0; text-align: left; }
+.cd { font-weight: 700; color: var(--ve2); }
+
+/* ---------- portada y contraportada a sangre ---------- */
+.portada, .contra { page: sangre; break-before: page; break-after: page; height: 297mm; width: 210mm; position: relative; overflow: hidden; background: var(--pi); }
+.portada > img, .contra > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.portada::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgba(17, 22, 27, .8), transparent 34%, transparent 62%, rgba(17, 22, 27, .92)); }
+.portada .titulo { position: absolute; z-index: 1; top: 18mm; left: 12mm; right: 12mm; text-align: center; color: var(--pa); }
+.portada h1 { font-size: 58pt; line-height: 1; margin: 0; color: var(--pa); letter-spacing: .02em; text-shadow: 0 1mm 4mm rgba(0, 0, 0, .7); }
+.portada .titulo p { font-family: Fell; font-size: 17pt; margin: 5mm 0 0; text-align: center; color: #e8c27e; }
+.portada .pie { position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; padding: 8mm 12mm; display: flex; align-items: center; justify-content: space-between; gap: 8mm;
+  color: var(--pa); font-size: 12.5pt; }
+.portada .pie img { height: 18mm; }
+.contra > div { position: absolute; left: 14mm; right: 14mm; bottom: 16mm; background: rgba(17, 22, 27, .9); color: var(--pa); padding: 8mm 10mm; border-top: 1.2mm solid var(--ve); }
+.contra h2 { font-size: 26pt; color: #e8c27e; margin: 0 0 3mm; }
+.contra p { font-size: 12pt; }
+.contra .logo { height: 15mm; display: block; margin: 4mm 0 0 auto; }
+
+/* ---------- créditos e índice ---------- */
+.pag { break-before: page; }
+.creditos .gancho { font-family: Fell; font-size: 15pt; line-height: 1.35; text-align: left; color: var(--pi); border-left: 1.2mm solid var(--ve); padding: 1mm 0 1mm 6mm; margin: 6mm 0 9mm; }
+.creditos h2 { font-size: 22pt; margin: 0 0 3mm; }
+.indice { list-style: none; padding: 0; margin: 0 0 10mm; }
+.indice li { display: flex; align-items: baseline; gap: 3mm; padding: 1.6mm 0; border-bottom: .2mm dotted var(--li); font-size: 12pt; }
+.indice span { font-family: Fell; color: var(--ve2); width: 8mm; }
+.indice b { font-family: Fell; font-weight: normal; flex: 1; }
+.indice i { font-family: Fell; font-style: normal; }
+.cred p { font-size: 9pt; text-align: left; color: #3d434a; }
+
+/* ---------- capítulos ---------- */
+.cap.nueva { break-before: page; }
+.cabecera { display: block; width: 100%; height: 50mm; object-fit: cover; border-bottom: 1mm solid var(--ve); margin-bottom: 4mm; }
+.cap header { margin-bottom: 4mm; border-bottom: .3mm solid var(--li); padding-bottom: 2mm; }
+.cap header h1 { font-size: 30pt; margin: 0; line-height: 1.05; }
+.cols { columns: 2; column-gap: 7mm; column-fill: balance; }
+.cols h2 { font-size: 16pt; margin: 3mm 0 1.5mm; border-bottom: .3mm solid var(--ve); padding-bottom: .5mm; }
+.cols > h2:first-child { margin-top: 0; }
+.cols h3 { font-size: 12.5pt; margin: 3mm 0 1mm; color: var(--ve2); }
+ul, ol { margin: 0 0 .6em; padding-left: 5mm; }
+li { margin-bottom: .25em; text-align: left; }
+
+/* texto para leer en voz alta */
+.narrative { background: var(--pi); color: var(--pa); padding: 3mm 4mm; margin: 1mm 0 3mm; border-left: 1.2mm solid var(--ve); break-inside: avoid; }
+.narrative p { font-style: italic; margin: 0 0 .35em; text-align: left; }
+.narrative p:last-child { margin: 0; }
+/* notas del director */
+.notable { background: var(--pa2); border: .3mm solid var(--li); border-top: .9mm solid var(--pi); padding: 2.5mm 3.5mm; margin: 1mm 0 3mm; break-inside: avoid; }
+.notable h4 { font-size: 11.5pt; margin: 0 0 1mm; color: var(--pi); }
+.notable p { margin: 0 0 .35em; text-align: left; }
+.notable .narrative { margin: 1.5mm 0; }
+
+table { width: 100%; border-collapse: collapse; margin: 1mm 0 3mm; font-size: 9pt; break-inside: avoid; }
+th { font-family: Fell; font-weight: normal; text-align: left; background: var(--pi); color: var(--pa); padding: 1mm 1.5mm; }
+td { padding: 1mm 1.5mm; border-bottom: .2mm solid var(--li); vertical-align: top; text-align: left; }
+tbody tr:nth-child(even) td { background: rgba(43, 53, 64, .05); }
+
+figure.ancha { margin: 3mm 0; break-inside: avoid; }
+figure.ancha img { width: 100%; height: 70mm; object-fit: cover; display: block; border-bottom: 1mm solid var(--ve); }
+figcaption { font-family: Fell; font-size: 9.5pt; color: var(--ve2); margin-top: 1mm; }
+
+/* quién es quién */
+.persona { break-inside: avoid; margin-bottom: 2.5mm; }
+.persona .retrato { float: left; width: 20mm; height: 20mm; border-radius: 50%; border: .8mm solid var(--ve); margin: 0 3mm 1mm 0; object-fit: cover; }
+.persona h2 { margin-top: 0; }
+.persona::after { content: ""; display: block; clear: both; }
+
+/* apéndices */
+.apendice .nota { font-style: italic; }
+.perfiles td { font-size: 9pt; }
+.perfiles .quien { font-family: Fell; font-size: 11pt; width: 30%; }
+.perfiles .st { color: var(--ve2); font-weight: 700; }
+.perfiles .hab { font-size: 8pt; color: #4a5058; }
+.ayuda { text-align: center; }
+.ayuda h1 { font-size: 22pt; margin: 1mm 0 4mm; }
+.ayuda img { height: 232mm; max-width: 100%; object-fit: contain; box-shadow: 0 1mm 4mm rgba(0, 0, 0, .25); }
+/* ajustes de paginación: cabecera más baja donde dos líneas pasaban solas a la página siguiente */
+#seis .cabecera { height: 36mm; }

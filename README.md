@@ -13,6 +13,12 @@
   <img alt="ES · EN" src="https://img.shields.io/badge/idioma%20%C2%B7%20language-ES%20%C2%B7%20EN-C8102E?style=for-the-badge">
 </p>
 
+<p align="center">
+  <a href="https://github.com/ManuRomera/mr-puertas-de-nadie/releases/latest"><b>⬇️ Descargar · Download</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/ManuRomera/mr-puertas-de-nadie/releases/latest/download/Las-puertas-de-nadie.pdf"><b>📖 Libro en PDF (ES)</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/ManuRomera/mr-puertas-de-nadie/releases/latest/download/Nobodys-Doors.pdf"><b>📖 PDF book (EN)</b></a>
+</p>
+
 <p align="center"><a href="#español">Español</a> · <a href="#english">English</a></p>
 
 ---
@@ -35,6 +41,7 @@ Aventura original de **una sesión (unas dos horas)** para **Dungeons & Dragons 
 - **Cinco ayudas** como imagen: la orden de traslado, la orden del sargento, la nota, las reglas de las puertas y «¿Qué puerta abrías?».
 - **Banda sonora** (Scott Buckley y Kevin MacLeod), ambientes y efectos en listas de reproducción.
 - **MR- Dirección**: cada escena con su música, efectos, figuras, ayudas y lectura; motivos con fundido cruzado; relojes *La Devolución* y *El giro*; hitos.
+- **El libro en PDF** ([descargar](https://github.com/ManuRomera/mr-puertas-de-nadie/releases/latest/download/Las-puertas-de-nadie.pdf)), 24 páginas A4 listas para imprimir: la aventura por capítulos con sus ilustraciones, los perfiles del SRD de 2014 y 2024 y las ayudas a página completa. Sirve para dirigir sin Foundry.
 - **Piel de fichas y tiradas de dnd5e** (pizarra mojada y luz de vela) con modo claro y oscuro, y **portada del mundo**.
 
 <p align="center"><img src="docs/img/escenas.webp" alt="Las doce escenas" width="100%"></p>
@@ -75,6 +82,7 @@ An original **one-session adventure (about two hours)** for **Dungeons & Dragons
 - **Five handouts** as images: the transfer order, the sergeant's orders, the note, the rules of the doors and "Which door were you opening?".
 - **Soundtrack** (Scott Buckley and Kevin MacLeod), ambiences and effects in playlists.
 - **MR- Dirección**: every scene with its music, effects, figures, handouts and reading; crossfading motifs; *The Return* and *The Turn* clocks; milestones.
+- **The PDF book** ([download](https://github.com/ManuRomera/mr-puertas-de-nadie/releases/latest/download/Nobodys-Doors.pdf)), 24 print-ready A4 pages: the adventure chapter by chapter with its illustrations, the 2014 and 2024 SRD profiles and the handouts at full page. You can run it without Foundry.
 - **dnd5e sheet and roll skin** (wet slate and candlelight) in light and dark modes, plus a **world cover**.
 
 ### Installation
