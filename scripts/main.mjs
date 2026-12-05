@@ -1,6 +1,7 @@
 // MR- Las puertas de nadie: importa la aventura en el idioma y las reglas del mundo, registra el paquete de MR- Dirección,
 // piel de las fichas y tiradas de dnd5e y portada del mundo.
-import { registrarPrimerPlano, elevacionPies } from "./primer-plano.mjs";
+import { registrarPrimerPlano } from "./primer-plano.mjs";
+import { actualizarAyudasAnteriores, actualizarEscenas, edicionMundo, leerContenido } from "./escenas.mjs";
 
 const ID = "mr-puertas-de-nadie";
 const PACK = `${ID}.aventura`;
@@ -54,25 +55,6 @@ async function importar({ preguntar = true } = {}) {
   game.journal.find((j) => j.flags?.[ID]?.clave === "guia")?.sheet.render(true);
 }
 
-/** Primeros planos: una baldosa por objeto delantero a la altura de su base; las fichas toman la de sus pies (primer-plano.mjs).
- *  Pone al día los mundos importados antes de que existieran. */
-async function primerosPlanos() {
-  let mapa;
-  try { mapa = await (await fetch(`modules/${ID}/content/primer-plano-escenas.json`)).json(); } catch { return; }
-  for (const scene of game.scenes) {
-    const slug = scene.flags?.[ID]?.slug, objetos = mapa[slug];
-    if (!objetos?.length || scene.tiles.some((x) => typeof x.flags?.[ID]?.primerPlano === "number")) continue;
-    const W = scene.width, H = scene.height;
-    await scene.createEmbeddedDocuments("Tile", objetos.map((o) => ({
-      texture: { src: o.src, alphaThreshold: 0.75 }, x: Math.round(o.x * W), y: Math.round(o.y * H), width: Math.round(o.w * W),
-      height: Math.round(o.h * H), elevation: Math.round(o.base * 10000) / 100, locked: true, occlusion: { mode: 0, alpha: 0 },
-      restrictions: { light: false, weather: false }, flags: { [ID]: { primerPlano: o.base } }
-    })));
-    const fichas = scene.tokens.map((x) => ({ _id: x.id, elevation: elevacionPies(scene, x._source.x, x._source.y, x._source.height) }));
-    if (fichas.length) await scene.updateEmbeddedDocuments("Token", fichas, { mrPrimerPlano: true, animate: false });
-  }
-}
-
 /** Portada del mundo: si no tiene fondo ni descripción, pone los del módulo. Nunca pisa lo que haya. */
 async function ponerPortada() {
   const cambios = {};
@@ -87,14 +69,18 @@ async function ponerPortada() {
   } catch (e) { console.warn(`${ID} | portada del mundo:`, e); }
 }
 
-// MR- Dirección: el paquete del idioma del mundo (los ids son los mismos en las cuatro versiones de la aventura).
-let registrado = false;
+// Los slugs se reutilizaron en 2.0.0: cada mundo necesita el paquete de su aventura.
+let registroDireccion;
 async function registrarDireccion(api) {
-  if (registrado || !api?.registerPack) return;
-  try {
-    api.registerPack(await (await fetch(`modules/${ID}/content/direccion-${lang()}.json`)).json());
-    registrado = true;
-  } catch (e) { console.error(`${ID} | no se pudo registrar el paquete de MR- Dirección`, e); }
+  if (!api?.registerPack) return;
+  registroDireccion ??= (async () => {
+    const carpeta = (await edicionMundo()) === "anterior" ? "anterior/" : "";
+    api.registerPack(await leerContenido(`${carpeta}direccion-${lang()}.json`));
+  })().catch((error) => {
+    registroDireccion = undefined;
+    console.error(`${ID} | no se pudo registrar el paquete de MR- Dirección`, error);
+  });
+  return registroDireccion;
 }
 Hooks.on("mrDireccion.ready", registrarDireccion);
 
@@ -104,6 +90,10 @@ Hooks.once("ready", async () => {
   if (dir?.active && dir.api) await registrarDireccion(dir.api);
   game.modules.get(ID).api = { importar: () => importar({ preguntar: !mundoVacio() }) };
   if (!game.user.isGM) return;
-  if (importada()) { await primerosPlanos(); return ponerPortada(); }
+  if (importada()) {
+    await actualizarEscenas().catch((error) => console.error(`${ID} | actualización de escenas`, error));
+    await actualizarAyudasAnteriores().catch((error) => console.error(`${ID} | actualización de ayudas`, error));
+    return ponerPortada();
+  }
   await importar({ preguntar: !mundoVacio() });
 });

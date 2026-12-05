@@ -1,0 +1,44 @@
+{
+ "anterior": {
+  "e00": "modules/mr-puertas-de-nadie/assets/escenas/00-portada.webp",
+  "e01": "modules/mr-puertas-de-nadie/assets/escenas/01-seis-puertas.webp",
+  "e02": "modules/mr-puertas-de-nadie/assets/escenas/03-dormitorio.webp",
+  "e03": "modules/mr-puertas-de-nadie/assets/escenas/02-el-hueco.webp",
+  "e04": "modules/mr-puertas-de-nadie/assets/escenas/05-cocina.webp",
+  "e05": "modules/mr-puertas-de-nadie/assets/escenas/04-cuarto-amaro.webp",
+  "e06": "modules/mr-puertas-de-nadie/assets/escenas/06-salas-polvo.webp",
+  "e07": "modules/mr-puertas-de-nadie/assets/escenas/07-sala-cuerdas.webp",
+  "e08": "modules/mr-puertas-de-nadie/assets/escenas/08-imprenta.webp",
+  "e09": "modules/mr-puertas-de-nadie/assets/escenas/09-gozne.webp",
+  "e10": "modules/mr-puertas-de-nadie/assets/escenas/10-patio-cereria.webp",
+  "e11": "modules/mr-puertas-de-nadie/assets/escenas/11-sala-mesa.webp"
+ },
+ "actual": {
+  "e00": "modules/mr-puertas-de-nadie/assets/escenas/00-portada-coleccionista.webp",
+  "e01": "modules/mr-puertas-de-nadie/assets/escenas/15-posada.webp",
+  "e02": "modules/mr-puertas-de-nadie/assets/escenas/01-seis-puertas.webp",
+  "e03": "modules/mr-puertas-de-nadie/assets/escenas/02-el-hueco.webp",
+  "e04": "modules/mr-puertas-de-nadie/assets/escenas/05-cocina.webp",
+  "e05": "modules/mr-puertas-de-nadie/assets/escenas/04-taller.webp",
+  "e06": "modules/mr-puertas-de-nadie/assets/escenas/12-armeria.webp",
+  "e07": "modules/mr-puertas-de-nadie/assets/escenas/14-lavanderia.webp",
+  "e08": "modules/mr-puertas-de-nadie/assets/escenas/13-acertijo.webp",
+  "e09": "modules/mr-puertas-de-nadie/assets/escenas/06-salas-polvo.webp",
+  "e10": "modules/mr-puertas-de-nadie/assets/escenas/08-imprenta.webp",
+  "e11": "modules/mr-puertas-de-nadie/assets/escenas/03-dormitorio-lia.webp",
+  "e12": "modules/mr-puertas-de-nadie/assets/escenas/09-gozne.webp",
+  "e13": "modules/mr-puertas-de-nadie/assets/escenas/11-sala-mesa.webp"
+ },
+ "ayudasAnteriores": {
+  "modules/mr-puertas-de-nadie/assets/ayudas/ayuda-1-es.webp": "modules/mr-puertas-de-nadie/assets/ayudas/anterior/ayuda-1-es.webp",
+  "modules/mr-puertas-de-nadie/assets/ayudas/ayuda-2-es.webp": "modules/mr-puertas-de-nadie/assets/ayudas/anterior/ayuda-2-es.webp",
+  "modules/mr-puertas-de-nadie/assets/ayudas/ayuda-3-es.webp": "modules/mr-puertas-de-nadie/assets/ayudas/anterior/ayuda-3-es.webp",
+  "modules/mr-puertas-de-nadie/assets/ayudas/ayuda-4-es.webp": "modules/mr-puertas-de-nadie/assets/ayudas/anterior/ayuda-4-es.webp",
+  "modules/mr-puertas-de-nadie/assets/ayudas/ayuda-5-es.webp": "modules/mr-puertas-de-nadie/assets/ayudas/anterior/ayuda-5-es.webp",
+  "modules/mr-puertas-de-nadie/assets/ayudas/ayuda-1-en.webp": "modules/mr-puertas-de-nadie/assets/ayudas/anterior/ayuda-1-en.webp",
+  "modules/mr-puertas-de-nadie/assets/ayudas/ayuda-2-en.webp": "modules/mr-puertas-de-nadie/assets/ayudas/anterior/ayuda-2-en.webp",
+  "modules/mr-puertas-de-nadie/assets/ayudas/ayuda-3-en.webp": "modules/mr-puertas-de-nadie/assets/ayudas/anterior/ayuda-3-en.webp",
+  "modules/mr-puertas-de-nadie/assets/ayudas/ayuda-4-en.webp": "modules/mr-puertas-de-nadie/assets/ayudas/anterior/ayuda-4-en.webp",
+  "modules/mr-puertas-de-nadie/assets/ayudas/ayuda-5-en.webp": "modules/mr-puertas-de-nadie/assets/ayudas/anterior/ayuda-5-en.webp"
+ }
+}

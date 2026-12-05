@@ -1,5 +1,11 @@
 # Cambios · Changelog
 
+## 2.0.1
+
+**ES ·** Se recuperan los fondos, miniaturas, ayudas y otros archivos de la edición 1.x que dejaron de estar disponibles al actualizar. Foundry distingue las escenas de las dos aventuras para aplicar los primeros planos y el paquete de MR- Dirección que corresponde. La compilación comprueba las rutas de imágenes y otros recursos antes de crear el ZIP.
+
+**EN ·** Restores backgrounds, thumbnails, handouts and other files missing after upgrading from the 1.x edition. Foundry matches foreground tiles and the MR- Dirección pack to the correct adventure. The build checks media paths before creating the ZIP.
+
 ## 2.0.0
 
 **ES ·** Aventura nueva sobre el mismo título. *Las puertas de nadie* pasa a ser una **mazmorra en tres dimensiones de 3-4 horas para nivel 3** (con tabla para 1 y 2): cuatro viajeros despiertan en la colección de Almoneda, una saga verde que roba habitaciones, y tienen que salir de unos cubos de piedra que giran al cerrarse sus seis puertas. Diarios nuevos en español e inglés, reglas de giros, caídas, cuñas y conjuros, catorce escenas (ocho nuevas), diez personajes y monstruos del SRD con retrato y figura, **acciones de guarida** de Almoneda, cinco ayudas nuevas, reloj *La mesa puesta* e hitos nuevos en MR- Dirección, música reorganizada y libro PDF de 27 páginas. La historia del 1.0.1 (Sabina, Nuno y la Guardia) se va a otro módulo, para Mothership.
