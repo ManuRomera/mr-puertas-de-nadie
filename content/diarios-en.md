@@ -123,6 +123,8 @@ For four characters. At 3rd level the main route adds up to about 4,350 adjusted
 | An optional room | 20 | dust, print shop or bedroom |
 | The Hinge | 40 | the battle and the dining room |
 
+**Core route · 180 minutes.** Use the table without the optional room (20 + 25 + 20 + 20 + 30 + 25 + 40). Choose the armoury or the laundry, not both. Allow 20 minutes for an optional room only if it fits, and leave up to 40 minutes for transitions and longer fights (240 minutes as a planning ceiling). Protect the last 40 for the Hinge and dining room. If the table is running short, take the shortest open route from the workshop to the riddle; narrate the crossing without inventing a turn that undoes their progress. Running time doesn't advance the in-world clock.
+
 ### The clock: The table is laid
 
 Four steps. It advances one for every **rest outside the kitchen**, every **failure at the riddle** and every **hour in the kitchen** after the first rest. On the third riddle failure it jumps to 4.
@@ -353,6 +355,8 @@ On initiative 20 (losing ties), Almoneda uses one. Never the same one two rounds
 1. **90° turn.** The floor becomes a wall. Anyone not holding on to a ring, a frame, a wedge or another creature falls 10 feet: [[/save dex 13]] or [[/damage 1d6 bludgeoning]] and prone. **The first time, it reveals the dining room** (@Pag[comedor]{the next page}).
 2. **Slam.** A door of her choice slams shut. Anyone in the doorway: [[/save str 13]] or [[/damage 2d6 bludgeoning]] and pushed 10 feet.
 3. **Loose gravity.** Until the next initiative 20, the middle of the room has no floor: you can only move by pushing off walls, rings and frames, at half speed. (Not at 1st level.)
+
+**Let them see it before they decide.** On entry, point out wedge marks on both great doors and the rings they can grip. If they secure one door, the frame gives on the other side: show them why both have to be fixed. No roll is needed to understand that. If they arrive via Lía or the bell without wedges, they can improvise them from firm wood or use the door bar; cutting or positioning them under pressure costs actions. Honour any preparation they did make.
 
 **How to beat her without killing her.** If someone nails **both great doors** at once (a wedge each, in the same round, or *Arcane Lock* on one and a wedge on the other), the Hinge can't turn: Almoneda loses her lair actions, turns invisible and flees through the outer door.
 

@@ -1,5 +1,11 @@
 # Cambios · Changelog
 
+## 2.0.2
+
+**ES ·** Ruta base de 180 minutos y margen para el Gozne y el comedor. El Gozne da pistas para fijar ambas puertas grandes y permite improvisar cuñas sin regalar la salida no letal. Diarios y libros sincronizados.
+
+**EN ·** A 180-minute core route with time protected for the Hinge and dining room. At the Hinge, clues show how to secure both great doors; improvised wedges cost actions and do not grant an automatic non-lethal escape. Foundry journals and books are synced.
+
 ## 2.0.1
 
 **ES ·** Se recuperan los fondos, miniaturas, ayudas y otros archivos de la edición 1.x que dejaron de estar disponibles al actualizar. Foundry distingue las escenas de las dos aventuras para aplicar los primeros planos y el paquete de MR- Dirección que corresponde. La compilación comprueba las rutas de imágenes y otros recursos antes de crear el ZIP.

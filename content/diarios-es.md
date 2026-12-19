@@ -123,6 +123,8 @@ Para cuatro personajes. A nivel 3 la ruta principal suma unos 4.350 PX ajustados
 | Una sala opcional | 20 | polvo, imprenta o dormitorio |
 | El Gozne | 40 | la batalla y el comedor |
 
+**Ruta base · 180 minutos.** Sigue la tabla sin la sala opcional (20 + 25 + 20 + 20 + 30 + 25 + 40). La armería y la lavandería son alternativas. Usa 20 min para una sala adicional solo si cabe y deja hasta 40 min de margen para transiciones y combates (240 min de máximo orientativo). Reserva los últimos 40 para el Gozne y el comedor. Si la mesa va justa, pasa del taller al acertijo por la ruta más corta ya abierta: narra el tránsito, no un giro nuevo que les quite lo ganado. No adelantes el reloj por el tiempo de la sesión.
+
 ### El reloj: La mesa puesta
 
 Cuatro pasos. Avanza uno por cada **descanso fuera de la cocina**, por cada **fallo en el acertijo** y por cada **hora en la cocina** después del primer descanso. Al tercer fallo del acertijo salta al 4.
@@ -353,6 +355,8 @@ En la iniciativa 20 (pierde los empates), Almoneda usa una. Nunca la misma dos a
 1. **Giro de 90°.** El suelo pasa a ser una pared. Quien no esté agarrado a una anilla, un marco, una cuña u otra criatura cae 3 m: [[/save dex 13]] o [[/damage 1d6 bludgeoning]] y derribado. **La primera vez, enseña el comedor** (@Pag[comedor]{la página siguiente}).
 2. **Portazo.** Una puerta a elección se cierra de golpe. Quien esté en el umbral: [[/save str 13]] o [[/damage 2d6 bludgeoning]] y empujado 3 m.
 3. **Gravedad suelta.** Hasta la siguiente iniciativa 20, el centro de la sala no tiene suelo: solo se avanza impulsándose en paredes, anillas y marcos, a mitad de velocidad. (No a nivel 1.)
+
+**Que se vea antes de decidir.** Al entrar, señala las marcas de calce en las dos puertas grandes y las anillas donde agarrarse. Si alguien asegura solo una puerta, el marco cede por la otra: la mesa aprende por qué hay que fijar ambas. No tires para entenderlo. Si llegan por Lía o por la campana sin cuñas, pueden improvisarlas con madera firme o la tranca; cortarlas o colocarlas bajo amenaza cuesta acciones. Conserva la preparación que sí hayan hecho.
 
 **Cómo se le gana sin matarla.** Si alguien clava a la vez **las dos puertas grandes** (una cuña cada una, en el mismo asalto, o *Cerradura arcana* en una y una cuña en la otra), el Gozne no puede girar: Almoneda pierde las acciones de guarida, se hace invisible y huye por la puerta de fuera.
 
