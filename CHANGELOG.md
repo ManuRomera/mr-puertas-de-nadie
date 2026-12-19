@@ -1,5 +1,10 @@
 # Cambios · Changelog
 
+## 2.0.3
+
+- **ES ·** **Primer plano sin cortes:** al mover una ficha o cambiar de ánimo, la elevación de los pies se ajusta cuando acaba la animación, en vez de cortarla. El fundido de *MR- Dirección* (0.18.3) entre ánimos y el desplazamiento de las fichas se ven ahora enteros. Probado en v13 y v14.
+- **EN ·** **Foreground without cuts:** when a token moves or changes mood, its feet elevation is adjusted once the animation ends instead of cutting it short. *MR- Dirección*'s mood crossfade (0.18.3) and token movement now play in full. Tested on v13 and v14.
+
 ## 2.0.2
 
 **ES ·** Ruta base de 180 minutos y margen para el Gozne y el comedor. El Gozne da pistas para fijar ambas puertas grandes y permite improvisar cuñas sin regalar la salida no letal. Diarios y libros sincronizados.

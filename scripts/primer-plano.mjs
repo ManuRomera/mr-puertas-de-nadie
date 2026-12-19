@@ -18,14 +18,16 @@ export function registrarPrimerPlano() {
     if (!tienePrimerPlano(token.parent)) return;
     token.updateSource({ elevation: elevacionPies(token.parent, token._source.x, token._source.y, token._source.height) });
   });
-  // Al moverse o cambiar de tamaño (MR- Dirección reescala por profundidad), lo actualiza quien hizo el cambio.
+  // Al moverse o cambiar de tamaño (MR- Dirección reescala por profundidad), lo actualiza quien hizo el cambio. Va encadenada (chain):
+  // espera a que acabe la animación en curso (movimiento, fundido de ánimo de MR- Dirección) en vez de cortarla como animate:false.
+  // No puede ir en preUpdateToken: el servidor rechaza un movimiento cuya elevación no coincide con el destino ya calculado.
   Hooks.on("updateToken", (token, ch, opts, userId) => {
     if (opts?.[OPT] || userId !== game.user.id || !token.isOwner) return;
     if (ch.x === undefined && ch.y === undefined && ch.height === undefined) return;
     if (!tienePrimerPlano(token.parent)) return;
     const s = token._source, e = elevacionPies(token.parent, s.x, s.y, s.height);
     if (Math.abs(e - s.elevation) < 0.05) return;
-    token.update({ elevation: e }, { [OPT]: true, animate: false }).catch(err => console.warn(`${ID} | primer plano`, err));
+    token.update({ elevation: e }, { [OPT]: true, animation: { chain: true, duration: 0 } }).catch(err => console.warn(`${ID} | primer plano`, err));
   });
   // La elevación es solo para ordenar: que no aparezca su número junto a la ficha.
   Hooks.on("refreshToken", t => {
